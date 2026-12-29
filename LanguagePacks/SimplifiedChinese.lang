@@ -1,0 +1,1766 @@
+fusion-pixel-12px-zh-cn-sub.ttf
+StunStickerDescription ["武器攻击命中时有 [c_green]10%[/color] 概率使敌人暂时眩晕。同时有 [c_green]20%[/color] 概率击碎敌方弹幕。", "武器攻击命中时有 [c_green]20%[/color] 概率使敌人暂时眩晕。同时有 [c_green]30%[/color] 概率击碎敌方弹幕。", "武器攻击命中时有 [c_green]30%[/color] 概率使敌人暂时眩晕。同时有 [c_green]40%[/color] 概率击碎敌方弹幕。"]
+StunStickerName "和平主义印章"
+subaruAttackDesc ["向前方投掷一颗高速飞行的棒球。", "伤害提升 [c_green]20%[/color]。", "攻击间隔缩短 [c_green]30%[/color]。", "棒球速度[c_green]翻倍[/color]，并获得小幅[c_yellow]击退[/color]效果。", "攻击间隔缩短 [c_green]50%[/color]。", "命中次数上限增加 [c_green]3[/color]，伤害提升 [c_green]40%[/color]。", "棒球刚投出时获得 [c_green]100%[/color] 额外伤害加成，但该加成会随时间递减。"]
+subaruAttackName "棒球投球"
+subaruName "大空昴"
+subaruSpecialAttackDesc "向前方发出震耳欲聋的尖叫，持续造成 120% 伤害并击退敌人。"
+subaruSpecialAttackName "鸭子咆哮"
+SubmitScoreText ["覆盖每日成绩？", "此操作将[c_red]覆盖[/color][c_red]现有[/color]每日最高分，是否继续？", "刷新历史最佳！", "刷新每日最佳！", "分数上传失败", "正在上传分数", "未连接到网络"]
+SuccubusHornDescription ["击败目标时，有 30% 概率[c_yellow]生命偷取[/color] [c_green]2[/color] HP。HP 低于 15% 时受到攻击，有概率回复 [c_green]20%[/color] HP。", "击败目标时，有 30% 概率[c_yellow]生命偷取[/color] [c_green]4[/color] HP。HP 低于 15% 时受到攻击，有概率回复 [c_green]25%[/color] HP。", "击败目标时，有 30% 概率[c_yellow]生命偷取[/color] [c_green]6[/color] HP。HP 低于 15% 时受到攻击，有概率回复 [c_green]30%[/color] HP。", "[ "击败目标时，有 30% 概率[c_yellow]生命偷取[/color] [c_green]8[/color] HP，并额外回复 [c_green]5%[/color] 最大HP。HP 低于 15% 时受到攻击，","有概率回复 [c_green]30%[/color] HP。" ]"]
+SuccubusHornName "护士的角"
+SuicopathDescription ["击败目标使暴击率提升 [c_green]2%[/color]，持续 4 秒，最高 [c_green]20%[/color]。使用斧系武器击败目标时，有 10% 概率回复 3 HP。", "击败目标使暴击率提升 [c_green]3%[/color]，持续 4 秒，最高 [c_green]30%[/color]。使用斧系武器击败目标时，有 10% 概率回复 3 HP。", "击败目标使暴击率提升 [c_green]4%[/color]，持续 4 秒，最高 [c_green]40%[/color]。使用斧系武器击败目标时，有 10% 概率回复 3 HP。"]
+SuicopathName "彗星精神病"
+suiseiAttackDesc ["向前方挥舞一把沾血的斧头进行弧形斩击。", "伤害提升 [c_green]30%[/color]。", "攻击范围扩大 [c_green]20%[/color]。", "攻击间隔缩短 [c_green]10%[/color]。", "伤害提升 [c_green]30%[/color]。", "攻击范围扩大 [c_green]20%[/color]。", "斧头挥砍必定暴击，且暴击造成 [c_green]3[/color] 倍伤害。"]
+suiseiAttackName "斧头挥砍"
+suiseiName "星街彗星"
+suiseiSpecialAttackDesc "召唤持续 5 秒的方块雨，每个方块造成 300% 伤害，将目标压扁并使其无法移动 5 秒。"
+suiseiSpecialAttackName "召唤方块"
+SuperChattoTimeDescription ["目标掉落的Holo币增加 [c_green]20%[/color]。所有Holo币会自动拾取。", "目标掉落的Holo币增加 [c_green]40%[/color]。所有Holo币会自动拾取。", "目标掉落的Holo币增加 [c_green]60%[/color]。所有Holo币会自动拾取。", "目标掉落的Holo币增加 [c_green]80%[/color]。所有Holo币会自动拾取。", "目标掉落的Holo币增加 [c_green]100%[/color]。所有Holo币会自动拾取。", "目标掉落的Holo币增加 [c_green]150%[/color]。所有Holo币会自动拾取。每拾取 10 次Holo币，永久获得 1% ATK。"]
+SuperChattoTimeName "打赏时间！"
+superTag "超级"
+supportDash ["快速冲刺", "向移动方向前方冲刺，并获得 1 秒无敌效果。"]
+supportNet ["撒网", "向前方撒出一张网，聚集目标并收集所有经验与Holo币。"]
+supportPotion ["治疗药水", "立即回复 33% 最大HP。"]
+supportShield ["弹幕护盾", "30 秒内免疫敌方弹幕攻击。"]
+TailplugDescription ["向随机目标高速发射一根可穿透的尾巴。", "伤害提升 [c_green]20%[/color]。", "额外发射 [c_green]1[/color] 根早安可可。", "伤害提升 [c_green]30%[/color]。", "额外发射 [c_green]1[/color] 根早安可可。", "命中时附带[c_yellow]击退[/color]效果。", "额外发射 [c_green]1[/color] 根早安可可。"]
+TailplugName "插入式早安可可"
+TantrumDescription ["[ "受到攻击时获得 1 层发脾气（上限 10 层），Kobo 有概率回复 10% HP 并发出震耳欲聋的哭声，对所有目标造成 [c_green]400%[/color] 伤害。","每层发脾气使触发概率提升 5%。触发效果后消耗所有层数。" ]", "[ "受到攻击时获得 1 层发脾气（上限 10 层），Kobo 有概率回复 10% HP 并发出震耳欲聋的哭声，对所有目标造成 [c_green]500%[/color] 伤害。","每层发脾气使触发概率提升 5%。触发效果后消耗所有层数。" ]", "[ "受到攻击时获得 1 层发脾气（上限 10 层），Kobo 有概率回复 10% HP 并发出震耳欲聋的哭声，对所有目标造成 [c_green]600%[/color] 伤害。","每层发脾气使触发概率提升 5%。触发效果后消耗所有层数。" ]"]
+TantrumName "发脾气"
+TearsHappinessDescription "击败关卡 2 的 Boss。"
+TearsHappinessName "喜悦的泪水……？"
+tenThousandDamageDescription "单次攻击造成超过 10000 点伤害。"
+tenThousandDamageName "超过九千了？！"
+testDialogue ["[ "测试 NPC","啊啊，那个意大利辣肠，辣肠。你知道辣肠吗？就是那个不要的。我总是、我总是点达美乐，达美乐辣肠披萨而且不要辣肠。我总是点辣肠然后不要辣肠。辣肠！" ]", "[ "测试 NPC","我喜欢辣肠，对。我总是、我总是点那个芝士、芝士厚底。啊啊怎么解释呢？我可以画图解释！我总是点那种芝士厚底，这里、就是这一块，披萨边边有芝士的那种。" ]", "[ "测试 NPC","披萨的耳朵。然后呢，我点——当、当我点辣肠披萨的时候，那个边边——上面总是会有辣肠，但我会把它们……挑掉！因为我不吃那个。然后我就吃芝士厚底披萨。" ]", "[ "测试 NPC","好吗？你明白了吗？可以理解！辣肠！没错。" ]"]
+TheAncientOneDescription ["[ "召唤古神。每 5 秒创造一片区域，有 [c_green]25%[/color] 概率将目标转化为无害的章鱼达吉。无害的章鱼达吉可与","其他无害的章鱼达吉叠加。触碰无害的章鱼达吉每层回复 1 HP，并根据其体型造成伤害。" ]", "[ "召唤古神。每 5 秒创造一片区域，有 [c_green]50%[/color] 概率将目标转化为无害的章鱼达吉。无害的章鱼达吉可与","其他无害的章鱼达吉叠加。触碰无害的章鱼达吉每层回复 1 HP，并根据其体型造成伤害。" ]", "[ "召唤古神。每 5 秒创造一片区域，有 [c_green]75%[/color] 概率将目标转化为无害的章鱼达吉。无害的章鱼达吉可与","其他无害的章鱼达吉叠加。触碰无害的章鱼达吉每层回复 1 HP，并根据其体型造成伤害。" ]"]
+GMMFDescription ["[ "如果目标在生成后的前 5 秒内受到伤害，将承受 [c_green]1.10x[/color] 伤害。所有[c_orange]早安可可[/color]武器有 20% 概率生命偷取","5% HP。同时免疫早安可可道具的负面效果。" ]", "[ "如果目标在生成后的前 5 秒内受到伤害，将承受 [c_green]1.30x[/color] 伤害。所有[c_orange]早安可可[/color]武器有 20% 概率生命偷取","5% HP。同时免疫早安可可道具的负面效果。" ]", "[ "如果目标在生成后的前 5 秒内受到伤害，将承受 [c_green]1.50x[/color] 伤害。所有[c_orange]早安可可[/color]武器有 20% 概率生命偷取","5% HP。同时免疫早安可可道具的负面效果。" ]"]
+GMMFName "GMMF"
+TheAncientOneName "古神"
+TheBlacksmithDescription ["每 8 秒在附近目标头顶掉落 [c_green]1[/color] 个坠落铁砧，造成 [c_green]300%[/color] 伤害。坠落铁砧有 3% 概率变为升级铁砧。", "每 8 秒在附近目标头顶掉落 [c_green]2[/color] 个坠落铁砧，造成 [c_green]400%[/color] 伤害。坠落铁砧有 3% 概率变为升级铁砧。", "每 8 秒在附近目标头顶掉落 [c_green]3[/color] 个坠落铁砧，造成 [c_green]500%[/color] 伤害。坠落铁砧有 3% 概率变为升级铁砧。"]
+GodDescription ["当目标攻击夏色祭时，有 [c_green]25%[/color] 概率降下天罚光束击中该目标，造成 [c_green]200%[/color] 伤害。", "当目标攻击夏色祭时，有 [c_green]33%[/color] 概率降下天罚光束击中该目标，造成 [c_green]400%[/color] 伤害。", "当目标攻击夏色祭时，有 [c_green]50%[/color] 概率降下天罚光束击中该目标，造成 [c_green]600%[/color] 伤害。"]
+TheBlacksmithName "铁匠"
+GodName "神明"
+TheRapperDescription ["[c_green]100px[/color] 内的目标受到额外 [c_green]10%[/color] 伤害。", "[c_green]125px[/color] 内的目标受到额外 [c_green]15%[/color] 伤害。", "[c_green]150px[/color] 内的目标受到额外 [c_green]20%[/color] 伤害，并额外增加 10% 暴击概率。"]
+TheRapperName "说唱歌手"
+TheVoidDescription ["[ "[c_green]75px[/color] 内的目标移速降低 [c_green]10%[/color]，并每秒受到 [c_green]50%[/color] 伤害。若目标 HP 低于 20%，有 20% 概率被转化为","无害的章鱼达吉。" ]", "[ "[c_green]100px[/color] 内的目标移速降低 [c_green]15%[/color]，并每秒受到 [c_green]75%[/color] 伤害。若目标 HP 低于 20%，有 20% 概率被转化为","无害的章鱼达吉。" ]", "[ "[c_green]125px[/color] 内的目标移速降低 [c_green]20%[/color]，并每秒受到 [c_green]100%[/color] 伤害。若目标 HP 低于 20%，有 20% 概率被转化为","无害的章鱼达吉。" ]"]
+TheVoidName "虚空"
+thousandDamageDescription "单次攻击造成超过 1000 点伤害。"
+thousandDamageName "千伤里程碑！"
+ThousandMileStareDescription "击败关卡 1（困难）的 Boss。"
+GOOptions ["重试", "选择角色", "主菜单", "提交最高分"]
+ThousandMileStareName "呆滞凝视"
+GorillasPawDescription ["攻击伤害乘以 [c_green]1.2[/color] 倍，但暴击率降低 [c_red]20%[/color]。", "攻击伤害乘以 [c_green]1.3[/color] 倍，但暴击率降低 [c_red]20%[/color]。", "攻击伤害乘以 [c_green]1.4[/color] 倍，但暴击率降低 [c_red]20%[/color]。", "攻击伤害乘以 [c_green]1.5[/color] 倍。"]
+GorillasPawName "大猩猩之手"
+TimeBubbleDescription ["每 10 秒制造一个[c_green]小型[/color]时间气泡，将目标冻结在时间中，使其无法移动或攻击。", "每 10 秒制造一个[c_green]中型[/color]时间气泡，将目标冻结在时间中，使其无法移动或攻击。", "每 10 秒制造一个[c_green]大型[/color]时间气泡，将目标冻结在时间中，使其无法移动或攻击。"]
+TimeBubbleName "时间气泡"
+graphicOptions ["分辨率", "全屏", "攻击透明度", "伤害数字", "视觉特效", "画面震动", "HUD 头像", "HUD HP 条", "HUD HP 数字", "显示迷你 HP", "满血隐藏 HP 条", "显示技能范围", "显示印章"]
+timeModeTexts ["以最快速度拯救 4000 名粉丝！\n  [c_yellow]- 无法制作联动武器。\n  - 无法获得超级道具。\n  - 商店强化采用统一标准值。\n  - 粉丝信效果不生效。[/color]", "", ""]
+GravityDescription ["每 5 秒释放一次引力冲击，造成 [c_green]125%[/color] 伤害。伤害也会受到范围增益效果提升。", "每 5 秒释放一次引力冲击，造成 [c_green]150%[/color] 伤害。伤害也会受到范围增益效果提升。", "每 5 秒释放一次引力冲击，造成 [c_green]200%[/color] 伤害。伤害也会受到范围增益效果提升。"]
+GravityName "重力"
+GreedStickerDescription ["攻击命中时每段有 [c_green]3%[/color] 概率从目标身上打出Holo币。每造成 10 点伤害，概率与数量都会提升。", "攻击命中时每段有 [c_green]4%[/color] 概率从目标身上打出Holo币。每造成 10 点伤害，概率与数量都会提升。", "攻击命中时每段有 [c_green]5%[/color] 概率从目标身上打出Holo币。每造成 10 点伤害，概率与数量都会提升。"]
+GreedStickerName "贪婪印章"
+timestageNames ["演唱会舞台"]
+GrindDescription "同时拥有 1,000,000 枚金币。"
+GrindName "真正的肝帝"
+TimeToUpgradeDescription "使用一次铁砧。"
+TimeToUpgradeName "升级时刻"
+titleButtons ["排行榜", "成就", "商店", "开始游戏", "Holo小屋", "设置", "制作人员", "退出"]
+GuardianTreeDescription ["回复生命值时，在附近随机一名目标脚下长出树枝，造成 [c_green]200%[/color] 伤害。", "回复生命值时，在附近随机一名目标脚下长出树枝，造成 [c_green]250%[/color] 伤害。", "回复生命值时，在附近随机一名目标脚下长出树枝，造成 [c_green]300%[/color] 伤害。"]
+GuardianTreeName "守护树"
+TooHaluDescription "在装备「哈鲁」的状态下被击败。"
+TooHaluName "哈鲁过头了"
+guraAttackDesc ["向前方发动中距离突刺攻击。", "伤害提升 [c_green]20%[/color]。", "额外突刺 [c_green]1[/color] 次，形成 V 字形。", "攻击间隔缩短 [c_green]15%[/color]。", "伤害提升 [c_green]40%[/color]。", "攻击范围扩大 [c_green]25%[/color]。", "突刺 [c_green]3[/color] 次，形成三叉戟形状。"]
+guraAttackName "三叉戟突刺"
+guraName "GAWR GURA"
+guraSpecialAttackDesc "召唤一条鲨鱼，对周围所有目标造成 500% 伤害。Gura 变红，15 秒内 ATK 提升 50%、SPD 提升 25%。"
+guraSpecialAttackName "鲨鱼呼唤"
+GWSPillDescription ["必杀技槽尚在充能时，暴击率提升 [c_green]15%[/color]。同时所有技能攻击伤害提升 [c_green]20%[/color]。", "必杀技槽尚在充能时，暴击率提升 [c_green]20%[/color]。同时所有技能攻击伤害提升 [c_green]30%[/color]。", "必杀技槽尚在充能时，暴击率提升 [c_green]25%[/color]。同时所有技能攻击伤害提升 [c_green]40%[/color]。"]
+GWSPillName "GWS 药丸"
+GyudonDescription ["每 30 秒永久获得 +2 最大HP，并回复 15% HP。诺艾尔每拥有 20 点总最大HP，额外获得 [c_green]2%[/color] ATK（持续 15 秒）。", "每 30 秒永久获得 +2 最大HP，并回复 15% HP。诺艾尔每拥有 20 点总最大HP，额外获得 [c_green]3%[/color] ATK（持续 15 秒）。", "每 30 秒永久获得 +2 最大HP，并回复 15% HP。诺艾尔每拥有 20 点总最大HP，额外获得 [c_green]4%[/color] ATK（持续 15 秒）。"]
+GyudonName "牛肉饭"
+towaAttackDesc ["向前方快速发射子弹。", "伤害提升 [c_green]20%[/color]。", "射击弹数增加 [c_green]1[/color]。", "移除命中次数上限。", "攻击间隔缩短 [c_green]15%[/color]，子弹速度提升 50%。", "伤害提升 [c_green]30%[/color]。", "射击弹数增加 [c_green]2[/color]。有 5% 概率触发爆头，造成 4 倍伤害。"]
+haatoAttackDesc ["生成巨大的红心。赤井心形态下，红心会击退敌人；心酱形态下，伤害提升 50%。", "伤害提升 [c_green]20%[/color]。", "红心尺寸与旋转半径增大 [c_green]10%[/color]。", "额外增加 [c_green]1[/color] 颗红心。", "红心持续时间延长 [c_green]0.33[/color] 秒。", "伤害提升 [c_green]25%[/color]。", "红心结束时会呈螺旋状向外扩散。赤井心形态下施加 [c_green]-30%[/color] DEF 减益；心酱形态下施加 [c_green]-30%[/color] ATK 减益。"]
+towaAttackName "恶魔突击步枪"
+haatoAttackName "红心"
+towaName "常暗永远"
+towaSpecialAttackDesc "永远装备一挺重机枪并获得 100 发弹药。按住必杀技键可连续射击直至弹药耗尽。"
+towaSpecialAttackName "TMDevil 机枪"
+haatoName "赤井心"
+haatoSpecialAttackDesc "释放爱心爆发，击退敌人或造成 300% 伤害。在赤井心形态与心酱形态之间切换。"
+haatoSpecialAttackName "回心转意"
+towerMenuDesc ["花费 100 Holo币在当前位置插下检查点旗帜。随时按住 CTRL 即可传送回检查点。", "重置回高塔底部并清空其他全部进度。"]
+towerName "苦难之塔"
+towerNerissaDialogue "我肚肚疼……"
+towerPause ["设置检查点", "重新开始", "设置", "保存并退出"]
+HalfAngelDescription ["对目标造成暴击时，有 [c_green]10%[/color] 概率回复 [c_green]1[/color] HP。每次回复之间有 0.3 秒冷却时间。", "对目标造成暴击时，有 [c_green]15%[/color] 概率回复 [c_green]2[/color] HP。每次回复之间有 0.3 秒冷却时间。", "对目标造成暴击时，有 [c_green]20%[/color] 概率回复 [c_green]3[/color] HP。每次回复之间有 0.3 秒冷却时间。"]
+HalfAngelName "一半天使"
+towerResults ["总计时间：", "总计跳跃：", "总计跌落：", "检查点使用：", "Holo币：", "通关奖励：", "完成"]
+HalfDemonDescription ["IRyS 每次回复生命值时，伤害提升 [c_green]3%[/color]，最高 [c_green]30%[/color]，持续 5 秒。每次回复都会重置计时。", "IRyS 每次回复生命值时，伤害提升 [c_green]5%[/color]，最高 [c_green]50%[/color]，持续 5 秒。每次回复都会重置计时。", "IRyS 每次回复生命值时，伤害提升 [c_green]7.00%[/color]，最高 [c_green]70.00%[/color]，持续 5 秒。每次回复都会重置计时。"]
+HalfDemonName "一半恶魔"
+TrailblazerDescription ["SPD 提升 [c_green]10%[/color]。Kiara 移动时会在脚下留下燃烧的火焰，每次命中造成 [c_green]30%[/color] 伤害，持续 5 秒。", "SPD 提升 [c_green]15%[/color]。Kiara 移动时会在脚下留下燃烧的火焰，每次命中造成 [c_green]50%[/color] 伤害，持续 5 秒。", "[ "SPD 提升 [c_green]20%[/color]。Kiara 移动时会在脚下留下燃烧的火焰，每次命中造成 [c_green]75%[/color] 伤害，持续 5 秒。","同时使目标减速 3 秒。" ]"]
+TrailblazerName "开拓者"
+HaluDescription ["增加普通粉丝生成量，且粉丝强度提升 [c_red]5%[/color]。获得此道具后，每击败 [c_green]5[/color] 个目标获得 1 枚Holo币。", "进一步增加普通粉丝生成量，且粉丝强度提升 [c_red]15%[/color]。获得此道具后，每击败 [c_green]4[/color] 个目标获得 1 枚Holo币。", "大幅增加普通粉丝生成量，且粉丝强度提升 [c_red]25%[/color]。获得此道具后，每击败 [c_green]3[/color] 个目标获得 1 枚Holo币。", "更加疯狂地增加普通粉丝生成量，且粉丝强度提升 [c_red]33%[/color]。[c_yellow]你确定要这么做吗？[/color]", "[c_red]别这么做。[/color] "]
+HaluName "哈鲁"
+hasteDescription "武器攻击速度提升 [c_green]5%[/color]。"
+HasteModDescription "冷却时间 -10%"
+hasteName "急速提升"
+HasteUpDescription ["攻击间隔缩短 [c_green]15%[/color]。", "攻击间隔缩短 [c_green]20%[/color]。", "攻击间隔缩短 [c_green]25%[/color]。"]
+HasteUpName "急速提升印章"
+HaveANiceDescription ["[ "任意治疗量的 [c_green]75%[/color] 会分享给附近所有目标。治疗量会储存在目标身上，若总治疗量大于其","当前 HP，目标将被「拯救」。" ]", "[ "任意治疗量的 [c_green]125%[/color] 会分享给附近所有目标。治疗量会储存在目标身上，若总治疗量大于其","当前 HP，目标将被「拯救」。" ]", "[ "任意治疗量的 [c_green]175%[/color] 会分享给附近所有目标。治疗量会储存在目标身上，若总治疗量大于其","当前 HP，目标将被「拯救」。" ]"]
+TrulyDevilishDescription ["当有目标处于 [c_green]50px[/color] 内时，永远会积累恶魔能量。达到 100 恶魔能量时触发攻击，造成 [c_green]150%[/color] 技能伤害并附带强力击退。", "当有目标处于 [c_green]60px[/color] 内时，永远会积累恶魔能量。达到 100 恶魔能量时触发攻击，造成 [c_green]175%[/color] 技能伤害并附带强力击退。", "当有目标处于 [c_green]70px[/color] 内时，永远会积累恶魔能量。达到 100 恶魔能量时触发攻击，造成 [c_green]200%[/color] 技能伤害并附带强力击退。"]
+TrulyDevilishName "真·大恶魔"
+HaveANiceName "祝你今天愉快"
+HeadphonesDescription ["[c_green]15%[/color] 概率抵消 1 次攻击，并释放震退所有目标的冲击波。", "[c_green]20%[/color] 概率抵消 1 次攻击，并释放震退所有目标的冲击波。", "[c_green]25%[/color] 概率抵消 1 次攻击，并释放震退所有目标的冲击波。", "[c_green]30%[/color] 概率抵消 1 次攻击，并释放震退所有目标的冲击波。", "[c_green]35%[/color] 概率抵消 1 次攻击，并释放震退所有目标的冲击波。", "[c_green]40%[/color] 概率抵消 1 次攻击并回复 [c_green]10%[/color] 最大HP，同时释放震退所有目标的冲击波。"]
+TrumpetStickerDescription ["武器会发出像小号一样的声音。没有其他效果。", "武器吹得更响了。", "再响下去耳膜就要受不了了。"]
+TrumpetStickerName "小号印章"
+HeadphonesName "耳机"
+tutText ["奔跑", "固定朝向"]
+HeatActionDescription ["必杀技槽达到 50% 和 75% 时可使用其他派生攻击，以技能伤害形式造成其威力的 [c_green]1x[/color] 伤害。", "必杀技槽达到 50% 和 75% 时可使用其他派生攻击，以技能伤害形式造成其威力的 [c_green]1.50x[/color] 伤害。", "必杀技槽达到 50% 和 75% 时可使用其他派生攻击，以技能伤害形式造成其威力的 [c_green]2x[/color] 伤害。"]
+HeatActionName "龙之热血动作"
+herdOptions ["管理", "雇佣", "收钱", "阅读", "退出"]
+herdTitles ["工人列表", "雇佣工人", "收钱", "状态"]
+UberSheepDescription ["每 [c_green]10[/color] 秒会在附近掉落食物。同时使击败目标掉落食物的概率提升 [c_green]10%[/color]。", "每 [c_green]9[/color] 秒会在附近掉落食物。同时使击败目标掉落食物的概率提升 [c_green]12%[/color]。", "每 [c_green]8[/color] 秒会在附近掉落食物。同时使击败目标掉落食物的概率提升 [c_green]15%[/color]。", "每 [c_green]7[/color] 秒会在附近掉落食物。同时使击败目标掉落食物的概率提升 [c_green]18%[/color]。", "每 [c_green]6[/color] 秒会在附近掉落食物。同时使击败目标掉落食物的概率提升 [c_green]20%[/color]。"]
+UberSheepName "优步羊"
+UndeadDescription ["[ "HP 归零时，Ollie 进入[c_red]不死[/color]状态，10 秒内不会死亡（冷却 10 秒）。但每次触发都会使 Ollie 损失 [c_red]50%[/color] 最大HP，","持续 1 分钟。每损失 [c_green]3[/color] 点最大HP，ATK 提升 2%。" ]", "[ "HP 归零时，Ollie 进入[c_red]不死[/color]状态，10 秒内不会死亡（冷却 10 秒）。但每次触发都会使 Ollie 损失 [c_red]50%[/color] 最大HP，","持续 1 分钟。每损失 [c_green]2[/color] 点最大HP，ATK 提升 2%。" ]", "[ "HP 归零时，Ollie 进入[c_red]不死[/color]状态，10 秒内不会死亡（冷却 10 秒）。但每次触发都会使 Ollie 损失 [c_red]50%[/color] 最大HP，","持续 1 分钟。每损失 [c_green]1[/color] 点最大HP，ATK 提升 2%。" ]"]
+higherLowerAction "右侧卡牌："
+UndeadName "不死之身"
+higherlowerButtons ["下一轮", "兑现离场"]
+higherLowerOptions ["更大", "更小", "换牌"]
+higherlowerText ["派彩：", "右侧卡牌是……", "提高潜在派彩并继续进入下一轮。", "结束游戏并领取当前派彩。", "将左侧卡牌更换为新牌，仅限使用一次。", "玩家获胜！！！", "玩家落败……"]
+highlowDialogue ["[ "赌场员工","欢迎光临～这是一款简单的高低猜牌游戏。" ]", "[ "赌场员工","首先我们会翻开一张左侧卡牌。你需要做的只是猜一猜右侧的卡牌比左侧这张翻开的牌更大还是更小。" ]", "[ "赌场员工","猜对就赢了。获胜后，你可以选择进入下一轮以赢取更高的派彩，也可以立即兑现离场。" ]", "[ "赌场员工","此外还可以选择更换左侧的卡牌，但在兑现或失败前每局只能使用一次。请善加利用！" ]"]
+HiLevelDescription ["萝卜子每升 1 级获得 [c_green]1%[/color] ATK，每 10 级额外获得 [c_green]3%[/color] 暴击率。", "萝卜子每升 1 级获得 [c_green]1.1%[/color] ATK，每 10 级额外获得 [c_green]4%[/color] 暴击率。", "萝卜子每升 1 级获得 [c_green]1.2%[/color] ATK，每 10 级额外获得 [c_green]5%[/color] 暴击率。"]
+HiLevelName "高性能"
+UnitStickerDescription ["主武器伤害降低 [c_red]20%[/color]，但其他所有武器伤害提升 [c_green]4%[/color]。", "主武器伤害降低 [c_red]25%[/color]，但其他所有武器伤害提升 [c_green]6%[/color]。", "主武器伤害降低 [c_red]30%[/color]，但其他所有武器伤害提升 [c_green]8%[/color]。"]
+hiscoreButtons ["查看分数", "", "选择榜单", "[ "历史最佳","每日榜单" ]", "我的分数", "退出"]
+UnitStickerName "组合印章"
+hiscoreMenu ["正在获取最高分，请稍候", "该角色暂无成绩……", "排行榜", "最终结果", "小时（剩余）", "小时（剩余）", "分数获取失败", "未连接到网络", "等待结果", "版本"]
+hiScoreOptions ["", "修改用户名", "显示榜单名称", "使用用户名", "删除分数", "[c_red]确定删除所有分数吗？[/color] ", "分数已删除。排行榜可能\n需要数小时才会更新"]
+HistoryDescription ["击败目标时获得 1 层[c_red]嗜血[/color]。达到 20 层时，Mumei 回复 10% HP 并获得 [c_green]30%[/color] ATK，持续 10 秒。", "击败目标时获得 1 层[c_red]嗜血[/color]。达到 20 层时，Mumei 回复 10% HP 并获得 [c_green]45%[/color] ATK，持续 10 秒。", "击败目标时获得 1 层[c_red]嗜血[/color]。达到 20 层时，Mumei 回复 10% HP 并获得 [c_green]60%[/color] ATK，持续 10 秒。"]
+HistoryName "嗜血者"
+HitCDModDescription "命中频率 +20%"
+useFood "使用食物"
+HoloBombDescription ["投掷一颗炸弹，爆炸时对附近所有目标造成伤害。", "爆炸范围扩大 [c_green]15%[/color]。", "伤害提升 [c_green]20%[/color]。", "同时投掷 [c_green]2[/color] 颗炸弹。", "攻击间隔缩短 [c_green]20%[/color]。", "爆炸范围扩大 [c_green]20%[/color]。", "同时投掷 [c_green]3[/color] 颗炸弹。"]
+HoloBombName "Holo 炸弹"
+holoHouseObjectOption ["编辑", "移除"]
+holoHousePause ["背包", "建造模式", "设置", "返回标题"]
+holoHouseText "在可自定义的小屋里休息吧！逛逛房间、游玩各种小游戏并赢取丰厚奖励。"
+HoloLaserDescription ["从麦克风发射一道强力激光束。", "光束尺寸增大 [c_green]30%[/color]。", "攻击冷却缩短 [c_green]0.5[/color] 秒。", "伤害提升 [c_green]50%[/color]。", "攻击冷却缩短 [c_green]0.5[/color] 秒。", "光束尺寸增大 [c_green]50%[/color]。", "同时向后方发射一道额外光束。"]
+HoloLaserName "粉丝光束"
+HolyMilkDescription ["武器攻击范围与击退效果提升 [c_green]10%[/color]。拾取范围提升 [c_green]30%[/color]。", "武器攻击范围与击退效果提升 [c_green]15%[/color]。拾取范围提升 [c_green]40%[/color]。", "武器攻击范围与击退效果提升 [c_green]20%[/color]。拾取范围提升 [c_green]50%[/color]。", "武器攻击范围与击退效果提升 [c_green]30%[/color]。拾取范围提升 [c_green]100%[/color]，最大HP增加 [c_green]20[/color]。"]
+HolyMilkName "骑士牛奶"
+VampireDescription ["[c_yellow]生命偷取[/color]回复时，生成 [c_green]1[/color] 只蝙蝠飞向最近的目标，造成 140% 伤害。", "[c_yellow]生命偷取[/color]回复时，生成 [c_green]2[/color] 只蝙蝠飞向最近的目标，造成 140% 伤害。", "[c_yellow]生命偷取[/color]回复时，生成 [c_green]3[/color] 只蝙蝠飞向最近的目标，造成 140% 伤害。"]
+VampireName "天才吸血鬼"
+HopeDescription ["暴击率提升 [c_green]5%[/color]。受到攻击时有 [c_green]10%[/color] 概率回复 [c_green]10%[/color] HP，并释放震退所有目标的冲击波。", "暴击率提升 [c_green]10%[/color]。受到攻击时有 [c_green]15%[/color] 概率回复 [c_green]15%[/color] HP，并释放震退所有目标的冲击波。", "暴击率提升 [c_green]15%[/color]。受到攻击时有 [c_green]20%[/color] 概率回复 [c_green]20%[/color] HP，并释放震退所有目标的冲击波。"]
+HopeName "希望"
+HopeSodaDescription ["暴击伤害提升 [c_green]10%[/color]，但必杀技冷却时间增加 [c_red]25%[/color]。", "暴击伤害提升 [c_green]20%[/color]，但必杀技冷却时间增加 [c_red]25%[/color]。", "暴击伤害提升 [c_green]30%[/color]，但必杀技冷却时间增加 [c_red]25%[/color]。", "暴击伤害提升 [c_green]40%[/color]，但必杀技冷却时间增加 [c_red]25%[/color]。", "暴击伤害提升 [c_green]50%[/color]，但必杀技冷却时间增加 [c_red]25%[/color]。", "暴击伤害提升 [c_green]50%[/color]。每第 10 次命中必定暴击。"]
+HopeSodaName "希望汽水"
+VirtualDivaDescription ["[ "有目标靠近 AZKi 时，有 [c_green]30%[/color] 概率用光剑斩击，造成 [c_green]200%[/color] 伤害并击退。（每次斩击","之间有冷却时间）。" ]", "[ "有目标靠近 AZKi 时，有 [c_green]35%[/color] 概率用光剑斩击，造成 [c_green]250%[/color] 伤害并击退。（每次斩击","之间有冷却时间）。" ]", "[ "有目标靠近 AZKi 时，有 [c_green]40%[/color] 概率用光剑斩击，造成 [c_green]300%[/color] 伤害并击退。（每次斩击","之间有冷却时间）。" ]"]
+VirtualDivaName "虚拟光剑"
+HoshinovaDescription ["获得 [c_purple]Hoshinova[/color] 增益，ATK 提升 [c_green]20%[/color]。受到伤害时，[c_purple]Hoshinova[/color] 会变为 [c_lavender]Moona[/color] 5 秒，改为减少 15% 受到的伤害。", "获得 [c_purple]Hoshinova[/color] 增益，ATK 提升 [c_green]40%[/color]。受到伤害时，[c_purple]Hoshinova[/color] 会变为 [c_lavender]Moona[/color] 5 秒，改为减少 15% 受到的伤害。", "获得 [c_purple]Hoshinova[/color] 增益，ATK 提升 [c_green]60%[/color]。受到伤害时，[c_purple]Hoshinova[/color] 会变为 [c_lavender]Moona[/color] 5 秒，改为减少 15% 受到的伤害。"]
+HoshinovaName "Hoshinova 与 Moona"
+HPDescription "最大HP提升 [c_green]10%[/color]。"
+HPName "最大HP提升"
+w_eastern ["东洋风墙", ""]
+w_flat ["平整墙", ""]
+w_modern ["现代白墙", ""]
+w_ocean ["海洋墙", ""]
+w_polkaA ["波点墙 A", ""]
+w_polkaB ["波点墙 B", ""]
+w_polkaC ["波点墙 C", ""]
+i_acaciawood "金合欢木"
+w_sky ["天空墙", ""]
+i_adamantite "精金"
+w_stone ["石墙", ""]
+i_axolotl "美西螈"
+i_bamboowood "竹木"
+w_striped ["条纹墙", ""]
+i_carrot ["胡萝卜", "胡萝卜种子"]
+w_wooden ["木墙", ""]
+i_cedarwood "雪松木"
+i_clownfish "鲑鱼"
+i_corn ["玉米", "玉米种子"]
+i_diamond "钻石"
+i_eel "鳗鱼"
+i_garlic ["大蒜", "大蒜种子"]
+i_golden "金色"
+i_greenbeans ["四季豆", "四季豆种子"]
+i_hardwood "硬木"
+WamyDescription "使用「清酒」通关任意关卡。"
+WamyName "瓦米。"
+i_hololite "Holo矿"
+i_iron "铁"
+WamyWaterDescription ["向前方泼出一股不明液体，击退目标。", "伤害提升 [c_green]20%[/color]。", "攻击范围扩大 [c_green]30%[/color]。", "增强水花的[c_yellow]击退[/color]效果。", "攻击间隔缩短 [c_green]20%[/color]。", "伤害提升 [c_green]30%[/color]。", "攻击范围扩大 [c_green]30%[/color]，并在击退后使目标短暂[c_blue]眩晕[/color]。"]
+WamyWaterName "瓦米水"
+i_koi "锦鲤"
+i_lead "铅"
+i_lobster "龙虾"
+i_mantaray "蝠鲼"
+i_maplewood "枫木"
+i_mythril "秘银"
+i_onion ["洋葱", "洋葱种子"]
+i_peppers ["甜椒", "甜椒种子"]
+i_platinum "铂金"
+i_potato ["土豆", "土豆种子"]
+i_pufferfish "河豚"
+i_radish ["白萝卜", "白萝卜种子"]
+i_rice ["稻米", "稻米种子"]
+i_shark "鲨鱼"
+i_shrimp "虾"
+i_squid "鱿鱼"
+i_stick "木棍"
+i_stone "石头"
+i_strawberry ["草莓", "草莓种子"]
+i_teakwood "柚木"
+i_tomato ["番茄", "番茄种子"]
+i_tuna "金枪鱼"
+i_turtle "乌龟"
+i_wheat ["小麦", "小麦种子"]
+i_wood "木板"
+watameAttackDesc ["拨动竖琴，在自身周围释放音波攻击。", "范围扩大 [c_green]20%[/color]。", "伤害提升 [c_green]20%[/color]。", "攻击间隔缩短 [c_green]15%[/color]。", "连续弹奏竖琴 [c_green]2[/color] 次。", "伤害与范围均提升 [c_green]20%[/color]。", "向随机目标发射一枚[c_yellow]穿透钻头[/color]，造成 [c_green]100%[/color] 武器伤害。"]
+watameAttackName "角卷竖琴"
+watameName "角卷绵芽"
+WatameNightFeverDescription ["每提升 1 级角色等级，所有治疗效果提高 5%。每 15 秒回复 [c_green]25%[/color] HP，并使 SPD 提升 [c_green]20%[/color]，持续 10 秒。", "每提升 1 级角色等级，所有治疗效果提高 7.50%。每 15 秒回复 [c_green]25%[/color] HP，并使 SPD 提升 [c_green]40%[/color]，持续 10 秒。", "每提升 1 级角色等级，所有治疗效果提高 10%。每 15 秒回复 [c_green]25%[/color] HP，并使 SPD 提升 [c_green]60%[/color]，持续 10 秒。"]
+WatameNightFeverName "绵芽午夜狂热！！"
+watameSpecialAttackDesc "向四面八方发射多道光束，造成连续高频伤害。"
+watameSpecialAttackName "绵芽光束"
+IdolConcertDescription ["向四面八方抛掷荧光棒，在动人的歌声中炸裂！"]
+IdolConcertName "偶像演唱会"
+IdolCostumeDescription ["必杀技冷却时间缩短 [c_green]20%[/color]。", "必杀技冷却时间缩短 [c_green]25%[/color]。", "必杀技冷却时间缩短 [c_green]30%[/color]。", "必杀技冷却时间缩短 [c_green]35%[/color]。", "必杀技冷却时间缩短 [c_green]40%[/color]。", "必杀技冷却时间缩短 [c_green]45%[/color]。每次充能可立即额外再释放 [c_green]1[/color] 次必杀技。"]
+IdolCostumeName "偶像服装"
+IdolGroupDescription "解锁全部角色。"
+WeakenStickerDescription ["攻击有 [c_green]20%[/color] 概率暂时降低目标 [c_green]20%[/color] ATK 和 [c_green]5%[/color] DEF。花朵。", "攻击有 [c_green]25%[/color] 概率暂时降低目标 [c_green]25%[/color] ATK 和 [c_green]7%[/color] DEF。花朵。", "攻击有 [c_green]30%[/color] 概率暂时降低目标 [c_green]30%[/color] ATK 和 [c_green]10%[/color] DEF。花朵。"]
+IdolGroupName "偶像团体"
+WeakenStickerName "虚弱印章"
+IdolHealingDescription ["受到任意治疗时，[c_green]100[/color]px 内的目标也会被「治愈」，承受 [c_green]125%[/color] + X% 伤害（X 为治疗量的 2 倍）。", "受到任意治疗时，[c_green]125[/color]px 内的目标也会被「治愈」，承受 [c_green]150%[/color] + X% 伤害（X 为治疗量的 2 倍）。", "受到任意治疗时，[c_green]150[/color]px 内的目标也会被「治愈」，承受 [c_green]175%[/color] + X% 伤害（X 为治疗量的 2 倍）。"]
+IdolHealingName "偶像治愈"
+IdolLiveDescription ["[ "举办特别演唱会！必杀技冷却时间缩短 [c_green]30%[/color]。每次施放必杀技时，","全属性提升 50%，持续 10 秒（每 30 秒最多触发一次）。" ]"]
+IdolLiveName "偶像 Live"
+weaponStrength "武器强度："
+idolPowerDescription "解锁并使用任意角色的必杀技。"
+idolPowerName "偶像之力"
+IdolSongDescription ["向垂直上下两个方向飘浮的魔法音符。", "伤害提高[c_green]25%[/color]。", "提高速度和移动宽度。", "音符尺寸提高[c_green]25%[/color]。", "攻击间隔缩短[c_green]20%[/color]。", "音符尺寸提高[c_green]25%[/color]。", "伤害提高[c_green]50%[/color]。"]
+IdolSongName "偶像之歌"
+WhispererDescription ["每10秒获得1层[c_green]低语[/color]（上限[c_green]3[/color]层）。每层每2秒恢复2%HP。受到下一次攻击时，消耗1层低语抵消该次攻击。", "每10秒获得1层[c_green]低语[/color]（上限[c_green]4[/color]层）。每层每2秒恢复2%HP。受到下一次攻击时，消耗1层低语抵消该次攻击。", "每10秒获得1层[c_green]低语[/color]（上限[c_green]5[/color]层）。每层每2秒恢复2%HP。受到下一次攻击时，消耗1层低语抵消该次攻击。"]
+WhispererName "低语者"
+ImDieDescription ["投掷一枚会附着在目标身上的炸弹。目标被击败时，炸弹将会爆炸。"]
+ImDieName "我死了，永远谢谢你"
+inaAttackDesc ["向前方伸出一条触手。", "伤害提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]20%[/color]。", "攻击范围提高[c_green]25%[/color]。", "伤害提高[c_green]50%[/color]。", "命中时附带小幅[c_yellow]击退[/color]。", "向随机方向连锁追加[c_yellow]3[/color]条触手。"]
+inaAttackName "触手召唤"
+WindMagicDescription ["暴击时，急速提高[c_green]1%[/color]（最高20%）。此外，有[c_green]20%[/color]概率对最近的目标施放风之爆裂，造成[c_green]100%[/color]伤害。", "暴击时，急速提高[c_green]1%[/color]（最高20%）。此外，有[c_green]25%[/color]概率对最近的目标施放风之爆裂，造成[c_green]150%[/color]伤害。", "暴击时，急速提高[c_green]1%[/color]（最高20%）。此外，有[c_green]30%[/color]概率对最近的目标施放风之爆裂，造成[c_green]200%[/color]伤害。"]
+inaName "NINOMAE INANIS"
+WindMagicName "风之魔法"
+inaSpecialAttackDesc "在Ina周围召唤8条触手，随后绕身高速旋转，对所有目标造成150%伤害并击退。"
+inaSpecialAttackName "章鱼旋风"
+InfiniteBLDescription ["额外获得20%暴击率。同时暴击伤害提高30%。"]
+InfiniteBLName "真·无限BL剑制"
+woodAxes ["[ "旧斧头","一把用过的伐木半斧。" ]", "[ "石斧"," " ]", "[ "铅斧"," " ]", "[ "铁斧"," " ]", "[ "Myth斧"," " ]", "[ "Promise斧"," " ]", "[ "Advent斧"," " ]", "[ "Justice斧"," " ]", "[ "Hololite斧"," " ]"]
+woodCuttingLevelText "伐木等级："
+WorkaholicDescription ["每击败一个目标，ATK提高[c_green]2%[/color]，持续4秒，上限[c_green]40%[/color]。每次击败目标会刷新持续时间。", "每击败一个目标，ATK提高[c_green]3%[/color]，持续4秒，上限[c_green]60%[/color]。每次击败目标会刷新持续时间。", "每击败一个目标，ATK提高[c_green]4%[/color]，持续4秒，上限[c_green]80%[/color]，同时SPD提高2%，上限40%。每次击败目标会刷新持续时间。"]
+WorkaholicName "工作狂"
+workerDialogue ["[ "管理公告板","你阅读了公告板上写着的说明。" ]", "[ "管理公告板","在这里，你可以招募寻找工作的志愿者！只要管饱，这些工人就会慢慢帮你赚钱。" ]", "[ "管理公告板","首先，你需要支付一笔初始费用把工人派到你这边。之后，只要他们还有体力，无论你是否在这里，他们都会自己继续工作并为你赚取Holo币！" ]", "[ "管理公告板","每个工人各不相同，都有各自的长处和短处。工人拥有以下属性：" ]", "[ "管理公告板","体力——工人在精疲力竭前能持续工作多久。" ]", "[ "管理公告板","效率——他们一次能收集多少Holo币。" ]", "[ "管理公告板","EXP倍率——工人成长和提升的速度有多快。" ]", "[ "管理公告板","最大等级——工人能够成长到的等级上限。" ]", "[ "管理公告板","喂食工人不仅能恢复他们的体力，还能让他们获得EXP。获得一定EXP后，工人就会升级并提升基础属性，例如体力和效率！" ]", "[ "管理公告板","当你的工人升级时，你自己也会通过提升经理等级而成为更优秀的经理。经理等级越高，就能招募到越来越强的工人！" ]", "[ "管理公告板","但空间有限，你同时最多只能拥有10名工人。如果空间不够用了，遗憾的是有些工人可能得离开……若需要腾出空间，可以选择一名工人并请他们退休。" ]", "[ "管理公告板","这些工人会帮你节省大量时间，助力你的冒险，所以一定要好好培养一支优秀的工人团队！" ]"]
+workerEnterName "工人姓名："
+workerFightDialogue ["[ "赌场员工","这里是工人格斗场。你的工人够结实，能在这里活下来吗？" ]", "[ "赌场员工","把赌注押在你的工人身上，看他和其他7名斗士一决高下。最后存活的人获胜。" ]", "[ "赌场员工","战斗期间，你可以向工人发送指令来决定他们的行动。不过要谨慎使用，因为每个指令都有冷却时间。" ]", "[ "赌场员工","每个工人属于不同类型的斗士。有近战型、远程型，也有魔法型。每种类型都有各自的攻击和必杀技，所以派谁上场可得留心。" ]", "[ "赌场员工","我们还提供训练服务，可以提升工人的体力或攻击力，当然这需要花费一些筹码和点数。点数来自工人当前的等级，所以先提高他们的等级来获得更多点数吧。" ]", "[ "赌场员工","这里竞争很激烈，你需要些强力斗士。准备好了就告诉我。" ]", "[ "赌场员工","嗯？这合法吗？懂规矩的话就别问傻问题……" ]"]
+workerFightTiers ["新手赛", "竞技赛", "老将赛", "冠军赛"]
+workerFood "当前想吃："
+workerGains "练壮啦！！！"
+workerGameStats ["等级点数：", "总格斗数：", "总比赛数：", "胜率："]
+workerLeveled "工人升级了！"
+workerLevelText "经理等级："
+workerOptions ["状态", "喂食", "改名", "退休"]
+workerRaceDialogue ["[ "赌场员工","嗨嗨，欢迎来到工人竞速！" ]", "[ "赌场员工","在这里你可以派你的一名……工人参加各种联赛的比赛。选好赛事后先付报名费。" ]", "[ "赌场员工","然后给你的工人加油，争取拿第一名赢奖金。就这么简单。" ]", "[ "赌场员工","比赛中，你的工人会奔跑或游泳，这会消耗精力。按SPACE键为工人加油，他们就会休息恢复精力。" ]", "[ "赌场员工","如果他们精力足够，你也可以按SHIFT键让他们全力冲刺，但这会消耗大量精力。为了拿第一，不择手段！" ]", "[ "赌场员工","如果你的工人表现不行，我们这里也可以训练他们来提高属性。每个工人会根据当前等级获得训练点数。提升工人等级拿到更多点数，再由你决定怎么分配训练。" ]", "[ "赌场员工","同时别把他们累坏了。工人每次参赛，状态都会下降，从而降低整体属性，你肯定不想看到这样。让他们歇歇，换其他工人上场吧。" ]", "[ "赌场员工","最好别把他们压榨得太狠。" ]", "[ "赌场员工","好了，就这些，快上场吧。" ]"]
+workerRaceMenus ["参赛选手", "等级点数：", "比赛场次：", "胜率：", "费用：", "赛道", "赛道 ", "报名费：", "奖金：", "障碍物："]
+workerRaceResults ["获胜了！！！", "输掉了……"]
+workerRacingRaces ["第1场", "第2场", "第3场", "第4场", "第5场", "第6场", "第7场", "第8场"]
+a_akiClearDescription "使用亚绮·罗森塔尔通关关卡模式。"
+a_akiClearName "亚罗纳~！"
+workerRacingTiers ["新手杯", "竞技杯", "老将杯", "冠军杯"]
+workerRemove "要把他送去「小黑屋」吗？"
+a_akiGachikoiDescription "将亚绮·罗森塔尔的粉丝度提升至真爱粉。"
+a_akiGachikoiName "真正的「罗泽队」"
+workerRestart ["重置属性分配并返还全部等级点数？", "重置", "返回"]
+InjectionAsacocoDescription ["每秒损失[c_red]5%[/color]HP（直至剩余1HP），但获得[c_green]40%[/color]ATK。", "每秒损失[c_red]5%[/color]HP（直至剩余1HP），但获得[c_green]60%[/color]ATK。", "每秒损失[c_red]5%[/color]HP（直至剩余1HP），但获得[c_green]80%[/color]ATK。", "获得[c_green]100%[/color]ATK。同时获得200%技能伤害。"]
+a_ameClearDescription "使用Watson Amelia通关关卡模式。"
+a_ameClearName "*嗝*"
+InjectionAsacocoName "注射型早安可可"
+a_ameGachikoiDescription "将Watson Amelia的粉丝度提升至真爱粉。"
+a_ameGachikoiName "真正的「Tea-mate」"
+workerStats ["状态：", "等级：", "体力：", "EXP：", "Holo币速率：", "已收集：", "总计：", "喂食："]
+workerStatus ["精疲力竭", "工作中"]
+a_anyaClearDescription "使用Anya Melfissa通关关卡模式。"
+a_anyaClearName "Otsukeris~"
+a_anyaGachikoiDescription "将Anya Melfissa的粉丝度提升至真爱粉。"
+a_anyaGachikoiName "真正的「Melfriend」"
+workerTrainButtons ["训练", "重置"]
+a_aquaClearDescription "使用凑阿库娅通关关卡模式。"
+a_aquaClearName "KonAqua！"
+workerWarning "警告：一旦退休，你将无法再找回这名工人！"
+a_aquaGachikoiDescription "将凑阿库娅的粉丝度提升至真爱粉。"
+a_aquaGachikoiName "真正的「阿库娅船员」"
+a_area15Description "击败第4关的Boss。"
+a_area15Name "15号区域"
+a_areYouEvenThereDescription "在菜单外不进行任何操作，并存活30秒。"
+a_areYouEvenThereName "你人还在吗？"
+a_artblockDescription "在Iofi的必杀技持续的整整20秒内不画任何东西。"
+a_artblockName "创作瓶颈"
+a_ayameClearDescription "使用百鬼绫目通关关卡模式。"
+a_ayameClearName "是余哦！"
+a_ayameGachikoiDescription "将百鬼绫目的粉丝度提升至真爱粉。"
+a_ayameGachikoiName "真正的「百鬼组」"
+a_azkiClearDescription "使用AZKi通关关卡模式。"
+a_azkiClearName "Kon AZKi！"
+a_azkiGachikoiDescription "将AZKi的粉丝度提升至真爱粉。"
+a_azkiGachikoiName "真正的「开拓者」"
+a_bae10Description "使用Hakos Baelz坚持到10分钟。"
+XPotatoDescription ["投掷一颗在屏幕上弹跳后爆炸成X形的土豆。", "X形爆炸尺寸提高[c_green]20%[/color]。", "投掷[c_green]2[/color]颗土豆。", "伤害与速度提高[c_green]30%[/color]。", "攻击间隔缩短[c_green]15%[/color]，并移除命中次数上限。", "土豆与X形爆炸尺寸提高[c_green]30%[/color]。", "投掷[c_green]4[/color]颗土豆。"]
+a_bae10Name "那不是Dollrys"
+XPotatoName "X土豆"
+a_baeClearDescription "使用Hakos Baelz通关关卡模式。"
+a_baeClearName "Boom Boom Boom!"
+a_baeGachikoiDescription "将Hakos Baelz的粉丝度提升至真爱粉。"
+a_baeGachikoiName "真正的「Brats」"
+a_barebonesDescription "不携带任何道具通关一个关卡。"
+a_barebonesName "极简通关"
+a_biggerDescription "拾取范围达到500%。"
+a_biggerName "还要更大。"
+a_bullethellDescription "在不受到任何投射物伤害的情况下通关一个困难关卡。"
+a_bullethellName "弹幕高手"
+yagoostatueDescription "摧毁一座YAGOO雕像。"
+a_burgerDescription "在单局游戏中吃掉超过50个汉堡。"
+a_burgerName "汉堡之国耶！"
+yagoostatueName "好的……"
+a_calli10Description "使用Mori Calliope坚持到10分钟。"
+a_calli10Name "我喜欢棉花糖味"
+a_calliClearDescription "使用Mori Calliope通关关卡模式。"
+yesno ["是", "否"]
+a_calliClearName "Big Ups!"
+a_calliGachikoiDescription "将Mori Calliope的粉丝度提升至真爱粉。"
+a_calliGachikoiName "真正的「Dead Beat」"
+a_chocoClearDescription "使用愈月巧可通关关卡模式。"
+a_chocoClearName "我可爱的学生们~"
+a_chocoGachikoiDescription "将愈月巧可的粉丝度提升至真爱粉。"
+a_chocoGachikoiName "真正的「巧可伴侣」"
+a_cocoClearDescription "使用桐生可可通关关卡模式。"
+a_cocoClearName "GMMF!"
+a_cocoGachikoiDescription "将桐生可可的粉丝度提升至真爱粉。"
+a_cocoGachikoiName "真正的「龙之子」"
+a_companionDescription "在Holo小屋获得一只宠物。"
+a_companionName "终身伴侣"
+YubiYubiDescription ["每12秒，沁音会洗脑目标。击败被洗脑的目标可获得1根[c_orange]手指[/color]（上限30根）。每根[c_orange]手指[/color]使急速提高[c_green]0.5%[/color]，持续7秒。", "每12秒，沁音会洗脑目标。击败被洗脑的目标可获得1根[c_orange]手指[/color]（上限30根）。每根[c_orange]手指[/color]使急速提高[c_green]0.75%[/color]，持续7秒。", "每12秒，沁音会洗脑目标。击败被洗脑的目标可获得1根[c_orange]手指[/color]（上限30根）。每根[c_orange]手指[/color]使急速提高[c_green]1%[/color]，持续7秒。"]
+a_dahlahDescription "击败第4关（困难）的Boss。"
+a_dahlahName "Dah Lah"
+YubiYubiName "沁音洗脑"
+a_diginDescription "制作一道料理。"
+a_diginName "开动啦！"
+a_donttouchDescription "5分钟内不受到任何伤害。"
+a_donttouchName "别碰我"
+YummyDescription ["食物掉落率提高[c_green]50%[/color]。进食时获得[c_green]40%[/color]ATK、[c_green]15%[/color]SPD和[c_green]5%[/color]暴击率，持续8秒。", "食物掉落率提高[c_green]75%[/color]。进食时获得[c_green]60%[/color]ATK、[c_green]25%[/color]SPD和[c_green]10%[/color]暴击率，持续8秒。", "食物掉落率提高[c_green]100%[/color]。进食时获得[c_green]80%[/color]ATK、[c_green]35%[/color]SPD和[c_green]15%[/color]暴击率，持续8秒。"]
+a_employeeDescription "将一名工人提升至其最大等级。"
+a_employeeName "月度最佳员工"
+YummyName "真香"
+a_fasterDescription "赢得一场工人竞速赛。"
+a_fasterName "再快点！！！"
+a_faunaClearDescription "使用Ceres Fauna通关关卡模式。"
+a_faunaClearName "呜~~~~~~"
+a_faunaGachikoiDescription "将Ceres Fauna的粉丝度提升至真爱粉。"
+a_faunaGachikoiName "真正的「小树苗」"
+a_findLettersDescription "找到10封粉丝信。"
+a_findLettersName "现在把它们全找齐吧"
+a_fishfearmeDescription "在钓鱼小游戏中达成10连击。"
+a_fishfearmeName "鱼见我都怕"
+a_flareClearDescription "使用不知火芙蕾雅通关关卡模式。"
+a_flareClearName "Kon Nui！"
+a_flareGachikoiDescription "将不知火芙蕾雅的粉丝度提升至真爱粉。"
+a_flareGachikoiName "真正的「精灵友」"
+a_fubukiClearDescription "使用白上吹雪通关关卡模式。"
+a_fubukiClearName "Kon Kon Kitsune！"
+a_fubukiGachikoiDescription "将白上吹雪的粉丝度提升至真爱粉。"
+zetaAttackDesc ["发射高速穿透子弹。若Zeta处于隐身状态，手枪将变为大范围瞬发散射。", "伤害提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "发射[c_green]3[/color]发子弹。", "附带小幅[c_yellow]击退[/color]效果。", "子弹速度与伤害提高[c_green]33%[/color]。", "子弹每次命中敌人时，伤害提高[c_green]10%[/color]，最高100%。"]
+a_fubukiGachikoiName "真正的「素昆布」"
+zetaAttackName "消音手枪"
+zetaName "VESTIA ZETA"
+a_fullCollabDescription "在1局游戏中获得4件联动武器。"
+a_fullCollabName "满配联动"
+zetaSpecialAttackDesc "进入隐身状态，持续8秒。隐身期间，Zeta不会受到伤害，且所有目标停止朝Zeta移动。"
+zetaSpecialAttackName "潜行模式"
+a_fullyLoadedDescription "完成武器库收集。"
+a_fullyLoadedName "全副武装"
+a_gamblingDescription "进入兔田赌场。"
+a_gamblingName "开赌咯！"
+a_guraClearDescription "使用Gawr Gura通关关卡模式。"
+a_guraClearName "A"
+a_guraGachikoiDescription "将Gawr Gura的粉丝度提升至真爱粉。"
+a_guraGachikoiName "真正的「Chumbud」"
+a_haatoClearDescription "使用赤井心通关关卡模式。"
+a_haatoClearName "大大红心！"
+a_haatoGachikoiDescription "将赤井心的粉丝度提升至真爱粉。"
+a_haatoGachikoiName "真正的「心豚」"
+a_hallucinatedDescription "携带5级Halu通关。"
+a_hallucinatedName "产生幻觉"
+a_hammertimeDescription "使用金锤。"
+a_hammertimeName "锤子时间到"
+a_hardcoreGamerDescription "在硬核模式下通关一个关卡。"
+a_hardcoreGamerName "硬核玩家"
+a_harvestDescription "收获一株作物。"
+a_harvestName "丰收时刻"
+a_heyheyDescription "骚扰另一名成员。"
+a_heyheyName "Hey Hey"
+a_highwayrobberyDescription "一次性从工人那里收取100,000Holo币。"
+a_highwayrobberyName "拦路抢劫"
+a_howcouldyouDescription "让一名工人退休。"
+a_howcouldyouName "你怎么能这样……"
+a_huhDescription "啊？"
+a_huhName "诶？"
+a_iampekoDescription "击败第5关的Boss。"
+a_iampekoName "我就是……Peko！"
+a_iDidItDescription "携带5级Halu存活至30分钟。"
+a_iDidItName "我做到了。"
+a_ina10Description "使用Ninomae Ina'nis坚持到10分钟。"
+a_ina10Name "对不起"
+a_inaClearDescription "使用Ninomae Ina'nis通关关卡模式。"
+a_inaClearName "Ina Ina Ina！"
+a_inaGachikoiDescription "将Ninomae Ina'nis的粉丝度提升至真爱粉。"
+a_inaGachikoiName "真正的「章鱼达知」"
+a_iofiClearDescription "使用Airani Iofifteen通关关卡模式。"
+a_iofiClearName "OBISA!"
+a_iofiGachikoiDescription "将Airani Iofifteen的粉丝度提升至真爱粉。"
+a_iofiGachikoiName "真正的「Ioforia」"
+a_irys10Description "使用IRyS坚持到10分钟。"
+a_irys10Name "虚拟歌手"
+a_irysClearDescription "使用IRyS通关关卡模式。"
+a_irysClearName "希望降临！"
+a_irysGachikoiDescription "将IRyS的粉丝度提升至真爱粉。"
+a_irysGachikoiName "真正的「IRyStocrat」"
+a_jackpotDescription "在老虎机中赢取头奖。"
+a_jackpotName "5%的赌徒"
+a_justRNGDescription "强化 +1 → +2 失败。"
+a_justRNGName "纯粹看脸"
+a_kaelaClearDescription "使用Kaela Kovalskia通关关卡模式。"
+a_kaelaClearName "Otsulemao~"
+a_kaelaGachikoiDescription "将Kaela Kovalskia的粉丝度提升至真爱粉。"
+a_kaelaGachikoiName "真正的「Pemaloe」"
+a_kanataClearDescription "使用天音彼方通关关卡模式。"
+a_kanataClearName "50kg握力"
+a_kanataGachikoiDescription "将天音彼方的粉丝度提升至真爱粉。"
+a_kanataGachikoiName "真正的「平民」"
+a_kiara10Description "使用Takanashi Kiara坚持到10分钟。"
+a_kiara10Name "小鸡倒下"
+a_kiaraClearDescription "使用Takanashi Kiara通关关卡模式。"
+a_kiaraClearName "Kikkeriki！"
+a_kiaraGachikoiDescription "将Takanashi Kiara的粉丝度提升至真爱粉。"
+a_kiaraGachikoiName "真正的「KFP」"
+a_koboClearDescription "使用Kobo Kanaeru通关关卡模式。"
+a_koboClearName "我在水底啦"
+a_koboGachikoiDescription "将Kobo Kanaeru的粉丝度提升至真爱粉。"
+a_koboGachikoiName "真正的「Koboker」"
+a_korone10Description "使用戌神沁音坚持到10分钟。"
+a_korone10Name "Hey Guys~"
+a_koroneClearDescription "使用戌神沁音通关关卡模式。"
+a_koroneClearName "手指手指！"
+a_koroneGachikoiDescription "将戌神沁音的粉丝度提升至真爱粉。"
+a_koroneGachikoiName "真正的「Koronesuki」"
+a_kroniiClearDescription "使用Ouro Kronii通关关卡模式。"
+a_kroniiClearName "GWAK！"
+a_kroniiGachikoiDescription "将Ouro Kronii的粉丝度提升至真爱粉。"
+a_kroniiGachikoiName "真正的「Kronie」"
+a_legalRightDescription "赢得一场工人格斗赛。"
+a_legalRightName "这合法对吧？"
+a_lookImOnTVDescription "观看电视10秒。"
+a_lookImOnTVName "快看我上电视啦"
+a_lovenatureDescription "每种作物至少收获一个。"
+a_lovenatureName "热爱自然"
+a_luckyDayDescription "打开一个超级宝箱。"
+a_luckyDayName "幸运日"
+a_lunaClearDescription "使用姬森璐娜通关关卡模式。"
+a_lunaClearName "辛苦了nora呢"
+a_lunaGachikoiDescription "将姬森璐娜的粉丝度提升至真爱粉。"
+a_lunaGachikoiName "真正的「璐骑士」"
+a_marineClearDescription "使用宝钟玛琳通关关卡模式。"
+a_marineClearName "出航~！"
+a_marineGachikoiDescription "将宝钟玛琳的粉丝度提升至真爱粉。"
+a_marineGachikoiName "真正的「宝钟一味」"
+a_matsuriClearDescription "使用夏色祭通关关卡模式。"
+a_matsuriClearName "哇咻！哇咻！"
+a_matsuriGachikoiDescription "将夏色祭的粉丝度提升至真爱粉。"
+a_matsuriGachikoiName "真正的「祭丝」"
+a_melClearDescription "使用夜空梅露通关关卡模式。"
+a_melClearName "咬咬！"
+a_melGachikoiDescription "将夜空梅露的粉丝度提升至真爱粉。"
+a_melGachikoiName "真正的「咬民」"
+a_mikoClearDescription "使用樱巫女通关关卡模式。"
+a_mikoClearName "喵哈喽！"
+a_mikoGachikoiDescription "将樱巫女的粉丝度提升至真爱粉。"
+a_mikoGachikoiName "真正的「35P」"
+a_millionaireDescription "单局得分达到100万以上。"
+a_millionaireName "百万富翁"
+a_mioClearDescription "使用大神澪通关关卡模式。"
+a_mioClearName "是我哦，是我哦！"
+a_mioGachikoiDescription "将大神澪的粉丝度提升至真爱粉。"
+a_mioGachikoiName "真正的「Miofa」"
+a_moonaClearDescription "使用Moona Hoshinova通关关卡模式。"
+a_moonaClearName "Moon Moon~ 是Moonafic哦！"
+a_moonaGachikoiDescription "将Moona Hoshinova的粉丝度提升至真爱粉。"
+a_moonaGachikoiName "真正的「Moonafic」"
+a_mumeiClearDescription "使用Nanashi Mumei通关关卡模式。"
+a_mumeiClearName "我忘了"
+a_mumeiGachikoiDescription "将Nanashi Mumei的粉丝度提升至真爱粉。"
+a_mumeiGachikoiName "真正的「Hooman」"
+a_muscleDescription "在单局游戏中累计受到超过500点伤害。"
+a_muscleName "肌肉！"
+a_MythOrTreatDescription "击败第3关（困难）的Boss。"
+a_MythOrTreatName "糖果发完啦"
+a_noelClearDescription "使用白银诺艾尔通关关卡模式。"
+a_noelClearName "Kon Muscle！"
+a_noelGachikoiDescription "将白银诺艾尔的粉丝度提升至真爱粉。"
+a_noelGachikoiName "真正的「团员桑」"
+a_nomainDescription "保持主武器仅为1级通关一个关卡。"
+a_nomainName "不靠主武器"
+a_nothoughtsDescription "升级时不刷新，且始终只选择第一个选项通关一个关卡。"
+a_nothoughtsName "大脑放空"
+a_notTakingAnyChancesDescription "在单局游戏中达到100%暴击率。"
+a_notTakingAnyChancesName "绝不靠运气"
+a_obliteratedDescription "在10秒内击败10分钟或20分钟Boss。"
+a_obliteratedName "灰飞烟灭"
+a_okayuClearDescription "使用猫又小粥通关关卡模式。"
+a_okayuClearName "嚼嚼……小粥！"
+a_okayuGachikoiDescription "将猫又小粥的粉丝度提升至真爱粉。"
+a_okayuGachikoiName "真正的「饭团众」"
+a_ollie10Description "使用Kureiji Ollie坚持到10分钟。"
+a_ollie10Name "Otsucrazy!"
+a_ollieClearDescription "使用Kureiji Ollie通关关卡模式。"
+a_ollieClearName "僵尸晚上好！"
+a_ollieGachikoiDescription "将Kureiji Ollie的粉丝度提升至真爱粉。"
+a_ollieGachikoiName "真正的「Zomrade」"
+a_oneMoreDescription "用鸡羽复活3次后通关关卡模式。"
+a_oneMoreName "再来一条命"
+a_operationsDescription "在第4关（困难）中不答错任何题目。"
+a_operationsName "运算顺序"
+a_oraoraDescription "升级时选择「急速属性提升」选项10次。"
+a_oraoraName "欧啦啦啦"
+a_pacifistDescription "让一个Boss存活5分钟以上。"
+a_pacifistName "和平主义者"
+a_painPekoDescription "丢弃一件超级道具。"
+a_painPekoName "Pain Peko"
+a_partTimeJobDescription "购买商店中的全部升级项目。"
+a_partTimeJobName "打工兼职"
+a_payToWinDescription "将任意一件武器强化至+10。"
+a_payToWinName "氪金制胜"
+a_pekoraClearDescription "使用兔田佩克拉通关关卡模式。"
+a_pekoraClearName "Konpeko！Konpeko！Konpeko！"
+a_pekoraGachikoiDescription "将兔田佩克拉的粉丝度提升至真爱粉。"
+a_pekoraGachikoiName "真正的「野兔」"
+a_petDogDescription "使用Watson Amelia摸摸Bubba。"
+a_petDogName "可以摸狗狗"
+a_plentyoffishDescription "每种鱼至少钓到一条。"
+a_plentyoffishName "海里的鱼多着呢"
+a_powerLevellingDescription "在1秒内连续升级5次。"
+a_powerLevellingName "光速练级"
+a_queenJumpDescription "通关苦难之塔。"
+a_queenJumpName "跳跃女王"
+a_rawstrengthDescription "不拾取任何回复道具通关一个（困难）关卡。"
+a_rawstrengthName "纯凭蛮力"
+a_reineClearDescription "使用Pavolia Reine通关关卡模式。"
+a_reineClearName "请注意！"
+a_reineGachikoiDescription "将Pavolia Reine的粉丝度提升至真爱粉。"
+a_reineGachikoiName "真正的「MERAKyat」"
+a_rhythmmasterDescription "在钓鱼小游戏中达成50连击。"
+a_rhythmmasterName "节奏大师"
+a_risuClearDescription "使用Ayunda Risu通关关卡模式。"
+a_risuClearName "抖抖加油Risu~！"
+a_risuGachikoiDescription "将Ayunda Risu的粉丝度提升至真爱粉。"
+a_risuGachikoiName "真正的「Risuner」"
+a_robocoClearDescription "使用萝卜子通关关卡模式。"
+a_robocoClearName "哈喽波~"
+a_robocoGachikoiDescription "将萝卜子的粉丝度提升至真爱粉。"
+a_robocoGachikoiName "真正的「萝卜丝」"
+a_sana10Description "使用Tsukumo Sana坚持到10分钟。"
+introText ["在20XX年，一场意想不到的网络席卷开始了。", "一群新的偶像出现在互联网上，\n被称为虚拟偶像。", "起初人们持怀疑态度，但随着时间推移，\n这些虚拟偶像汇聚了大量粉丝。", "许多人深深爱上了这些「VTuber」。", "然而某天，一股邪恶势力悄然而至，\n利用了粉丝们以及他们的爱。", "邪恶势力洗脑了粉丝，将他们变成\n被自身爱意蒙蔽的无脑爪牙。", "VTuber们明白，必须帮助自己的粉丝\n恢复理智。", "于是，她们的旅程就此展开……\n\n……为了拯救粉丝！"]
+a_sana10Name "解除限制器！"
+a_sanaClearDescription "使用Tsukumo Sana通关关卡模式。"
+a_sanaClearName "Sana永远存在！"
+a_sanaGachikoiDescription "将Tsukumo Sana的粉丝度提升至真爱粉。"
+InugamiEnduranceDescription ["受到的伤害降低[c_green]10%[/color]。每20秒一次，若受到攻击则获得[c_orange]报复[/color]效果，临时提高ATK[c_green]20%[/color]并获得更多伤害减免。", "受到的伤害降低[c_green]20%[/color]。每20秒一次，若受到攻击则获得[c_orange]报复[/color]效果，临时提高ATK[c_green]40%[/color]并获得更多伤害减免。", "受到的伤害降低[c_green]30%[/color]。每20秒一次，若受到攻击则获得[c_orange]报复[/color]效果，临时提高ATK[c_green]60%[/color]并获得更多伤害减免。"]
+a_sanaGachikoiName "真正的「Sanallite」"
+InugamiEnduranceName "耐力"
+a_scammedDescription "获得100,000枚兔田筹码。"
+a_scammedName "被坑惨了"
+a_shinyfishDescription "钓到一条闪光鱼。"
+a_shinyfishName "全都要抓到"
+a_shion10Description "使用紫咲诗音坚持到10分钟。"
+a_shion10Name "雌小鬼之力"
+a_shionClearDescription "使用紫咲诗音通关关卡模式。"
+a_shionClearName "呐~~~~~~~~~~~~~"
+a_shionGachikoiDescription "将紫咲诗音的粉丝度提升至真爱粉。"
+a_shionGachikoiName "真正的「盐子」"
+a_skillissueDescription "在没有任何角色技能的情况下通关关卡模式（关闭粉丝度）。"
+a_skillissueName "菜就多练"
+a_soloBeaterDescription "仅使用主武器通关。"
+a_soloBeaterName "独行玩家"
+a_soraClearDescription "使用时乃空通关关卡模式。"
+a_soraClearName "嗯嗯~！"
+a_soraGachikoiDescription "将时乃空的粉丝度提升至真爱粉。"
+a_soraGachikoiName "真正的「空友」"
+a_stampHuntingDescription "在1局游戏中出售10个印章。"
+a_stampHuntingName "印章猎人"
+a_stealfishDescription "从另一名Hololive成员那里偷一条鱼。"
+a_stealfishName "谢啦这条鱼"
+a_subaruClearDescription "使用大空昴通关关卡模式。"
+a_subaruClearName "阿吉马鲁！阿吉马鲁！"
+a_subaruGachikoiDescription "将大空昴的粉丝度提升至真爱粉。"
+a_subaruGachikoiName "真正的「昴友」"
+a_suiseiClearDescription "使用星街彗星通关关卡模式。"
+a_suiseiClearName "今天也很可爱！"
+a_suiseiGachikoiDescription "将星街彗星的粉丝度提升至真爱粉。"
+a_suiseiGachikoiName "真正的「星咏者」"
+a_tankclassDescription "在1局游戏中HP超过500。"
+a_tankclassName "坦克职业"
+a_thankYouDescription "完整看完制作人员名单。"
+a_thankYouName "谢谢你"
+iofiAttackDesc ["向前方挥舞巨大的画笔。", "伤害提高[c_green]20%[/color]。", "挥舞画笔[c_green]2[/color]次。", "攻击尺寸提高[c_green]20%[/color]。", "挥舞画笔[c_green]3[/color]次。", "攻击尺寸提高[c_green]25%[/color]。", "用颜料覆盖目标，使其受到的暴击率提高[c_green]15%[/color]。目标还可能在地面留下颜料，造成50%武器伤害。"]
+a_towaClearDescription "使用常暗永远通关关卡模式。"
+a_towaClearName "KonYappi~！"
+iofiAttackName "画笔"
+iofiName "AIRANI IOFIFTEEN"
+a_towaGachikoiDescription "将常暗永远的粉丝度提升至真爱粉。"
+a_towaGachikoiName "真正的「常暗眷属」"
+a_trueRNGDescription "在1局游戏中强化失败5次。"
+iofiSpecialAttackDesc "给画布上色吧！按下主按钮或副按钮作画并造成伤害。"
+iofiSpecialAttackName "开画！"
+a_trueRNGName "真正的看脸"
+a_watameClearDescription "使用角卷绵芽通关关卡模式。"
+a_watameClearName "Yo Yo Yo!"
+a_watameGachikoiDescription "将角卷绵芽的粉丝度提升至真爱粉。"
+a_watameGachikoiName "真正的「绵芽粉」"
+a_welcomehomeDescription "前往Holo小屋。"
+a_welcomehomeName "欢迎回家！"
+a_welltrainedDescription "经理等级达到4级。"
+irysAttackDesc ["发射双重光与暗的冲击波。", "伤害提高[c_green]20%[/color]。", "攻击范围提高[c_green]50%[/color]。每道冲击波可额外穿透[c_green]+3[/color]次。", "攻击间隔缩短[c_green]25%[/color]。", "可以[c_yellow]穿透[/color]目标。", "伤害提高[c_green]33%[/color]。", "冲击波变为短光束，可连续命中多次。"]
+irysAttackName "拿非利冲击"
+a_welltrainedName "训练有素"
+a_zenLossDescription "在剩余兔田筹码为0时于赌场游戏中落败。"
+irysName "IRYS"
+irysSpecialAttackDesc "希望自屏幕上方降临，随后爆炸造成250%伤害。"
+a_zenLossName "全赔光"
+irysSpecialAttackName "希望降临"
+a_zeta10Description "使用Vestia Zeta坚持到10分钟。"
+a_zeta10Name "小小的恶作剧"
+a_zetaClearDescription "使用Vestia Zeta通关关卡模式。"
+a_zetaClearName "Zetamin"
+a_zetaGachikoiDescription "将Vestia Zeta的粉丝度提升至真爱粉。"
+a_zetaGachikoiName "真正的「Zecretary」"
+AbsoluteWallDescription ["召唤Hololive长城。有小概率抵挡投射物。"]
+AbsoluteWallName "绝对壁垒"
+AcerolaJuiceDescription ["进食时，梅露会喝下针叶樱桃汁，5秒内ATK与SPD提高[c_green]30%[/color]。接下来的[c_green]4[/color]次主武器攻击附带[c_yellow]吸血[/color]。", "进食时，梅露会喝下针叶樱桃汁，5秒内ATK与SPD提高[c_green]40%[/color]。接下来的[c_green]6[/color]次主武器攻击附带[c_yellow]吸血[/color]。", "进食时，梅露会喝下针叶樱桃汁，5秒内ATK与SPD提高[c_green]50%[/color]。接下来的[c_green]8[/color]次主武器攻击附带[c_yellow]吸血[/color]。"]
+AcerolaJuiceName "针叶樱桃汁"
+achievementButtons ["成就", "粉丝度", "粉丝信", "退出", "????"]
+achTexts ["已解锁：", "完成度："]
+achType ["常规", "角色专属"]
+itemDrop "丢弃"
+itemTake "拾取"
+JingisukanDescription ["[ "向四周抛洒美味的成吉思汗烤羊肉。站在成吉思汗烤肉区域内每秒恢复3HP","（视为食物治疗）。同时最大HP提高50。" ]"]
+JingisukanName "成吉思汗烤肉"
+aimTutorial "左键切换或使用右摇杆瞄准"
+kaelaAttackDesc ["向前方挥舞铁锤。", "伤害提高[c_green]30%[/color]。", "攻击尺寸提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "附带小幅[c_yellow]击退[/color]效果。", "伤害与攻击尺寸提高[c_green]30%[/color]。", "伤害提高[c_green]30%[/color]。有[c_green]30%[/color]概率从目标身上敲出数块矿物，每块造成武器伤害的[c_green]40%[/color]。"]
+akiAttackDesc ["向最近以及随机的目标派出Aik并发射光束。", "伤害提高[c_green]20%[/color]。", "光束尺寸提高[c_green]20%[/color]。", "派出[c_green]3[/color]只Aik。", "攻击间隔缩短[c_green]15%[/color]。", "派出[c_green]4[/color]只Aik。", "变为十字形光束。伤害与光束尺寸提高[c_green]30%[/color]。有概率施加减益效果，使目标DEF降低[c_green]30%[/color]。"]
+akiAttackName "Aik"
+kaelaAttackName "铁匠锤"
+kaelaName "KAELA KOVALSKIA"
+akiName "亚绮·罗森塔尔"
+akiSpecialAttackDesc "吟唱异世界民谣，召唤玫瑰花瓣风暴，每片花瓣造成50%伤害并施加20%减速，同时每秒恢复20%HP。"
+kaelaSpecialAttackDesc "生成一座最稀有材料矿床，受击时对所有目标造成300%伤害。完全开采后，Kaela会获得幸福状态，10秒内ATK、SPD、急速提高50%。"
+akiSpecialAttackName "Shallys"
+kaelaSpecialAttackName "最稀有的材料"
+KanaCocoDescription ["喷吐蕴含50kg（？）力量的火焰。同时所有攻击伤害乘以[c_green]1.3[/color]倍。"]
+AlienBrainwashingDescription ["[ "每15秒释放一道洗脑波，造成[c_green]200%[/color]伤害并安抚目标（上限[c_green]10[/color]个），持续3秒。每洗脑1个目标，","在15秒内获得1%暴击率。" ]", "[ "每15秒释放一道洗脑波，造成[c_green]300%[/color]伤害并安抚目标（上限[c_green]15[/color]个），持续3秒。每洗脑1个目标，","在15秒内获得1%暴击率。" ]", "[ "每15秒释放一道洗脑波，造成[c_green]400%[/color]伤害并安抚目标（上限[c_green]20[/color]个），持续3秒。每洗脑1个目标，","在15秒内获得1%暴击率。" ]"]
+AlienBrainwashingName "外星人洗脑"
+KanaCocoName "圣火"
+kanataAttackDesc ["向前方投掷手里剑。", "伤害提高[c_green]20%[/color]。", "投掷距离提高[c_green]33%[/color]。", "投掷[c_green]2[/color]枚手里剑。", "攻击尺寸提高[c_green]25%[/color]。", "投掷[c_green]4[/color]枚手里剑。", "提高每枚手里剑的[c_green]命中频率[/color]，但略微降低单次命中伤害。"]
+allAchievementDescription "完成全部成就。然后出门透透气吧。"
+allAchievementName "找点帮助吧。"
+kanataAttackName "天使手里剑"
+kanataName "天音彼方"
+kanataSpecialAttackDesc "每秒缓慢恢复10%HP，同时区域内所有目标在10秒内持续受到伤害，并有20%概率被眩晕。"
+kanataSpecialAttackName "天界之歌"
+KeyBindButtons ["确认/锁定方向", "取消/必杀技", "左", "右", "上", "下", "辅助", "全部设置"]
+kiaraAttackDesc ["向前方进行近距离斩击。", "伤害提高[c_green]20%[/color]。", "攻击范围提高[c_green]25%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "每次斩击可命中[c_green]2[/color]次。", "伤害提高[c_green]20%[/color]。", "剑身燃起烈焰，可连续命中多次。同时在命中的目标脚下留下燃烧的火焰。"]
+ameAttackDesc ["向前方发射3发子弹。", "额外发射[c_green]2[/color]发子弹，且每发子弹额外穿透[c_green]+1[/color]次。", "伤害提高[c_green]20%[/color]。", "达到命中上限后，子弹将会弹射。", "每发子弹额外穿透[c_green]+1[/color]次。攻击间隔缩短[c_green]25%[/color]。", "伤害提高[c_green]20%[/color]。", "在接下来的2秒内，目标受到的所有伤害的15%将被储存于时间中。随后，目标将受到储存的全部伤害。"]
+kiaraAttackName "不死鸟之剑"
+kiaraName "TAKANASHI KIARA"
+ameAttackName "手枪射击"
+ameName "AMELIA WATSON"
+ameSpecialAttackDesc "10秒内使所有目标移速降低80%，同时手枪射击速度提高50%。"
+kiaraSpecialAttackDesc "引爆不死鸟之焰并获得持续15秒的不死鸟增益。若HP归零，Kiara会完全恢复。"
+ameSpecialAttackName "时间减缓"
+kiaraSpecialAttackName "不死鸟之炎"
+KlutzDescription ["所有多重射击武器每次攻击时，有30%概率额外发射[c_green]1[/color]个投射物。", "所有多重射击武器每次攻击时，有30%概率额外发射[c_green]2[/color]个投射物。", "所有多重射击武器每次攻击时，有30%概率额外发射[c_green]3[/color]个投射物。"]
+KlutzName "传说级偶像"
+KnightDanceDescription ["[ "获得在移动或受伤时积攒的舞蹈槽。积满后，诺艾尔释放神圣光环，持续10秒造成[c_green]50%[/color]伤害。每10点最大HP，","光环伤害与范围提高3%。" ]", "[ "获得在移动或受伤时积攒的舞蹈槽。积满后，诺艾尔释放神圣光环，持续10秒造成[c_green]100%[/color]伤害。每10点最大HP，","光环伤害与范围提高3%。" ]", "[ "获得在移动或受伤时积攒的舞蹈槽。积满后，诺艾尔释放神圣光环，持续10秒造成[c_green]150%[/color]伤害。每10点最大HP，","光环伤害与范围提高3%。" ]"]
+KnightDanceName "骑士之舞"
+KnockbackModDescription "+击退效果"
+KnockbackStickerDescription ["武器附带小幅[c_yellow]击退[/color]。若已拥有该效果，则击退力度提高[c_green]30%[/color]。", "武器附带小幅[c_yellow]击退[/color]。若已拥有该效果，则击退力度提高[c_green]50%[/color]。", "武器附带小幅[c_yellow]击退[/color]。若已拥有该效果，则击退力度提高[c_green]100%[/color]。"]
+KnockbackStickerName "击退印章"
+AngelicGorillaDescription ["若目标受到任意攻击超过15次命中，自然回复量提高[c_green]5[/color]HP，并在10秒内ATK提高[c_green]20%[/color]。", "若目标受到任意攻击超过15次命中，自然回复量提高[c_green]7[/color]HP，并在10秒内ATK提高[c_green]20%[/color]。", "若目标受到任意攻击超过15次命中，自然回复量提高[c_green]10[/color]HP，并在10秒内ATK提高[c_green]20%[/color]。"]
+AngelicGorillaName "天使与猩猩之力"
+koboAttackDesc ["向前方挥舞雨伞。", "伤害提高[c_green]20%[/color]。", "攻击尺寸提高[c_green]20%[/color]。", "附带小幅[c_yellow]击退[/color]效果。", "攻击间隔缩短[c_green]15%[/color]。", "伤害与攻击尺寸提高[c_green]25%[/color]。", "向前方呈扇形泼洒雨滴。"]
+AngelicVoiceDescription ["当彼方达成50次命中后，获得持续10秒的增益效果：SPD提高[c_green]20%[/color]，且所有攻击有[c_green]10%[/color]概率额外命中一次。", "当彼方达成50次命中后，获得持续10秒的增益效果：SPD提高[c_green]30%[/color]，且所有攻击有[c_green]20%[/color]概率额外命中一次。", "当彼方达成50次命中后，获得持续10秒的增益效果：SPD提高[c_green]40%[/color]，且所有攻击有[c_green]30%[/color]概率额外命中一次。"]
+AngelicVoiceName "天界之声"
+koboAttackName "雨伞"
+koboName "KOBO KANAERU"
+koboSpecialAttackDesc "淹没该区域，使所有目标减速75%并在10秒内持续造成伤害。期间Kobo每秒恢复5%HP，SPD提高100%。"
+koboSpecialAttackName "水底世界"
+KonKonDescription ["获得10%闪避攻击概率。闪避时，有[c_green]60%[/color]概率制造噪声爆裂，造成[c_green]125%[/color]伤害。", "获得10%闪避攻击概率。闪避时，有[c_green]70%[/color]概率制造噪声爆裂，造成[c_green]150%[/color]伤害。", "获得10%闪避攻击概率。闪避时，有[c_green]80%[/color]概率制造噪声爆裂，造成[c_green]175%[/color]伤害。"]
+KonKonName "Kon Kon"
+koroneAttackDesc ["向前方随机锥形区域出拳。", "攻击范围提高[c_green]25%[/color]。", "伤害提高[c_green]30%[/color]。", "出拳次数增加[c_green]1[/color]次。", "攻击范围提高[c_green]25%[/color]。略微拓宽沁音的出拳范围。", "出拳次数增加[c_green]2[/color]次。", "组合拳之间的间隔缩短[c_green]50%[/color]。"]
+koroneAttackName "欧啦哟！"
+koroneName "戌神沁音"
+koroneSpecialAttackDesc "召唤成波爆发的巨型手指。被击败的目标将被夺走手指。"
+koroneSpecialAttackName "结局制作时间！"
+AnkimoDescription ["召唤Ankimo。Ankimo会跑向距空最近的目标并将其拉开。被拉开的目标有[c_green]20%[/color]概率被定身3秒。", "召唤Ankimo。Ankimo会跑向距空最近的目标并将其拉开。被拉开的目标有[c_green]25%[/color]概率被定身3秒。", "召唤Ankimo。Ankimo会跑向距空最近的目标并将其拉开。被拉开的目标有[c_green]30%[/color]概率被定身3秒。"]
+AnkimoName "Ankimo"
+kroniiAttackDesc ["用长指针向前刺击，并用短指针刺向随机目标。", "攻击范围提高[c_green]20%[/color]。", "伤害提高[c_green]30%[/color]。", "攻击间隔缩短[c_green]10%[/color]。", "攻击范围提高[c_green]30%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "伤害提高[c_green]50%[/color]，并[c_blue]眩晕[/color]目标0.5秒。"]
+kroniiAttackName "时钟指针"
+KroniicopterDescription ["SPD与急速提高[c_green]10%[/color]。若时钟指针暴击，5秒内再额外获得[c_green]10%[/color]SPD与急速。", "SPD与急速提高[c_green]15%[/color]。若时钟指针暴击，5秒内再额外获得[c_green]15%[/color]SPD与急速。", "SPD与急速提高[c_green]20%[/color]。若时钟指针暴击，5秒内再额外获得[c_green]20%[/color]SPD与急速。"]
+KroniicopterName "Kronii直升机"
+kroniiName "OURO KRONII"
+kroniiSpecialAttackDesc "每秒释放一次造成伤害的时间冲击波。每一秒释放的冲击波都会变得更强。"
+kroniiSpecialAttackName "时间之主"
+LabCoatDescription ["每2秒获得1%经验值。HP满时，经验获取率会缓慢提升至[c_green]2%[/color]，受到伤害时重置为1%。", "每2秒获得1%经验值。HP满时，经验获取率会缓慢提升至[c_green]3%[/color]，受到伤害时重置为1%。", "每2秒获得1%经验值。HP满时，经验获取率会缓慢提升至[c_green]4%[/color]，受到伤害时重置为1%。"]
+LabCoatName "研究员外套"
+anvilSuccessRate "成功率："
+anvilUpgrade ["升级", "附魔"]
+LadyOfPeafowlDescription ["[ "拾取Holo币时，获得1杯[c_blue]皇家红茶[/color]，30秒内暴击伤害提高1%（最高[c_green]30%[/color]），并恢复[c_green]1[/color]秒持续时间","（Reine每次拾取更多Holo币时触发）。" ]", "[ "拾取Holo币时，获得1杯[c_blue]皇家红茶[/color]，30秒内暴击伤害提高1%（最高[c_green]50%[/color]），并恢复[c_green]2[/color]秒持续时间","（Reine每次拾取更多Holo币时触发）。" ]", "[ "拾取Holo币时，获得1杯[c_blue]皇家红茶[/color]，30秒内暴击伤害提高1%（最高[c_green]70%[/color]），并恢复[c_green]3[/color]秒持续时间","（Reine每次拾取更多Holo币时触发）。" ]"]
+LadyOfPeafowlName "孔雀淑女"
+anyaAttackDesc ["召唤向前飞行的短剑。", "额外召唤[c_green]1[/color]把克里斯短剑。", "伤害提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "伤害提高[c_green]25%[/color]。额外召唤[c_green]1[/color]把克里斯短剑。", "额外召唤[c_green]1[/color]把克里斯短剑，并使克里斯短剑的尺寸增大[c_green]50%[/color]。", "在Anya拾取范围内最多4名目标的脚下召唤大型克里斯短剑。"]
+anyaAttackName "克里斯短剑"
+anyaName "ANYA MELFISSA"
+anyaSpecialAttackDesc "Anya化身为活体短剑，获得10秒无敌状态，并对路径上的所有目标造成持续伤害。"
+anyaSpecialAttackName "刃之形态"
+ApexDescription ["[ "所有投射物攻击造成[c_green]1.10x[/color]额外伤害。投射物攻击有几率使目标SPD降低2%（SPD最低不低于50%）。","减益持续10秒。" ]", "[ "所有投射物攻击造成[c_green]1.20x[/color]额外伤害。投射物攻击有几率使目标SPD降低2%（SPD最低不低于50%）。","减益持续10秒。" ]", "[ "所有投射物攻击造成[c_green]1.30x[/color]额外伤害。投射物攻击有几率使目标SPD降低2%（SPD最低不低于50%）。","减益持续10秒。" ]"]
+ApexName "Apex射手"
+aquaAttackDesc ["投掷一把旋转的大扫把。", "伤害提高[c_green]20%[/color]。", "获得轻微[c_yellow]击退[/color]效果。", "投掷[c_green]2[/color]把扫把。", "尺寸增大[c_green]15%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "投掷[c_green]3[/color]把扫把。目标有[c_green]30%[/color]几率陷入[c_blue]潮湿[/color]状态。目标每有1层潮湿，扫把伤害提高[c_green]20%[/color]。"]
+aquaAttackName "清洁扫把"
+AquaMaidDescription ["拾取范围提高[c_green]20%[/color]。阿库娅拾取范围内的目标受到的暴击伤害提高[c_green]10%[/color]。", "拾取范围提高[c_green]40%[/color]。阿库娅拾取范围内的目标受到的暴击伤害提高[c_green]20%[/color]。", "拾取范围提高[c_green]60%[/color]。阿库娅拾取范围内的目标受到的暴击伤害提高[c_green]30%[/color]。"]
+AquaMaidName "清洁女仆"
+aquaName "凑阿库娅"
+aquaSpecialAttackDesc "召唤一只巨型NEKO朝瞄准方向冲过整个战场，撞击时造成400%伤害并击退目标。"
+aquaSpecialAttackName "NEKO"
+AromatherapyDescription ["[ "[c_green]100px[/color]内的目标每1.5秒有[c_green]15%[/color]几率获得减益（ATK、SPD或DEF）。每层使该属性降低10%，最多30%。","目标还有10%几率眩晕3秒。" ]", "[ "[c_green]125px[/color]内的目标每1.5秒有[c_green]25%[/color]几率获得减益（ATK、SPD或DEF）。每层使该属性降低10%，最多30%。","目标还有10%几率眩晕3秒。" ]", "[ "[c_green]150px[/color]内的目标每1.5秒有[c_green]35%[/color]几率获得减益（ATK、SPD或DEF）。每层使该属性降低10%，最多30%。","目标还有10%几率眩晕3秒。" ]"]
+AromatherapyName "芳香疗法"
+LegendarySausageDescription ["一根持续旋转的香肠。移动时旋转得更快。"]
+LegendarySausageName "传说香肠"
+letter_ATK "ATK提高1%。"
+letter_coin "Holo币获取率提高2%。"
+letter_collab "所有联动武器伤害提高3%。"
+letter_Crit "暴击率提高0.5%。"
+AstrologyDescription ["每15秒获得持续15秒的[c_green]30%[/color]增益（ATK、SPD、暴击率、拾取范围或急速之一），或回复[c_green]30%[/color]HP。", "每15秒获得持续15秒的[c_green]40%[/color]增益（ATK、SPD、暴击率、拾取范围或急速之一），或回复[c_green]40%[/color]HP。", "每15秒获得持续15秒的[c_green]50%[/color]增益（ATK、SPD、暴击率、拾取范围或急速之一），或回复[c_green]50%[/color]HP。"]
+letter_exp "经验值获取率提高2%。"
+AstrologyName "占星术"
+letter_food "食物掉落率提高3%。"
+letter_haste "急速提高1%。"
+letter_healing "所有治疗效果提高2%。"
+letter_HP "HP提高2。"
+letter_main "主武器伤害提高5%。"
+letter_melee "所有近战武器伤害提高5%。"
+ATKDescription "所有攻击力提高[c_green]8%[/color]。"
+letter_multishot "所有连射武器伤害提高3%。"
+letter_pur "拾取范围提高3%。"
+letter_range "所有远程武器伤害提高3%。"
+ATKName "ATK提升"
+letter_size "攻击尺寸提高2%。"
+letter_skill "技能伤害提高2%。"
+letter_SPD "SPD提高1%。"
+ATKUPDescription ["武器伤害提高[c_green]15%[/color]，暴击伤害提高[c_green]5%[/color]。", "武器伤害提高[c_green]20%[/color]，暴击伤害提高[c_green]10%[/color]。", "武器伤害提高[c_green]25%[/color]，暴击伤害提高[c_green]15%[/color]。"]
+letter_specialCD "必杀技冷却时间缩短1%。"
+ATKUPName "ATK提升印章"
+attack "攻击"
+levelButtons ["重随", "排除", "保留"]
+levelFoodOption ["汉堡包", "回复[c_green]20%[/color]HP。"]
+levelMoneyOption ["Holo币", "获得[c_green]100[/color]枚Holo币。"]
+LifeStealStickerDescription ["每秒一次，武器攻击有几率回复最多最大HP[c_green]5%[/color]的随机生命值。", "每秒一次，武器攻击有几率回复最多最大HP[c_green]10%[/color]的随机生命值。", "每秒一次，武器攻击有几率回复最多最大HP[c_green]15%[/color]的随机生命值。"]
+LifeStealStickerName "吸血印章"
+LightBeamDescription ["投掷会炸裂成追踪光束的应援棒！"]
+LightBeamName "光束应援棒"
+LightnessStickerDescription ["主武器伤害降低[c_red]20%[/color]，角色SPD提高[c_green]20%[/color]。", "主武器伤害降低[c_red]20%[/color]，角色SPD提高[c_green]30%[/color]。", "主武器伤害降低[c_red]20%[/color]，角色SPD提高[c_green]40%[/color]。"]
+LightnessStickerName "轻盈印章"
+LightningWeinerDescription ["发射追踪目标的雷电香肠，命中时召唤闪电劈下。"]
+LightningWeinerName "雷电香肠"
+LimiterDescription ["拾取范围提高[c_green]100%[/color]。", "拾取范围提高[c_green]200%[/color]。", "拾取范围提高[c_green]300%[/color]。", "拾取范围提高[c_green]500%[/color]。经验值与Holo币获取量提高[c_green]15%[/color]。"]
+LimiterName "限制器"
+AttentionPleaseDescription ["每15秒，150px内每有1名目标，获得[c_green]1%[/color]暴击率（最高[c_green]10%[/color]）。150px外的目标SPD降低10%，持续3秒。", "每15秒，150px内每有1名目标，获得[c_green]2%[/color]暴击率（最高[c_green]20%[/color]）。150px外的目标SPD降低10%，持续3秒。", "每15秒，150px内每有1名目标，获得[c_green]3%[/color]暴击率（最高[c_green]30%[/color]）。150px外的目标SPD降低10%，持续3秒。"]
+AttentionPleaseName "请注意"
+awakenedTag "已觉醒"
+ayameAttackDesc ["向前方挥斩两次。", "伤害提高[c_green]20%[/color]。", "尺寸增大[c_green]10%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "同时向[c_green]后方[/color]挥斩两次。", "伤害提高[c_green]20%[/color]。", "挥斩击败目标时，有[c_green]60%[/color]几率将其化为向外飞出的怨灵，伤害路径上的目标。"]
+ayameAttackName "二刀流"
+LivingWeaponDescription ["[ "击败目标时有几率获得1层锋利（最高50层）。每10层使ATK提高[c_green]5%[/color]，并生成每10层造成[c_green]60%[/color]伤害的锐利光环。","受到攻击时，Anya会失去5层。" ]", "[ "击败目标时有几率获得1层锋利（最高50层）。每10层使ATK提高[c_green]7.00%[/color]，并生成每10层造成[c_green]70%[/color]伤害的锐利光环。","受到攻击时，Anya会失去5层。" ]", "[ "击败目标时有几率获得1层锋利（最高50层）。每10层使ATK提高[c_green]9%[/color]，并生成每10层造成[c_green]80%[/color]伤害的锐利光环。","受到攻击时，Anya会失去5层。" ]"]
+LivingWeaponName "活体武器"
+AyameDefenseFieldDescription ["受到[c_green]5[/color]次伤害后，抵消下一次伤害并获得[c_green]3[/color]秒无敌。增益结束后有10秒冷却时间。", "受到[c_green]4[/color]次伤害后，抵消下一次伤害并获得[c_green]4[/color]秒无敌。增益结束后有10秒冷却时间。", "受到[c_green]3[/color]次伤害后，抵消下一次伤害并获得[c_green]5[/color]秒无敌。增益结束后有10秒冷却时间。"]
+AyameDefenseFieldName "绫目防御力场"
+ayameName "百鬼绫目"
+ayameSpecialAttackDesc "二刀流攻击速度提高200%。4秒后，鬼神斩裂屏幕，对所有目标造成1000%伤害。"
+ayameSpecialAttackName "鬼神之力"
+azkiAttackDesc ["向前方发射飞行的音符。", "伤害提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "攻击范围扩大[c_green]20%[/color]。", "伤害提高[c_green]25%[/color]，速度提高[c_green]25%[/color]。", "攻击间隔缩短[c_green]25%[/color]。", "击中目标时，音符有[c_green]30%[/color]几率额外发射[c_green]2[/color]枚音符，造成[c_green]75%[/color]伤害。"]
+azkiAttackName "歌姬之歌"
+azkiName "AZKi"
+azkiSpecialAttackDesc "召唤大型地图标记，将所有敌人拉向标记后引爆，造成1000%伤害。AZKi靠近标记时处于无敌状态。"
+azkiSpecialAttackName "地理女王"
+BabyLanguageDescription ["攻击有[c_green]10%[/color]几率产生[c_pink]Nyeh[/color]，造成[c_green]50%[/color]伤害并混乱目标，使其ATK和SPD降低30%，持续3秒。", "攻击有[c_green]15%[/color]几率产生[c_pink]Nyeh[/color]，造成[c_green]75%[/color]伤害并混乱目标，使其ATK和SPD降低30%，持续3秒。", "攻击有[c_green]20%[/color]几率产生[c_pink]Nyeh[/color]，造成[c_green]100%[/color]伤害并混乱目标，使其ATK和SPD降低30%，持续3秒。"]
+BabyLanguageName "宝宝语？"
+BabyPrincessDescription ["[ "静止1秒后获得10层[c_pink]宝宝公主[/color]，每层使ATK提高[c_green]5%[/color]、SPD提高[c_green]3%[/color]。移动时每秒失去1层。","无论是否移动，每30秒也会获得10层。" ]", "[ "静止1秒后获得10层[c_pink]宝宝公主[/color]，每层使ATK提高[c_green]6%[/color]、SPD提高[c_green]4%[/color]。移动时每秒失去1层。","无论是否移动，每30秒也会获得10层。" ]", "[ "静止1秒后获得10层[c_pink]宝宝公主[/color]，每层使ATK提高[c_green]7.00%[/color]、SPD提高[c_green]5%[/color]。移动时每秒失去1层。","无论是否移动，每30秒也会获得10层。" ]"]
+BabyPrincessName "宝宝公主"
+baeAttackDesc ["掷出一颗骰子。骰子点数决定伤害高低。", "伤害提高[c_green]30%[/color]。", "掷出[c_green]2[/color]颗骰子。", "骰子飞得更远，攻击范围扩大[c_green]30%[/color]。", "命中时附加轻微[c_yellow]击退[/color]效果。", "伤害提高[c_green]30%[/color]。", "掷出[c_green]3[/color]颗骰子。"]
+baeAttackName "游戏骰子"
+baeName "HAKOS BAELZ"
+baeSpecialAttackDesc "5秒内无冷却发射当前所有武器。"
+baeSpecialAttackName "绝对混沌"
+LuckyBunnyDescription ["[ "所有武器与技能有[c_green]5%[/color]几率增大[c_green]10.00%[/color]尺寸。获得等同于当前暴击率一半（最高30层）的[c_holoblue]幸运[/color]。","幸运会提高所有技能的成功率与掉落率。" ]", "[ "所有武器与技能有[c_green]10%[/color]几率增大[c_green]20.00%[/color]尺寸。获得等同于当前暴击率一半（最高30层）的[c_holoblue]幸运[/color]。","幸运会提高所有技能的成功率与掉落率。" ]", "[ "所有武器与技能有[c_green]15%[/color]几率增大[c_green]30.00%[/color]尺寸。获得等同于当前暴击率一半（最高30层）的[c_holoblue]幸运[/color]。","幸运会提高所有技能的成功率与掉落率。" ]"]
+BandaidDescription ["最大HP提高[c_green]10[/color]。受到攻击后，每3秒回复10%HP，直到恢复所受伤害的[c_green]80%[/color]（至少回复1HP）。", "最大HP提高[c_green]20[/color]。受到攻击后，每3秒回复10%HP，直到恢复所受伤害的[c_green]90%[/color]（至少回复1HP）。", "最大HP提高[c_green]30[/color]。受到攻击后，每3秒回复10%HP，直到恢复所受伤害的[c_green]100%[/color]（至少回复1HP）。"]
+LuckyBunnyName "幸运兔"
+BandaidName "只是创可贴"
+lunaAttackDesc ["大范围的过顶剑击。", "伤害提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "攻击范围扩大[c_green]20%[/color]。", "附加轻微[c_yellow]击退[/color]效果。", "伤害提高[c_green]40%[/color]。", "挥斩延伸出新月剑气，有30%几率摧毁投射物，10%几率使目标眩晕1秒。"]
+lunaAttackName "糖果之剑"
+lunaName "姬森璐娜"
+LunarConstructionDescription ["[ "目标有几率掉落月球方块。集齐5个后，Moona会制造月兔，在附近目标处爆炸造成[c_green]300%[/color]伤害。","若月兔击败目标，则获得必杀技能量。" ]", "[ "目标有几率掉落月球方块。集齐5个后，Moona会制造月兔，在附近目标处爆炸造成[c_green]400%[/color]伤害。","若月兔击败目标，则获得必杀技能量。" ]", "[ "目标有几率掉落月球方块。集齐5个后，Moona会制造月兔，在附近目标处爆炸造成[c_green]500%[/color]伤害。","若月兔击败目标，则获得必杀技能量。" ]"]
+LunarConstructionName "月面建设"
+lunaSpecialAttackDesc "在璐娜周围奏响音符音乐会，造成持续伤害。所有目标的SPD减半。"
+lunaSpecialAttackName "电子琴音乐会"
+LustDescription ["[ "获得色欲槽。靠近敌人或受击时缓慢增加。蓄满后玛琳达到高潮，回复[c_green]20%[/color]HP并造成[c_green]300%[/color]伤害","（对附近所有目标生效）。" ]", "[ "获得色欲槽。靠近敌人或受击时缓慢增加。蓄满后玛琳达到高潮，回复[c_green]25%[/color]HP并造成[c_green]400%[/color]伤害","（对附近所有目标生效）。" ]", "[ "获得色欲槽。靠近敌人或受击时缓慢增加。蓄满后玛琳达到高潮，回复[c_green]30%[/color]HP并造成[c_green]500%[/color]伤害","（对附近所有目标生效）。" ]"]
+LustName "色欲"
+lvlFiftyDescription "单局内达到50级。"
+lvlFiftyName "全副武装"
+lvlHundredDescription "单局内达到100级。"
+lvlHundredName "眼镜真是太万能了"
+BeetleDescription ["所有角色技能攻击伤害提高[c_green]33%[/color]。玩家每提升1级，再额外提高1.5%。", "所有角色技能攻击伤害提高[c_green]66%[/color]。玩家每提升1级，再额外提高1.5%。", "所有角色技能攻击伤害提高[c_green]100%[/color]。玩家每提升1级，再额外提高1.5%。"]
+BeetleName "甲虫"
+mainButtons ["确认：", "取消："]
+MamaDescription ["每4秒，[c_green]100[/color]px内每有1名目标便回复1%HP，最高[c_green]10%[/color]。范围内的非Boss目标有极小几率被直接击败。", "每4秒，[c_green]125[/color]px内每有1名目标便回复1%HP，最高[c_green]20%[/color]。范围内的非Boss目标有极小几率被直接击败。", "每4秒，[c_green]150[/color]px内每有1名目标便回复1%HP，最高[c_green]30%[/color]。范围内的非Boss目标有极小几率被直接击败。"]
+MamaName "妈妈"
+BellyDancingDescription ["[ "移动时每秒获得1层[c_yellow]肚皮舞[/color]。亚绮停止移动时，释放波动，每层造成[c_green]20%[/color]伤害。跳肚皮舞期间，","亚绮免疫来自粉丝的属性降低效果。" ]", "[ "移动时每秒获得1层[c_yellow]肚皮舞[/color]。亚绮停止移动时，释放波动，每层造成[c_green]30%[/color]伤害。跳肚皮舞期间，","亚绮免疫来自粉丝的属性降低效果。" ]", "[ "移动时每秒获得1层[c_yellow]肚皮舞[/color]。亚绮停止移动时，释放波动，每层造成[c_green]40%[/color]伤害。跳肚皮舞期间，","亚绮免疫来自粉丝的属性降低效果。" ]"]
+BellyDancingName "肚皮舞"
+managerlevelText "现在可以招募更高阶的工人了！"
+ManagersDescription "击败关卡2（困难）的Boss。"
+betWindow ["下注 -", "最低下注：", "最高下注：", "重置", "确认下注"]
+ManagersName "感谢经纪人们"
+MariLamyDescription ["连绵不绝的冰浪使目标减速。"]
+MariLamyName "冰封之海"
+marineAttackDesc ["向前挥舞短程弯刀，同时朝最近的目标发射手枪。", "伤害提高[c_green]30%[/color]。", "手枪发射[c_green]2[/color]发子弹。", "弯刀的攻击范围扩大[c_green]25%[/color]。", "同时向前后挥斩。", "伤害提高[c_green]40%[/color]。", "[ "手枪发射[c_green]4[/color]次。弯刀变为「屁股锚」。暴击时有几率从目标身上打出Holo币。","掉落的金币数量受技能伤害影响。" ]"]
+marineAttackName "弯刀与手枪"
+marineName "宝钟玛琳"
+blackjackAction "选择操作："
+blackjackBribeChance "贿赂成功率："
+blackjackBribeDesc "花费当前下注的25%来提高贿赂庄家的成功率。成功后，下一张牌会尽量凑成黑杰克，否则抽到10点。"
+blackjackDialogue ["[ "赌场店员","欢迎来到21点（黑杰克）！需要我重新说明玩法吗？" ]", "[ "赌场店员","首先，把你要下注的筹码交给我们。黑杰克的目标是让手牌点数尽量接近21点但不能超过。" ]", "[ "赌场店员","一开始我们双方各发2张牌。你可以决定要停牌（Stand）还是继续要牌（Hit）。" ]", "[ "赌场店员","你的目标是凑到21点或尽可能接近但不爆牌。超过21点就输了。等你不再要牌后，我们（庄家）也会按同样规则抽牌。" ]", "[ "赌场店员","如果你拿到21点或点数比我们（庄家）高，你就赢了！如果我方拿到21点或点数更高，则是你输。任意一方超过21点都算爆牌。" ]", "[ "赌场店员","获胜时会按当前倍率派发奖金。连胜场次越多，倍率越高。一旦落败，倍率就会重置。" ]", "[ "赌场店员","说明完毕，那么要开始玩了吗？" ]"]
+MarineSmellDescription ["[ "若目标在[c_green]80px[/color]内停留超过1秒，会获得DEF和SPD降低20%的减益。3秒后持续受到[c_green]75%[/color]伤害","（每秒触发一次）。" ]", "[ "若目标在[c_green]100px[/color]内停留超过1秒，会获得DEF和SPD降低20%的减益。3秒后持续受到[c_green]100%[/color]伤害","（每秒触发一次）。" ]", "[ "若目标在[c_green]120px[/color]内停留超过1秒，会获得DEF和SPD降低20%的减益。3秒后持续受到[c_green]150%[/color]伤害","（每秒触发一次）。" ]"]
+MarineSmellName "危险的玛琳体味"
+blackjackEnd "要再玩一局吗？"
+blackjackHitHold ["要牌", "停牌", "贿赂"]
+marineSpecialAttackDesc "连续发射会炸裂成爱心的大型炮弹。"
+blackjackRebet ["保持下注", "更改下注", "返回"]
+marineSpecialAttackName "奇迹船长加农炮"
+blackjackReplay ["再玩一局", "退出"]
+blackjackResults ["庄家获胜！", "玩家获胜！", "庄家黑杰克！", "玩家黑杰克！", "平局！"]
+BlackMagicDescription ["[ "每8秒在地面生成一个传送阵（最多2个），释放造成[c_green]200%[/color]伤害的冲击波。场上有2个传送阵时，","诗音可以进入并在两个传送门之间瞬移。" ]", "[ "每8秒在地面生成一个传送阵（最多2个），释放造成[c_green]300%[/color]伤害的冲击波。场上有2个传送阵时，","诗音可以进入并在两个传送门之间瞬移。" ]", "[ "每8秒在地面生成一个传送阵（最多2个），释放造成[c_green]400%[/color]伤害的冲击波。场上有2个传送阵时，","诗音可以进入并在两个传送门之间瞬移。" ]"]
+BlackMagicName "黑魔法"
+MasterOfBlocksDescription ["暴击时有[c_green]15%[/color]几率从上方召唤落下方块，造成[c_green]150%[/color]伤害。命中时有30%几率造成[c_yellow]压扁[/color]效果。", "暴击时有[c_green]20%[/color]几率从上方召唤落下方块，造成[c_green]200%[/color]伤害。命中时有30%几率造成[c_yellow]压扁[/color]效果。", "暴击时有[c_green]25%[/color]几率从上方召唤落下方块，造成[c_green]250%[/color]伤害。命中时有30%几率造成[c_yellow]压扁[/color]效果。"]
+MasterOfBlocksName "方块大师"
+BlackPlagueDescription ["[ "历史上致命的瘟疫，会不断传染给附近的所有目标。","有极小几率瞬间击败目标。" ]"]
+BlackPlagueName "黑死病"
+MaterialGrindDescription ["[ "目标有[c_green]2%[/color]几率掉落矿脉，可用挥锤击碎并获得矿石。集齐10个同种矿石可使所有武器","强化1%、2%或3%。" ]", "[ "目标有[c_green]4%[/color]几率掉落矿脉，可用挥锤击碎并获得矿石。集齐10个同种矿石可使所有武器","强化1%、2%或3%。" ]", "[ "目标有[c_green]6%[/color]几率掉落矿脉，可用挥锤击碎并获得矿石。集齐10个同种矿石可使所有武器","强化1%、2%或3%。" ]"]
+MaterialGrindName "素材狂刷"
+BlacksmithsGearDescription ["普通铁砧可使用两次。仅对获得本道具后出现的铁砧生效。", "普通铁砧可使用两次。武器强化每级伤害提升改为[c_green]2.5[/color]（原为2）。", "普通铁砧可使用两次。武器强化每级伤害提升改为[c_green]3[/color]（原为2）。"]
+BlacksmithsGearName "铁匠工具"
+mathDialogue ["[ "赌场店员","你好呀～这里是数学游戏摊位！是对你数学能力的终极考验！" ]", "[ "赌场店员","首先，支付入场费即可游玩4个难度课程中的任意一个。玩法如下：" ]", "[ "赌场店员","系统会给出一道数学题，同时场地上会出现若干移动的答案。你需要瞄准并击中你认为正确的答案目标。" ]", "[ "赌场店员","前3个课程有固定的题目数量。答错1题会失去总计5条生命中的1条。答错5次就会游戏结束。" ]", "[ "赌场店员","结束时会根据答对的题数发放筹码。就这么简单，很容易吧？" ]"]
+mathTexts ["入场费：", "题目数：", "奖励：", "题目", "完美！", "游戏结束！", "时间到！", "挑战失败……", "数学课程", "无尽"]
+mathTiers ["Gura", "普通", "挑战", "无尽"]
+BLBookDescription ["用环绕飞行的BL本击退目标。", "额外增加[c_green]1[/color]本书。", "伤害提高[c_green]30%[/color]，持续时间延长[c_green]1[/color]秒。", "额外增加[c_green]1[/color]本书。", "环绕半径与旋转速度提高[c_green]25%[/color]。", "额外增加[c_green]1[/color]本书。", "伤害提高[c_green]40%[/color]。"]
+BLBookName "BL本"
+matsuriAttackDesc ["沿瞄准方向挥舞巨大的炸虾狮。", "伤害提高[c_green]20%[/color]。", "尺寸增大[c_green]10%[/color]。", "挥舞角度扩大[c_green]30[/color]度。", "伤害提高[c_green]20%[/color]。", "尺寸增大[c_green]20%[/color]。", "伤害提高[c_green]50%[/color]。命中时有10%几率造成强力[c_yellow]击退[/color]和[c_green]2[/color]倍伤害。"]
+matsuriAttackName "炸虾狮"
+matsuriName "夏色祭"
+BLLoverDescription ["无尽的BL，太不知羞耻啦！"]
+matsuriSpecialAttackDesc "召唤一面祭典太鼓。在正确时机按下必杀技键可发出更强的声波。所有目标都会被减速。"
+matsuriSpecialAttackName "哇咻！"
+BLLoverName "BL腐女"
+BloodLustDescription ["两股强大的杀意融为一体。"]
+BloodLustName "嗜血"
+bloopDialogue ["[ "Bloop","欢迎来到我的鱼店！我是Bloop，专门做渔具买卖的～看到我前面的池塘了吗？在那里可以钓到各种各样的海洋生物。拿鱼来跟我换的话，我会给你沙子作为报酬。" ]", "[ "Bloop","你已经有钓竿了，可以马上开始钓鱼。不过初始钓竿不太好用，暂时还钓不到所有种类的鱼。别担心！我这里卖好多更棒的钓竿。" ]", "[ "Bloop","什么？你以为我会白送给你吗？" ]", "[ "Bloop","总之，连续钓到的鱼越多，难度也会越高。但只要你能成功，就能获得更多额外奖励的鱼。是不是很棒！？" ]", "[ "Bloop","而且如果你超级无敌幸运的话，说不定还能钓到……闪光鱼！！！！拿一些来给我，我会给你超丰厚的报酬……" ]", "[ "Bloop","如果你觉得手上的沙子多得用不完，我也可以帮你换回Holo币。不过谁会不想要沙子呢？" ]", "[ "Bloop","还等什么呢？快去钓鱼吧！！！" ]", "[ "Bloop","等等，我？不行，你不能钓我！！！" ]"]
+bloopDialogue2 ["[ "Bloop","哦，是Gura！欢迎来我店里！我在这儿做渔具买卖～看到我前面的池塘了吗？在那里可以钓到各种各样的海洋生物。拿鱼来跟我换的话，我会给你最喜欢的沙子哦。" ]", "[ "Bloop","你已经有钓竿了，可以马上开始钓鱼。不过初始钓竿不太好用，暂时还钓不到所有种类的鱼。别担心！我这里卖好多更棒的钓竿。" ]", "[ "Bloop","什么？不行……求你了！！！就算是你我也不能白送啊！！" ]", "[ "Bloop","……总之，连续钓到的鱼越多，难度也会越高。但只要你能成功，就能获得更多额外奖励的鱼。是不是很棒！？" ]", "[ "Bloop","而且如果你超级无敌幸运的话，说不定还能钓到……闪光鱼！！！！我知道你一定行的Gura，不过不管怎样我都会好好犒劳你的！" ]", "[ "Bloop","如果你觉得手上的沙子多得用不完，我也可以帮你换回Holo币。不过谁会不想要沙子呢？" ]", "[ "Bloop","嗯，我还是像平常一样在这里，有需要随时找我～" ]"]
+bloopShop "Bloop的鱼店"
+BodyPillowDescription ["获得最多可吸收[c_green]15[/color]点伤害的护盾。护盾每15秒刷新一次。同时使受到的伤害降低10%。", "获得最多可吸收[c_green]20[/color]点伤害的护盾。护盾每15秒刷新一次。同时使受到的伤害降低10%。", "获得最多可吸收[c_green]25[/color]点伤害的护盾。护盾每15秒刷新一次。同时使受到的伤害降低10%。", "获得最多可吸收[c_green]30[/color]点伤害的护盾。护盾每15秒刷新一次。同时使受到的伤害降低10%。", "获得最多可吸收[c_green]35[/color]点伤害的护盾。护盾每15秒刷新一次。同时使受到的伤害降低10%。", "[ "获得最多可吸收[c_green]40[/color]点伤害的护盾。护盾每15秒刷新一次。同时使受到的伤害降低15%。护盾满时，","每3秒回复10HP。" ]"]
+BodyPillowName "抱枕"
+boingDescription "使用特定角色，携带「砧板」或相关武器撑到10分钟。"
+boingName "波涛汹涌"
+BombStickerDescription ["攻击有[c_green]10%[/color]几率引发爆炸，对附近目标造成武器伤害30%的伤害。", "攻击有[c_green]20%[/color]几率引发爆炸，对附近目标造成武器伤害30%的伤害。", "攻击有[c_green]30%[/color]几率引发爆炸，对附近目标造成武器伤害30%的伤害。"]
+BombStickerName "爆破印章"
+BoneBrosDescription ["若喂你的手正握着刀，可千万别咬它。"]
+BoneBrosName "Bone Bros."
+melAttackDesc ["撕咬前方的目标。", "每次撕咬可吸取目标生命，回复[c_green]5%[/color]HP。", "撕咬尺寸增大[c_green]15%[/color]。", "伤害提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "伤害提高[c_green]25%[/color]。", "发动[c_green]第二次[/color]更大范围的撕咬。"]
+melAttackName "啊呜啊呜"
+MelMelCookingDescription ["[ "每15秒撒出[c_green]3[/color]份梅露梅露料理。附近的目标会慢慢靠近并吃掉料理，持续受到伤害。","梅露也可以吃掉自己的料理，回复[c_green]4[/color]HP。" ]", "[ "每15秒撒出[c_green]4[/color]份梅露梅露料理。附近的目标会慢慢靠近并吃掉料理，持续受到伤害。","梅露也可以吃掉自己的料理，回复[c_green]6[/color]HP。" ]", "[ "每15秒撒出[c_green]5[/color]份梅露梅露料理。附近的目标会慢慢靠近并吃掉料理，持续受到伤害。","梅露也可以吃掉自己的料理，回复[c_green]8[/color]HP。" ]"]
+MelMelCookingName "梅露梅露料理"
+BounceBallDescription ["在随机目标处落下弹跳球。球的大小因角色而异。", "伤害提高[c_green]20%[/color]。", "落下[c_green]2[/color]个球。", "获得[c_yellow]击退[/color]效果。击退力度因角色而异。", "落下[c_green]3[/color]个球。", "攻击间隔缩短[c_green]15%[/color]。", "伤害提高[c_green]30%[/color]，落下[c_green]4[/color]个球。"]
+melName "夜空梅露"
+BounceBallName "弹跳球"
+melSpecialAttackDesc "梅露进入封禁状态4秒。所有目标被冻结，梅露附近的所有非Boss目标会被从存在中封禁。"
+melSpecialAttackName "BAN派亚"
+MembershipDescription ["每秒失去[c_red]3[/color]枚Holo币。若Holo币大于0，ATK提高[c_green]30%[/color]，受到的伤害降低[c_green]10%[/color]。", "每秒失去[c_red]3[/color]枚Holo币。若Holo币大于0，ATK提高[c_green]40%[/color]，受到的伤害降低[c_green]18%[/color]。", "每秒失去[c_red]3[/color]枚Holo币。若Holo币大于0，ATK提高[c_green]50%[/color]，受到的伤害降低[c_green]25%[/color]。"]
+MembershipName "会员资格"
+BreastplateDescription ["受到的伤害降低25%，SPD降低[c_red]10%[/color]。受击时有[c_green]50%[/color]几率反弹[c_green]200%[/color]伤害给攻击者。", "受到的伤害降低25%，SPD降低[c_red]10%[/color]。受击时有[c_green]60%[/color]几率反弹[c_green]250%[/color]伤害给攻击者。", "受到的伤害降低25%，SPD降低[c_red]10%[/color]。受击时有[c_green]70%[/color]几率反弹[c_green]300%[/color]伤害给攻击者。", "受到的伤害降低30%。受击时有[c_green]75%[/color]几率对攻击者及60px内所有目标造成[c_green]300%[/color]伤害。"]
+BreastplateName "胸甲"
+BreatheInAsacocoDescription ["限时特惠，只要5000日元！！！"]
+BreatheInAsacocoName "吸入式早安可可"
+BrokenDreamsDescription ["梦想已死，希望无存。泡泡护盾还会使目标减速。"]
+BrokenDreamsName "破碎之梦"
+BubbaDescription ["获得一只狗狗伙伴，随机攻击目标，每次命中造成基础伤害[c_green]100%[/color]的伤害。", "获得一只狗狗伙伴，随机攻击目标，每次命中造成基础伤害[c_green]200%[/color]的伤害。", "获得一只狗狗伙伴，随机攻击目标，每次命中造成基础伤害[c_green]300%[/color]的伤害，并使目标眩晕2秒。"]
+BubbaName "Bubba"
+MiCometDescription ["真正的商业伙伴。"]
+MiCometName "MiComet"
+mikoAttackDesc ["挥舞御币，绽放出樱花风暴。", "攻击范围扩大[c_green]20%[/color]。", "伤害提高[c_green]30%[/color]。", "挥舞[c_green]两次[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "尺寸增大[c_green]30%[/color]。", "命中时，目标在[c_green]1[/color]秒内受到的伤害额外提高[c_green]25%[/color]。"]
+mikoAttackName "樱花御币"
+mikoName "樱巫女"
+MiKoroneDescription ["滚烫的土豆从天而降，被击中的目标在移动时会不断留下熔岩池。"]
+MiKoroneName "MiKorone"
+mikoSpecialAttackDesc "在巫女周围创造持续8秒的领域，召唤炽烈火焰焚烧一切。领域内的目标受到的伤害提高50%。"
+mikoSpecialAttackName "魔王领域"
+BuyingPowerDescription "使用「超级打赏时间」通关任意关卡。"
+mineralPicks ["[ "旧镐子","一把用了一半的采矿镐。" ]", "[ "石镐"," " ]", "[ "铅镐"," " ]", "[ "铁镐"," " ]", "[ "Myth镐"," " ]", "[ "Promise镐"," " ]", "[ "Advent镐"," " ]", "[ "Justice镐"," " ]", "[ "Hololite镐"," " ]"]
+BuyingPowerName "钞能力"
+c_armor "板甲"
+c_kiteshield "鸢盾"
+miningLevelText "采掘等级："
+c_plate "金属板"
+mioAttackDesc ["投掷一张会迅速飞回的塔罗牌。", "伤害提高[c_green]20%[/color]。", "投掷[c_green]3[/color]张塔罗牌。", "攻击间隔缩短[c_green]15%[/color]。", "投掷得[c_green]更远[/color]，且伤害提高[c_green]40%[/color]。", "投掷[c_green]4[/color]张塔罗牌。", "命中目标时，有[c_green]30%[/color]几率使目标ATK或SPD降低[c_green]20%[/color]，或受到的伤害提高[c_green]20%[/color]。"]
+mioAttackName "塔罗牌"
+c_roundshield "圆盾"
+mioName "大神澪"
+c_sword "长剑"
+mioSpecialAttackDesc "召唤鸽头人（Hatotaurus）持续6秒，不断向前挥拳连击。期间大神澪受到的伤害降低30%。"
+mioSpecialAttackName "鸽头人"
+calliAttackDesc ["向前方挥出半圆形弧斩。", "伤害提高[c_green]20%[/color]。", "攻击范围扩大[c_green]15%[/color]。", "伤害提高[c_green]30%[/color]。", "攻击间隔缩短[c_green]10%[/color]。", "攻击范围扩大[c_green]10%[/color]。", "伤害提高[c_green]40%[/color]。有10%几率一击必杀。"]
+calliAttackName "大镰挥斩"
+calliName "MORI CALLIOPE"
+calliSpecialAttackDesc "暂时强化自身，15秒内使大镰伤害提高300%，所有暴击的伤害提高至300%。"
+calliSpecialAttackName "死神"
+moonaAttackDesc ["向前方以弧线投掷一轮旋转的弯月。", "攻击范围提升[c_green]20%[/color]。", "伤害提升[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "攻击范围与飞行距离提升[c_green]20%[/color]。", "伤害提升[c_green]30%[/color]。", "每命中5次会化作一轮满月。"]
+moonaAttackName "弯月"
+moonaName "MOONA HOSHINOVA"
+moonaSpecialAttackDesc "变身为真·月之女神形态。"
+moonaSpecialAttackName "月之女神"
+CandyDescription ["急速提升[c_green]40%[/color]。所有攻击造成[c_red]0.75x[/color]伤害，但有10%概率触发一次追加攻击，造成初次伤害的33%。", "急速提升[c_green]50%[/color]。所有攻击造成[c_red]0.75x[/color]伤害，但有10%概率触发一次追加攻击，造成初次伤害的33%。", "急速提升[c_green]60%[/color]。所有攻击造成[c_red]0.75x[/color]伤害，但有10%概率触发一次追加攻击，造成初次伤害的33%。"]
+MoonSongDescription ["每10秒，Moona会歌唱并生成一个[c_green]小型[/color]移动音符球体，吸引目标并每0.5秒缓慢造成[c_green]100%[/color]伤害。", "每10秒，Moona会歌唱并生成一个[c_green]中型[/color]移动音符球体，吸引目标并每0.5秒缓慢造成[c_green]125%[/color]伤害。", "每10秒，Moona会歌唱并生成一个[c_green]大型[/color]移动音符球体，吸引目标并每0.5秒缓慢造成[c_green]150%[/color]伤害。"]
+CandyName "糖果王国的甜点"
+MoonSongName "月之歌"
+casinoPrizes "赌场奖品"
+casinoPrizeTypes ["兔田筹码奖品", "Holo币奖品"]
+moveTutorial "或左摇杆\n移动"
+CatReflexesDescription ["移动时，暴击率提升[c_green]8%[/color]。累计命中10次暴击后，Zeta获得1层潜行射击，使消音手枪发射散射弹。", "移动时，暴击率提升[c_green]13%[/color]。累计命中10次暴击后，Zeta获得1层潜行射击，使消音手枪发射散射弹。", "移动时，暴击率提升[c_green]18%[/color]。累计命中10次暴击后，Zeta获得1层潜行射击，使消音手枪发射散射弹。"]
+CatReflexesName "猫（？）的反射神经"
+MukiroseDescription ["目标受到属性减益时，有[c_green]50%[/color]概率根据其当前拥有的属性减益种类数，每种额外承受[c_green]75%[/color]伤害。", "目标受到属性减益时，有[c_green]66%[/color]概率根据其当前拥有的属性减益种类数，每种额外承受[c_green]100%[/color]伤害。", "目标受到属性减益时，有[c_green]75%[/color]概率根据其当前拥有的属性减益种类数，每种额外承受[c_green]125%[/color]伤害。"]
+MukiroseName "肌肉萝丝"
+CEOTearsDescription ["向随机目标快速连射眼泪。", "伤害提升[c_green]20%[/color]。", "射出[c_green]2[/color]滴眼泪。", "攻击间隔缩短[c_green]33%[/color]。", "眼泪飞行速度提升[c_green]25%[/color]，伤害提升[c_green]20%[/color]。", "攻击间隔缩短[c_green]50%[/color]。", "射出[c_green]4[/color]滴眼泪。"]
+CEOTearsName "社长的眼泪"
+mumeiAttackDesc ["呈扇形发射多根羽毛，可穿透目标。", "伤害提升[c_green]20%[/color]。", "命中次数上限增加[c_green]5[/color]。", "额外发射[c_green]1[/color]根羽毛。", "攻击间隔缩短[c_green]30%[/color]，命中次数上限增加[c_green]5[/color]。", "额外发射[c_green]1[/color]根羽毛。", "羽毛会追踪目标[c_green]3[/color]次。"]
+mumeiAttackName "鸟羽"
+mumeiName "NANASHI MUMEI"
+mumeiSpecialAttackDesc "摧毁视野内所有非首领目标。每献祭1个目标，急速提升1%，持续10秒。"
+mumeiSpecialAttackName "真正的恐怖"
+MuscleDescription ["[ "每30秒获得肌肉状态（持续10秒），使受到的伤害降低[c_green]10%[/color]。来自道具的武器范围加成可进一步提升减伤效果，","最高可达[c_green]30%[/color]。" ]", "[ "每30秒获得肌肉状态（持续10秒），使受到的伤害降低[c_green]15%[/color]。来自道具的武器范围加成可进一步提升减伤效果，","最高可达[c_green]45%[/color]。" ]", "[ "每30秒获得肌肉状态（持续10秒），使受到的伤害降低[c_green]20%[/color]。来自道具的武器范围加成可进一步提升减伤效果，","最高可达[c_green]60%[/color]。" ]"]
+MuscleName "肌肉"
+characterButtons ["角色", "武器", "道具", "技能"]
+NakiriumDescription ["140px内每有1个目标，SPD提升[c_green]3%[/color]（最高[c_green]40%[/color]）。若目标在140px内被击败，掉落的EXP额外增加[c_green]10%[/color]。", "140px内每有1个目标，SPD提升[c_green]4%[/color]（最高[c_green]60%[/color]）。若目标在140px内被击败，掉落的EXP额外增加[c_green]15%[/color]。", "140px内每有1个目标，SPD提升[c_green]5%[/color]（最高[c_green]80%[/color]）。若目标在140px内被击败，掉落的EXP额外增加[c_green]20%[/color]。"]
+NakiriumName "百鬼素"
+NanoraDescription ["急速[c_green]+10%[/color]。任意武器攻击命中眩晕中的目标时，有[c_green]30%[/color]概率生成一轮弯月，造成[c_green]200%[/color]伤害。", "急速[c_green]+15%[/color]。任意武器攻击命中眩晕中的目标时，有[c_green]40%[/color]概率生成一轮弯月，造成[c_green]250%[/color]伤害。", "急速[c_green]+20%[/color]。任意武器攻击命中眩晕中的目标时，有[c_green]50%[/color]概率生成一轮弯月，造成[c_green]300%[/color]伤害。"]
+NanoraName "嗯呐啊啊啊啊啊啊啊"
+nemuDialogue ["[ "Nemu","你好呀～我是Nemu！我正在替Fauna照看这座农场。" ]", "[ "Nemu","在这里，你可以帮忙种植各种作物，收获后随你使用。作为自然之母的代表，我们很欢迎你一起培育各种各样的植物！" ]", "[ "Nemu","首先，你可以向我购买特制的耕作土壤和种子。然后只需选择8块农田中的任意一块，再搭配土壤和种子即可种植。" ]", "[ "Nemu","当然，植物生长需要一点时间，但别担心！如果你去别的地方了，我会替你照看它们，它们会继续生长的。" ]", "[ "Nemu","植物都喜欢水，浇水能帮助它们更快成长！而且多亏了我的特别魔法，这座农场里的植物永远不会枯死，放心吧。" ]", "[ "Nemu","对了，我这里有3种不同的土壤出售。" ]", "[ "Nemu","普通土壤没有任何特殊效果，但非常便宜实惠！" ]", "[ "Nemu","还有速成土壤，能让植物生长速度加快40%。" ]", "[ "Nemu","最后是强化土壤，这是一种强力土壤，最高可将收获产量提升至3倍！！！" ]", "[ "Nemu","作物成熟后，随时都可以来收获，它们不会跑掉的！收获的作物随你自由使用。" ]", "[ "Nemu","希望你能享受种田的乐趣，并协助Fauna完成自然之母的工作！呜呜呜呜呜呜呜呜呜呜，好期待你会打造出什么样的农场！" ]"]
+nemuDialogue2 ["[ "Nemu","啊！Fauna大人，欢迎回来！我已经照您的吩咐准备好这片农场啦。" ]", "[ "Nemu","我知道您一定能种出各种各样的植物，打造出一座美丽的农场！特制土壤和种子我都已经为您备好了。" ]", "[ "Nemu","身为自然之母，您肯定已经知道了，只要在8块农田中任选一块，再选择土壤和种子组合就能开始种植。" ]", "[ "Nemu","当然，就算是您，植物生长也需要一点时间，不过别担心！如果您去别处办事，我会替您照看作物，它们会照常生长的。" ]", "[ "Nemu","别忘了给植物浇水哦，浇水能让它们长得更快！多亏了您赐予我的特别魔法，农场里的植物永远不会枯萎，请您放心，Fauna大人。" ]", "[ "Nemu","我这里有3种土壤可供您使用。什么？要付钱？哎呀，不用啦Fauna大人！！！我是您的仆从，您根本不用付钱的！！！呃，不过如果您坚持的话……" ]", "[ "Nemu","那么，普通土壤没有特殊效果，但十分便宜实惠！" ]", "[ "Nemu","然后是速成土壤，能让植物生长速度提升40%。" ]", "[ "Nemu","最后是强化土壤，这是一种强力土壤，最高可将收获产量提升至3倍！！！" ]", "[ "Nemu","作物成熟后，您随时都可以来收获，它们会一直好好待在那儿的！" ]", "[ "Nemu","我相信您一定会好好利用这座农场，继续将自然之美传遍四方。辛苦您了，Fauna大人！！！有需要随时叫我哦～" ]"]
+nemuOptions ["购买", "出售", "对话", "退出"]
+nemuShop "Nemu的植物店"
+newItems "新家具已经上架啦！"
+newText "新！"
+NinjaHeadbandDescription ["SPD提升[c_green]20%[/color]。此外，近战武器伤害提升[c_green]5%[/color]。", "SPD提升[c_green]30%[/color]。此外，近战武器伤害提升[c_green]10%[/color]。", "SPD提升[c_green]40%[/color]。此外，近战武器伤害提升[c_green]15%[/color]。"]
+NinjaHeadbandName "忍者护额"
+NinjutsuDescription ["移动时积蓄查克拉。若Ollie停止移动1秒，则消耗全部查克拉，根据积蓄量施展[c_green]1x[/color]威力的忍术。", "移动时积蓄查克拉。若Ollie停止移动1秒，则消耗全部查克拉，根据积蓄量施展[c_green]1.50x[/color]威力的忍术。", "移动时积蓄查克拉。若Ollie停止移动1秒，则消耗全部查克拉，根据积蓄量施展[c_green]2x[/color]威力的忍术。"]
+NinjutsuName "僵尸忍术"
+noelAttackDesc ["在前方挥舞沉重的钉锤。", "伤害提升[c_green]25%[/color]。", "获得小幅[c_yellow]击退[/color]效果。", "攻击间隔缩短[c_green]20%[/color]。", "攻击范围提升[c_green]25%[/color]。", "伤害提升[c_green]40%[/color]。", "召唤神圣十字。每有5点最大HP，攻击范围提升[c_green]1%[/color]，最高100%。"]
+noelAttackName "神圣钉锤"
+noelName "白银诺艾尔"
+CheekyBratDescription ["每15秒闪避下一次攻击。每当诗音成功规避伤害时，ATK提升[c_green]30%[/color]，持续10秒。", "每15秒闪避下一次攻击。每当诗音成功规避伤害时，ATK提升[c_green]45%[/color]，持续10秒。", "每15秒闪避下一次攻击。每当诗音成功规避伤害时，ATK提升[c_green]60%[/color]，持续10秒。"]
+CheekyBratName "臭小鬼"
+noelSpecialAttackDesc "进入10秒无敌状态。期间所有武器范围提升25%，近距离接触的目标将受到300%伤害并被击退。"
+noelSpecialAttackName "K（骑士）罩杯"
+CheerleaderDescription ["命中100px内的目标时，ATK提升[c_green]2%[/color]、SPD提升[c_green]2%[/color]，持续4秒，最高可叠至ATK[c_green]30%[/color]、SPD[c_green]30%[/color]。", "命中100px内的目标时，ATK提升[c_green]3%[/color]、SPD提升[c_green]3%[/color]，持续4秒，最高可叠至ATK[c_green]45%[/color]、SPD[c_green]45%[/color]。", "命中100px内的目标时，ATK提升[c_green]4%[/color]、SPD提升[c_green]4%[/color]，持续4秒，最高可叠至ATK[c_green]60%[/color]、SPD[c_green]60%[/color]。"]
+CheerleaderName "啦啦队长"
+NonstopNutsDescription ["击败目标时，有[c_green]15%[/color]概率使目标爆裂为四散的坚果，每颗坚果造成主武器[c_green]60%[/color]的伤害。", "击败目标时，有[c_green]20%[/color]概率使目标爆裂为四散的坚果，每颗坚果造成主武器[c_green]80%[/color]的伤害。", "击败目标时，有[c_green]25%[/color]概率使目标爆裂为四散的坚果，每颗坚果造成主武器[c_green]100%[/color]的伤害。"]
+NonstopNutsName "坚果不停歇"
+ChickensFeatherDescription ["获得[c_green]1[/color]次复活机会。复活时立即回复50%HP，并击败所有非首领目标。", "获得[c_green]2[/color]次复活机会。复活时立即回复50%HP，并击败所有非首领目标。", "获得[c_green]3[/color]次复活机会。复活时立即回复50%HP，并击败所有非首领目标。", "获得[c_green]5[/color]次复活机会。每次复活永久获得[c_green]+20%[/color]ATK/[c_green]+10%[/color]SPD，立即回复50%HP，并击败所有非首领目标。"]
+NoPressureDescription ["[ "每2秒对125px内的所有目标造成[c_green]75%[/color]伤害并使其SPD降低20%。目标在4秒内每次受到压力攻击，","该伤害便提升25%，最多叠加10次。" ]", "[ "每2秒对125px内的所有目标造成[c_green]100%[/color]伤害并使其SPD降低20%。目标在4秒内每次受到压力攻击，","该伤害便提升25%，最多叠加10次。" ]", "[ "每2秒对125px内的所有目标造成[c_green]125%[/color]伤害并使其SPD降低20%。目标在4秒内每次受到压力攻击，","该伤害便提升25%，最多叠加10次。" ]"]
+ChickensFeatherName "鸡羽毛"
+NoPressureName "毫无压力"
+chocoAttackDesc ["向前方刺出巨大的针筒。", "伤害提升[c_green]20%[/color]。", "攻击范围提升[c_green]20%[/color]。", "连续刺击[c_green]2[/color]次。", "攻击间隔缩短[c_green]15%[/color]，伤害提升[c_green]30%[/color]。", "连续刺击[c_green]3[/color]次，且针筒射程增加[c_green]25%[/color]。", "被针尖命中的目标承受[c_green]1.5[/color]倍伤害，且暴击时有[c_green]20%[/color]概率为巧可回复[c_green]5[/color]HP。"]
+chocoAttackName "爱心针筒"
+ChocoCoronetDescription ["所有治疗效果提升[c_green]10%[/color]。目标可能掉落[c_orange]巧克力螺面包[/color]。食用[c_orange]巧克力螺面包[/color]可回复5HP，并在10秒内提升[c_green]10[/color]点最大HP。", "所有治疗效果提升[c_green]20%[/color]。目标可能掉落[c_orange]巧克力螺面包[/color]。食用[c_orange]巧克力螺面包[/color]可回复5HP，并在10秒内提升[c_green]15[/color]点最大HP。", "所有治疗效果提升[c_green]30%[/color]。目标可能掉落[c_orange]巧克力螺面包[/color]。食用[c_orange]巧克力螺面包[/color]可回复5HP，并在10秒内提升[c_green]20[/color]点最大HP。"]
+ChocoCoronetName "巧克力螺面包"
+noSkills "你没有任何技能……    ):"
+notEnoughChips "筹码不足……"
+chocoName "愈月巧可"
+chocoSpecialAttackDesc "所有目标的ATK与DEF降低30%。靠近巧可的目标有40%概率被魅惑，转为己方阵营，持续8秒。"
+chocoSpecialAttackName "S·炸药身材"
+nousagiADialogue ["[ "兔建野兔","不好意思啊伙计，这条路目前封锁着。兔田赌场还在施工中，大概还得几个月才能完工呢，过段时间再来吧。" ]"]
+nousagiBDialogue ["[ "赌场员工","欢迎光临兔田赌场！" ]"]
+nousagiCDialogue ["[ "兔建野兔","救命啊……她要把我们压榨到死了……" ]"]
+noWorkers "未找到工人。"
+npcBlackjackOptions ["二十一点", "帮助", "退出"]
+npcFightOptions ["角斗场", "训练", "帮助", "退出"]
+npcHigherLower ["猜大小", "帮助", "退出"]
+npcMathHelp ["[ "数学问答NPC","数学帮助1。" ]", "[ "数学问答NPC","数学帮助2。" ]"]
+npcMathOptions ["数学问答", "帮助", "退出"]
+CIJDescription ["[ "当目标在璐娜附近停留2秒时，触发一次[c_green]100%[/color]技能伤害的攻击，并有[c_green]10%[/color]概率使其眩晕3秒。目标HP越低，","眩晕概率越高，最高可达[c_green]30%[/color]。" ]", "[ "当目标在璐娜附近停留2秒时，触发一次[c_green]150%[/color]技能伤害的攻击，并有[c_green]15%[/color]概率使其眩晕3秒。目标HP越低，","眩晕概率越高，最高可达[c_green]40%[/color]。" ]", "[ "当目标在璐娜附近停留2秒时，触发一次[c_green]200%[/color]技能伤害的攻击，并有[c_green]20%[/color]概率使其眩晕3秒。目标HP越低，","眩晕概率越高，最高可达[c_green]50%[/color]。" ]"]
+npcPekomamaBuyText ["购买兔田筹码", "数量：", "购买总数：", "购买", "重置"]
+CIJName "可爱即正义"
+npcPekomamaOptions ["奖品", "兔田筹码", "对话", "退出"]
+npcRacingOptions ["竞速赛", "训练", "帮助", "退出"]
+npcRouletteButton ["旋转", "停止", "踢桌"]
+npcRouletteColors ["白", "绿", "蓝", "粉", "红"]
+npcRouletteOptions ["轮盘赌", "帮助", "退出"]
+npcRouletteText ["将筹码放入任意颜色槽位。如果转盘停在该颜色上，即可按该颜色倍率赢得筹码！", "随时可以按下「停止」。", "踢一下桌子可以微微推动转盘，但押在桌上的部分金币有可能会掉出去……", "中奖颜色：", "你赢得了：", "你输了……", "[c_red]踢桌子后，有些金币从桌上掉下去了……[/color] "]
+npcSlotsOptions ["老虎机", "帮助", "退出"]
+npcWideSlotsOptions ["超级长————老虎机", "帮助", "退出"]
+CivilizationDescription ["屏幕上每有1个目标，ATK提升[c_green]1%[/color]，最高[c_green]100%[/color]。此外，累计每击败100个目标，额外提升1%。", "屏幕上每有1个目标，ATK提升[c_green]1.50%[/color]，最高[c_green]120%[/color]。此外，累计每击败100个目标，额外提升1%。", "屏幕上每有1个目标，ATK提升[c_green]2%[/color]，最高[c_green]150%[/color]。此外，累计每击败100个目标，额外提升1%。"]
+CivilizationName "文明"
+ckiaCommission "Ckia的委托"
+ckiaDialogue ["[ "Ckia","欢迎光临！这里是Kovalskia铁匠铺！" ]", "[ "Ckia","姐姐出门写作业了，所以现在由我来帮忙看店。你可以在这里打造各种对冒险有帮助的工具和物品哦。" ]", "[ "Ckia","不过在那之前，你得先去收集材料！往下面走就能看到好多可以敲打采集的树木和岩石。" ]", "[ "Ckia","多收集一些拿回来给我，你想做什么我都能帮你打造！我还能帮你打造更好的工具，用来采集更高级的材料。" ]", "[ "Ckia","工具有不同的属性。嗯，让我看看……" ]", "[ "Ckia","[c_yellow]力量[/color]决定你每次敲击的威力。" ]", "[ "Ckia","[c_yellow]挥击数[/color]决定你在累倒前能对资源挥舞几次工具。" ]", "[ "Ckia","[c_yellow]采集[/color]属性会增加你采集到的资源数量。" ]", "[ "Ckia","至于[c_yellow]精准度[/color]嘛……？就是在采集时有多容易打中正确区域……对啦！！" ]", "[ "Ckia","对了，我们这里也接委托哦。如果你把需要的材料带给我让我打造，我会给你好多好多钱作为报酬。" ]", "[ "Ckia","不过成品不能给你，因为那是我们的！希望我给的报酬太多姐姐不会生气……快去去去收集材料吧，嗨呀——" ]"]
+ckiaDialogue2 ["[ "Ckia","呀，Kaela你回来啦！作业做得还顺利吗？" ]", "[ "Ckia","需要任何工具的话，随时都可以在这里打造哦。" ]", "[ "Ckia","想找材料的话，只要往下走就行，那里有很多树木和岩石可以敲击采集资源。" ]", "[ "Ckia","攒够很多以后可以回来自己打造，或者交给我来也行！我还能做更好的工具来采集更高级的材料呢。" ]", "[ "Ckia","你应该已经知道工具的属性怎么算了吧？嗯，让我看看……" ]", "[ "Ckia","[c_yellow]力量[/color]决定你每次敲击的威力。" ]", "[ "Ckia","[c_yellow]挥击数[/color]决定你在累倒前能对资源挥舞几次工具。" ]", "[ "Ckia","[c_yellow]采集[/color]属性会增加你采集到的资源数量。" ]", "[ "Ckia","至于[c_yellow]精准度[/color]嘛……？就是在采集时有多容易打中正确区域……对啦！！" ]", "[ "Ckia","对了，你在这儿要不要顺便接点委托？你做过委托也知道啦，这样就能赚到好多好多钱啦！！！" ]", "[ "Ckia","可惜我们做的物品不能自己留着……你说为什么不能自己留着？嗨呀——————" ]"]
+ckiaShop "Ckia的铁匠铺"
+NurseDescription ["所有治疗都可能触发暴击治疗，回复量为原来的[c_green]1.5x[/color]。若单次回复达到12HP或以上，附近目标也会受到「治疗」，承受[c_green]200%[/color]暴击伤害。", "所有治疗都可能触发暴击治疗，回复量为原来的[c_green]1.75x[/color]。若单次回复达到12HP或以上，附近目标也会受到「治疗」，承受[c_green]300%[/color]暴击伤害。", "所有治疗都可能触发暴击治疗，回复量为原来的[c_green]2x[/color]。若单次回复达到12HP或以上，附近目标也会受到「治疗」，承受[c_green]400%[/color]暴击伤害。"]
+NurseName "护士"
+cocoAttackDesc ["向前方挥砍。", "伤害提升[c_green]20%[/color]。", "攻击范围提升[c_green]25%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "追加[c_yellow]第2次[/color]挥砍。", "伤害提升[c_green]40%[/color]。", "命中的目标可能被标记，承受的技能与必杀技伤害提升[c_green]50%[/color]。"]
+cocoAttackName "龙之太刀"
+cocoName "桐生可可"
+okayuAttackDesc ["以弧线投掷一个饭团。", "伤害提升[c_green]20%[/color]。", "投掷[c_green]2[/color]个饭团。", "攻击范围提升[c_green]40%[/color]。", "投掷[c_green]4[/color]个饭团。", "饭团速度提升[c_green]20%[/color]。", "投掷[c_green]6[/color]个饭团，并使目标减速[c_green]30%[/color]，持续5秒。"]
+cocoSpecialAttackDesc "可可变身为真龙形态，持续8秒。期间可可处于无敌状态，并喷吐火焰造成伤害。"
+okayuAttackName "饭团"
+cocoSpecialAttackName "真龙形态"
+okayuName "猫又小粥"
+okayuSpecialAttackDesc "7秒内小粥处于无敌状态，SPD提升75%。触碰到的非首领目标会被吃掉，并回复5%HP。"
+okayuSpecialAttackName "Mogu Mogu"
+ollieAttackDesc ["向前方发出长距离斩击。", "伤害提升[c_green]20%[/color]。", "攻击范围提升[c_green]20%[/color]。", "攻击间隔缩短[c_green]10%[/color]。", "伤害与攻击范围提升[c_green]25%[/color]。", "攻击间隔缩短[c_green]10%[/color]。", "将剑掷出。"]
+CoexistenceDescription ["每秒获得1层[c_yellow]共存[/color]。达到[c_green]60[/color]层时，心意转变变为「古神形态」，同时激活心与心酱（Haachama）双方的效果，持续[c_green]10[/color]秒。", "每秒获得1层[c_yellow]共存[/color]。达到[c_green]55[/color]层时，心意转变变为「古神形态」，同时激活心与心酱（Haachama）双方的效果，持续[c_green]12[/color]秒。", "每秒获得1层[c_yellow]共存[/color]。达到[c_green]50[/color]层时，心意转变变为「古神形态」，同时激活心与心酱（Haachama）双方的效果，持续[c_green]14[/color]秒。"]
+ollieAttackName "真剑之道"
+CoexistenceName "共存"
+ollieName "KUREIJI OLLIE"
+ollieSpecialAttackDesc "先射出一道瞄准光束，随后再射出第二道充能光束。第一道光束每命中1个目标，都会增大第二道光束的范围与伤害。"
+ollieSpecialAttackName "充能步枪"
+OmenDescription ["[c_yellow]塔罗牌[/color]有[c_green]10%[/color]概率触发[c_gray]预兆[/color]，对目标造成[c_green]200%[/color]伤害。若预兆击败了目标，会略微补充必杀技槽。", "[c_yellow]塔罗牌[/color]有[c_green]15%[/color]概率触发[c_gray]预兆[/color]，对目标造成[c_green]250%[/color]伤害。若预兆击败了目标，会略微补充必杀技槽。", "[c_yellow]塔罗牌[/color]有[c_green]20%[/color]概率触发[c_gray]预兆[/color]，对目标造成[c_green]300%[/color]伤害。若预兆击败了目标，会略微补充必杀技槽。"]
+OmenName "预兆"
+ColdStickerDescription ["命中时，若玩家在4秒内未受到该目标攻击，目标可能陷入冰冻状态，并在3秒内承受[c_green]50%[/color]寒冷伤害。", "命中时，若玩家在4秒内未受到该目标攻击，目标可能陷入冰冻状态，并在3秒内承受[c_green]60%[/color]寒冷伤害。", "命中时，若玩家在4秒内未受到该目标攻击，目标可能陷入冰冻状态，并在3秒内承受[c_green]70%[/color]寒冷伤害。"]
+ColdStickerName "冰冷印章"
+CollectorStickerDescription ["若目标在被此武器命中后的2秒内被击败，有[c_green]1%[/color]概率掉落印章，但也可能改为掉落蘑菇。", "若目标在被此武器命中后的2秒内被击败，有[c_green]2%[/color]概率掉落印章，但也可能改为掉落蘑菇。", "若目标在被此武器命中后的2秒内被击败，有[c_green]3%[/color]概率掉落印章，但也可能改为掉落蘑菇。"]
+CollectorStickerName "收藏家印章"
+OniLadyDescription ["击败曾被[c_yellow]双刀[/color]命中的目标后，急速提升1%（最高[c_green]20%[/color]）。该增益每秒降低1%。", "击败曾被[c_yellow]双刀[/color]命中的目标后，急速提升1%（最高[c_green]30%[/color]）。该增益每秒降低1%。", "击败曾被[c_yellow]双刀[/color]命中的目标后，急速提升1%（最高[c_green]40%[/color]）。该增益每秒降低1%。"]
+OniLadyName "鬼之大小姐"
+commissionMats "材料："
+OozoraPoliceDescription ["每15秒获得2副手铐，最多[c_green]4[/color]副。受到攻击时，消耗1副[c_cyan]手铐[/color]逮捕60px内的所有目标，并立即击败非首领目标。", "每15秒获得2副手铐，最多[c_green]6[/color]副。受到攻击时，消耗1副[c_cyan]手铐[/color]逮捕60px内的所有目标，并立即击败非首领目标。", "每15秒获得2副手铐，最多[c_green]8[/color]副。受到攻击时，消耗1副[c_cyan]手铐[/color]逮捕60px内的所有目标，并立即击败非首领目标。"]
+OozoraPoliceName "大空警察"
+optionButtons ["画面设置", "音乐音量", "音效音量", "按键绑定", "手柄", "震动", "语言", "Holo小屋自定义名称", "Holo小屋消息", "删除存档"]
+ComputationDescription ["击败目标时有[c_green]10%[/color]概率掉落[c_blue]电池[/color]。[c_blue]电池[/color]额外提供[c_green]50%[/color]EXP，并电击附近目标0.5秒。", "击败目标时有[c_green]15%[/color]概率掉落[c_blue]电池[/color]。[c_blue]电池[/color]额外提供[c_green]75%[/color]EXP，并电击附近目标0.5秒。", "击败目标时有[c_green]20%[/color]概率掉落[c_blue]电池[/color]。[c_blue]电池[/color]额外提供[c_green]100%[/color]EXP，并电击附近目标0.5秒。"]
+ComputationName "充电完毕"
+controllerButtons ["确认/锁定方向", "锁定方向（备选）", "取消/必杀技", "必杀技（备选）", "开始", "菜单", "辅助", "确认"]
+cookButtons ["烹饪", "设置自动烹饪", "自动烹饪：开"]
+cookingDialogue ["[ "烹饪大釜","嗨呀，没错，我就是会说话的魔法大釜，看什么看。" ]", "[ "烹饪大釜","你可以用我来烹饪各种料理。要是有多余的鱼和作物，丢进我肚子里，唰一下就能端出一道美味佳肴。" ]", "[ "烹饪大釜","我这里有超多食谱，每道都需要不同的食材，只要材料齐全，想做什么我都给你做。" ]", "[ "烹饪大釜","这些料理能提供属性加成和特殊效果，在冒险战斗中帮上大忙。每次出发冒险都会消耗1次料理使用次数，效果会在该局生效。每道料理可以供多次冒险使用！" ]", "[ "烹饪大釜","不过同一时间只能生效1道料理，所以别太着急一股脑全做出来。一旦做好新料理，下次冒险就会改用它。" ]", "[ "烹饪大釜","你可以为某道料理设置自动烹饪，只要食材足够，我就会在每次冒险前自动做好并送到你手上。但要是食材用光了，那就想都别想啦啦啦啦啦啦。" ]", "[ "烹饪大釜","那么今天想做点什么呢？" ]"]
+cookOptions ["烹饪", "帮助", "退出"]
+cookTitles ["食谱", "料理效果：", "可用次数：", "食材："]
+CopyStickerDescription ["此武器命中的首个目标会被标记。被标记的目标会承受其他目标所受伤害的[c_green]20%[/color]。", "此武器命中的首个目标会被标记。被标记的目标会承受其他目标所受伤害的[c_green]25%[/color]。", "此武器命中的首个目标会被标记。被标记的目标会承受其他目标所受伤害的[c_green]30%[/color]。"]
+CopyStickerName "标记印章"
+OwlDaggerDescription ["一把极快的匕首，在前方持续挥砍。", "攻击间隔缩短[c_green]20%[/color]。", "伤害提升[c_green]20%[/color]。", "攻击范围提升[c_green]20%[/color]。", "攻击间隔缩短[c_green]30%[/color]。", "伤害提升[c_green]20%[/color]。", "进一步缩短攻击间隔，并每次挥砍[c_green]2[/color]下。"]
+OwlDaggerName "猫头鹰匕首"
+CorporationPinDescription ["拾取范围每提升40%，所有武器的攻击范围同时提升[c_green]2%[/color]。", "拾取范围每提升40%，所有武器的攻击范围同时提升[c_green]2.5%[/color]。", "拾取范围每提升40%，所有武器的攻击范围同时提升[c_green]3%[/color]。"]
+CorporationPinName "公司徽章"
+couchPotatoDescription "在完全不移动的情况下通关一次关卡模式。"
+couchPotatoName "沙发土豆"
+craftAction "打造"
+craftInstruct "击中关键点来打磨并提升物品品质！"
+craftInsufficient "[c_red]等级不足！[/color]\n需要等级：LV "
+craftMaterials "所需材料："
+craftOptions ["打造", "委托", "出售", "对话", "退出"]
+craftOwned "已拥有"
+craftPay "报酬："
+craftPrevHit "上次击打："
+craftQuality "品质："
+craftRemainHits "剩余击打次数："
+craftResult "委托结果"
+craftReward "奖励："
+CRaticalHitDescription ["暴击时会以相同概率再次判定，若成功则触发进阶暴击，造成[c_green]2[/color]倍伤害。", "暴击时会以相同概率再次判定，若成功则触发进阶暴击，造成[c_green]3[/color]倍伤害。", "暴击时会以相同概率再次判定，若成功则触发进阶暴击，造成[c_green]4[/color]倍伤害。"]
+CRaticalHitName "鼠之忍道"
+CreditCardDescription ["强化费用降低[c_green]20%[/color]，且铁砧出现频率提升[c_green]20%[/color]。", "强化费用降低[c_green]25%[/color]，且铁砧出现频率提升[c_green]40%[/color]。", "强化费用降低[c_green]30%[/color]，且铁砧出现频率提升[c_green]60%[/color]。", "强化费用降低[c_green]35%[/color]，且铁砧出现频率提升[c_green]80%[/color]。", "强化费用降低[c_green]40%[/color]，且铁砧出现频率变为原来的[c_green]2倍[/color]。", "强化费用降低[c_green]50%[/color]，且铁砧出现频率变为原来的[c_green]2倍[/color]。每过1分钟，就会出现一个铁砧。"]
+CreditCardName "信用卡"
+CreditsList "所有角色版权归属 Cover Corp\n\n\n- 程序 -\nSeirai\nnullrefrepro\nFie\n\n- 动画 -\nDuDuL\nSmpletan\nCaliyaki\nKaitsu\nWardino\nBaiyuu\n\n- 场景美术 -\nTaho\nMQPixel\nROM\nOlivious\n\n- 插画 -\nPotato7192\nBaiyuu\n\n- UI -\nJeremy Hobbs (Ribbon Black)\n\n- 音乐 -\nEufrik\nPatterns\nRaining Marbles\n\n\nSong: Suspect\nArtist: hololive IDOL PROJECT\n\nSong: Candy-Go-Round\nArtist: hololive IDOL PROJECT\n\nSong: Shijoshugi Adtruck\nArtist: hololive IDOL PROJECT\n\nSong: Koyoi wa Halloween Night!\nArtist: hololive IDOL PROJECT\n\nSong: Stardust Song\nArtist: hololive IDOL PROJECT\n\nSong: Asuiro ClearSky\nArtist: hololive IDOL PROJECT\n\nSong: id:entity voices\nArtist: hololive Indonesia\n\nSong: Myth or Treat\nArtist: holoMyth\n\nSong: Interact Fantasia + Kiseki Knot\nArtist: hololive Fantasy\nholoForce\n\nSong: All Aboard! viv:ID CRUISE ~Bokura ga kuru kara~\nArtist: viv:ID CREW\n\nSong: Welcome Home (Yumemiru Sora e)\nArtist: hololive IDOL PROJECT\n\nSong: PEKORANDOMBRAIN (Casino edition)\nArtist: Usada Pekora\n\nSong: Ochame Kinou\nArtist: LamazeP\n\n\n- 翻译 -\n\n日语翻译\n\nハイテンションガイジン(HighGai)\nGREMCORP\nNekomikuri\nPRK_oshikatsu\n\n印尼语翻译\n\nMinyak Sayur\nD.D.Investigator\nPincen\n\n- QA测试 -\nAvi 'Sinful' Mishra\nScorchedwing\nErg\nKatomon\nCarmatime\nKaitsu\nCremepuff\nTsubi\nZenora\nCaliyaki\nMisaネキ\n\n- 特别鸣谢 -\nWalfie\n2Snacks\nDex\nFuraisen\nSeafoamBoi\nSausage Legend (Milk Co)\n\n\n感谢游玩！！！\n"
+critDescription "暴击率提升[c_green]3%[/color]。"
+CritModDescription "暴击伤害 +10%"
+critName "暴击提升"
+payoutTexts ["赔付倍率：", "赔付奖金："]
+CritUpDescription ["使此武器的暴击率提升[c_green]10%[/color]。", "使此武器的暴击率提升[c_green]20%[/color]。", "使此武器的暴击率提升[c_green]30%[/color]。"]
+CritUpName "暴击提升印章"
+pebbleDialogue ["[ "Pebble","等等！！抱歉，我不是用来挖的啦！我只是一颗Pebble（小石子）。o v o" ]"]
+pekomamaDialogue ["[ "佩可妈妈","欢迎来到兔田赌场！！！\n这里是你在冒险之余歇歇脚、玩玩小游戏的绝佳去处！" ]", "[ "佩可妈妈","我们准备了各种各样的小游戏等你来赢大奖！首先，你需要一些兔田赌场筹码，那是这里的通用货币。" ]", "[ "佩可妈妈","你初始已经有500枚筹码了，如果不够用，可以在我这里最多再买1000枚。想要更多筹码的话，就得在赌场游戏里赢出来啦！" ]", "[ "佩可妈妈","攒够筹码后，就能兑换各种不同的奖品。记得看看奖品清单里有没有你想要的东西哦。" ]", "[ "佩可妈妈","祝你在这里玩得开心！！！" ]"]
+pekomamaDialogue2 ["[ "妈妈","啊，佩可酱！欢迎回来！赌场这边一切都挺顺利的。" ]", "[ "妈妈","你在外面忙着工作一定很累吧，要不要在这里多待一会儿放松放松？我知道你最喜欢这里的赌场游戏了，快去玩吧！" ]", "[ "妈妈","你初始已经有500枚兔田赌场筹码了，不过随时都可以用Holo币在我这里再买最多1000枚。" ]", "[ "妈妈","你也知道我不能免费白送你，不然你自己的赌场就要开倒闭啦。" ]", "[ "妈妈","赢到更多筹码后，就能在这里兑换奖品了。你为赌场挑选的这些奖品，我可是都很喜欢呢！" ]", "[ "妈妈","有什么需要的话，随时来找我哦！" ]"]
+cropsHarvested "累计收获： "
+pekoraAttackDesc ["向前方发射一枚火箭弹。", "伤害提升[c_green]20%[/color]。", "爆炸范围扩大[c_green]20%[/color]。", "发射[c_green]2[/color]枚火箭弹。", "攻击间隔缩短[c_green]20%[/color]。", "伤害提升[c_green]20%[/color]。", "发射[c_green]3[/color]枚火箭弹。每持有100Holo币，伤害提升[c_green]1%[/color]，最高提升400%。"]
+cropsSuccess "已收获！"
+pekoraAttackName "火箭筒"
+pekoraName "兔田佩克拉"
+pekoraSpecialAttackDesc "转动老虎机！对所有目标造成1000%伤害。若摇出头奖，所有目标将被瞬间击败并化为Holo币，掉落数量受技能伤害影响。"
+pekoraSpecialAttackName "777"
+CultDescription ["若任意攻击命中超过4次或4个目标，每第4次命中造成[c_green]2倍[/color]伤害。", "若任意攻击命中超过4次或4个目标，每第4次命中造成[c_green]3倍[/color]伤害。", "若任意攻击命中超过4次或4个目标，每第4次命中造成[c_green]4倍[/color]伤害。"]
+CultName "禁断的WAH"
+PerfectionDescription ["HP全满时，ATK、SPD、拾取范围提升[c_green]20%[/color]，急速与暴击率提升[c_green]10%[/color]。", "HP全满时，ATK、SPD、拾取范围提升[c_green]33%[/color]，急速与暴击率提升[c_green]15%[/color]。", "HP全满时，ATK、SPD、拾取范围提升[c_green]50%[/color]，急速与暴击率提升[c_green]20%[/color]。HP未满时，每3秒回复5%HP。"]
+PerfectionName "自称完美主义"
+PerformanceDescription ["每10秒生成[c_green]1[/color]个地图标点。AZKi在标点附近时，急速提升[c_green]20%[/color]、SPD提升[c_green]20%[/color]，并获得[c_green]20%[/color]闪避几率，持续5秒。", "每10秒生成[c_green]2[/color]个地图标点。AZKi在标点附近时，急速提升[c_green]30%[/color]、SPD提升[c_green]40%[/color]，并获得[c_green]25%[/color]闪避几率，持续5秒。", "每10秒生成[c_green]3[/color]个地图标点。AZKi在标点附近时，急速提升[c_green]40%[/color]、SPD提升[c_green]60%[/color]，并获得[c_green]30%[/color]闪避几率，持续5秒。"]
+PerformanceName "地理学家"
+PhoenixShieldDescription ["每10秒获得[c_green]1[/color]层不死鸟之盾。下次受到的伤害减半，并获得0.25秒无敌时间。", "每10秒获得[c_green]2[/color]层不死鸟之盾。接下来2次受到的伤害减半，并获得0.25秒无敌时间。", "每10秒获得[c_green]3[/color]层不死鸟之盾。接下来3次受到的伤害减半，并获得0.25秒无敌时间。"]
+PhoenixShieldName "不死鸟之盾"
+pickupRangeDescription "拾取范围提升[c_green]20%[/color]。"
+pickupRangeName "拾取范围提升"
+PiggyBankDescription ["每移动[c_green]100px[/color]获得1金币，并提升[c_green]20%[/color]SPD，但拾取范围减少[c_red]30%[/color]。", "每移动[c_green]75px[/color]获得1金币，并提升[c_green]30%[/color]SPD，但拾取范围减少[c_red]30%[/color]。", "每移动[c_green]50px[/color]获得1金币，并提升[c_green]40%[/color]SPD，但拾取范围减少[c_red]30%[/color]。", "每移动[c_green]25px[/color]获得1金币，并提升[c_green]50%[/color]SPD。"]
+PiggyBankName "被偷走的存钱罐"
+PiggyBankName2 "找回来的存钱罐"
+PikiPikiPimanDescription ["最大HP提升[c_green]15[/color]。总最大HP每有[c_green]6[/color]点，主武器与必杀技伤害提升1%。", "最大HP提升[c_green]20[/color]。总最大HP每有[c_green]5[/color]点，主武器与必杀技伤害提升1%。", "最大HP提升[c_green]25[/color]。总最大HP每有[c_green]4[/color]点，主武器与必杀技伤害提升1%。", "受到攻击时，暴击率提升25%，持续10秒。", "受到攻击时，暴击率提升30%，持续10秒。"]
+PikiPikiPimanName "激辣青椒"
+PirateCaptainDescription ["拾取Holo币时，暴击率提升[c_green]1%[/color]持续5秒，最高[c_green]10%[/color]。被技能命中的目标有[c_green]10%[/color]几率额外掉落Holo币，掉落量受技能伤害影响。", "拾取Holo币时，暴击率提升[c_green]1.50%[/color]持续5秒，最高[c_green]15%[/color]。被技能命中的目标有[c_green]15%[/color]几率额外掉落Holo币，掉落量受技能伤害影响。", "拾取Holo币时，暴击率提升[c_green]2%[/color]持续5秒，最高[c_green]20%[/color]。被技能命中的目标有[c_green]20%[/color]几率额外掉落Holo币，掉落量受技能伤害影响。"]
+PirateCaptainName "海贼船长"
+CurseBallDescription ["打球啦！玩得越久，它存在的时间越长。"]
+CurseBallName "诅咒球"
+CursedDescription "击败关卡3的Boss。"
+CursedName "你被诅咒了"
+playerDealer ["玩家：", "庄家："]
+CuteLaughDescription ["150px范围内的目标离得越近，受到的伤害越高，最高提升[c_green]100%[/color]。", "150px范围内的目标离得越近，受到的伤害越高，最高提升[c_green]150%[/color]。", "150px范围内的目标离得越近，受到的伤害越高，最高提升[c_green]200%[/color]。"]
+CuteLaughName "魔性笑声"
+CuttingBoardDescription ["在身后生成一道伤害目标的防御墙。在特定角色身上效果会增强。", "防御墙尺寸扩大[c_green]30%[/color]。", "伤害提升[c_green]30%[/color]。", "防御墙飞得[c_green]更远[/color]。", "伤害提升[c_green]50%[/color]。", "攻击间隔缩短[c_green]0.5[/color]秒。", "从两侧发射[c_green]额外[/color]的防御墙。"]
+CuttingBoardName "砧板"
+CuttingDeepDescription ["[ "拾取范围提升[c_green]20%[/color]。若目标位于Anya的拾取范围内，近战武器有几率使目标陷入[c_red]错乱（Bug）[/color]状态，","每次攻击可能额外承受1至2次命中。" ]", "[ "拾取范围提升[c_green]40%[/color]。若目标位于Anya的拾取范围内，近战武器有几率使目标陷入[c_red]错乱（Bug）[/color]状态，","每次攻击可能额外承受1至2次命中。" ]", "[ "拾取范围提升[c_green]60%[/color]。若目标位于Anya的拾取范围内，近战武器有几率使目标陷入[c_red]错乱（Bug）[/color]状态，","每次攻击可能额外承受1至2次命中。" ]"]
+CuttingDeepName "调试员"
+d_bbqsquid ["烤鱿鱼", "受到的弹射物伤害降低33%。"]
+d_burgermeal ["汉堡套餐", "汉堡掉落率翻倍。"]
+d_calamariset ["炸鱿鱼圈套餐", "最大HP提升40。"]
+d_fruitsandwich ["水果三明治", "目标掉落的Holo币增加30%。"]
+d_lobsterdinner ["龙虾大餐", "急速提升15%。"]
+d_mantaraysoup ["蝠鲼汤", "获得1条额外生命。"]
+d_pokebowl ["波奇饭", "拾取范围提升40%。"]
+d_pufferfishmeal ["河豚套餐", "ATK/SPD/拾取范围提升20%，最大HP/暴击率/急速提升10%。"]
+d_spicyudon ["香辣海鲜乌冬面", "受到伤害时，增加必杀技槽。"]
+d_strangeseafoodsoup ["神秘海鲜汤", "大幅提升Halu的出现几率。"]
+d_sushiset ["寿司套餐", "暴击率提升10%。"]
+PleaseDontFailDescription "强化一次武器。"
+d_tempura ["天妇罗", "ATK提升30%。"]
+PleaseDontFailName "千万别失败"
+d_tunasandwich ["金枪鱼三明治", "SPD提升25%。"]
+d_turtlesoup ["甲鱼汤", "大幅提升所有EXP相关道具的出现几率。"]
+d_unagidon ["鳗鱼饭", "最大HP提升20。"]
+PlushieDescription ["延迟承受伤害。被目标命中时，最初只承受[c_green]30%[/color]的伤害，其余伤害随时间逐渐扣除。", "延迟承受伤害。被目标命中时，最初只承受[c_green]20%[/color]的伤害，其余伤害随时间逐渐扣除。", "延迟承受伤害。被目标命中时，最初只承受[c_green]10%[/color]的伤害，其余伤害随时间逐渐扣除。"]
+d_vegetablesoup ["蔬菜汤", "获得5%闪避攻击的几率。"]
+d_vegetarianburger ["素食汉堡薯条套餐", "当HP低于25%时自动回复50%HP，最多触发10次。"]
+PlushieName "毛绒玩偶"
+DamageModDescription "伤害+15%"
+DamagePlusModDescription "伤害+25%"
+PoltatoPCDescription [""]
+PoltatoPCName "Poltato PC"
+PolyglotDescription ["[ "目标会掉落语言球以切换Iofi的语言，获得ATK/SPD/拾取范围提升[c_green]25%[/color]，或暴击率/急速提升[c_green]10%[/color]。若获得的","语言与当前不同，则引发造成200%伤害的爆发。" ]", "[ "目标会掉落语言球以切换Iofi的语言，获得ATK/SPD/拾取范围提升[c_green]50%[/color]，或暴击率/急速提升[c_green]20%[/color]。若获得的","语言与当前不同，则引发造成200%伤害的爆发。" ]", "[ "目标会掉落语言球以切换Iofi的语言，获得ATK/SPD/拾取范围提升[c_green]75%[/color]，或暴击率/急速提升[c_green]30%[/color]。若获得的","语言与当前不同，则引发造成200%伤害的爆发。" ]"]
+PolyglotName "多语言者"
+DancerDescription ["移动时每5秒回复5%HP，且每秒ATK提升[c_green]2%[/color]，最高提升[c_green]40%[/color]。停止移动时，增益会缓慢衰减。", "移动时每5秒回复5%HP，且每秒ATK提升[c_green]3%[/color]，最高提升[c_green]60%[/color]。停止移动时，增益会缓慢衰减。", "[ "移动时每5秒回复5%HP，且每秒ATK提升[c_green]4%[/color]，最高提升[c_green]80%[/color]。每层增益还会额外提升1%","暴击率。停止移动时，增益会缓慢衰减。" ]"]
+DancerName "舞者"
+portDisplay ["半身", "全身"]
+DataCollectionDescription ["暴击时，非近战攻击有[c_green]15%[/color]几率从非Boss目标身上额外打出50%EXP。", "暴击时，非近战攻击有[c_green]20%[/color]几率从非Boss目标身上额外打出50%EXP。", "暴击时，非近战攻击有[c_green]25%[/color]几率从非Boss目标身上额外打出50%EXP。"]
+DataCollectionName "数据采集"
+PowerOfAtlantisDescription ["每10秒制造一个漩涡吸引目标，使其受到的伤害增加[c_green]15%[/color]，持续6秒，并每0.5秒造成[c_green]30%[/color]伤害。", "每10秒制造一个漩涡吸引目标，使其受到的伤害增加[c_green]30%[/color]，持续6秒，并每0.5秒造成[c_green]40%[/color]伤害。", "每10秒制造一个漩涡吸引目标，使其受到的伤害增加[c_green]45%[/color]，持续6秒，并每0.5秒造成[c_green]50%[/color]伤害。"]
+PowerOfAtlantisName "亚特兰蒂斯之力"
+DeathDescription ["使用[c_yellow]挥舞大镰[/color]或[c_yellow]死神[/color]击败目标时，有[c_green]20%[/color]几率引发造成[c_green]60%[/color]伤害的爆炸，并有[c_green]5%[/color]几率直接秒杀。", "使用[c_yellow]挥舞大镰[/color]或[c_yellow]死神[/color]击败目标时，有[c_green]25%[/color]几率引发造成[c_green]90%[/color]伤害的爆炸，并有[c_green]8%[/color]几率直接秒杀。", "使用[c_yellow]挥舞大镰[/color]或[c_yellow]死神[/color]击败目标时，有[c_green]30%[/color]几率引发造成[c_green]120%[/color]伤害的爆炸，并有[c_green]10%[/color]几率直接秒杀。"]
+DeathName "死神"
+PraiseDescription ["[ "每回复1HP或每1秒未受到伤害，Kobo就会获得[c_holoblue]夸夸[/color]。当[c_holoblue]夸夸[/color]攒满时，Kobo的ATK提升[c_green]30%[/color]持续10秒，且","[c_holoblue]夸夸[/color]重置为0。受到伤害时，Kobo会损失一半的[c_holoblue]夸夸[/color]。" ]", "[ "每回复1HP或每1秒未受到伤害，Kobo就会获得[c_holoblue]夸夸[/color]。当[c_holoblue]夸夸[/color]攒满时，Kobo的ATK提升[c_green]40%[/color]持续10秒，且","[c_holoblue]夸夸[/color]重置为0。受到伤害时，Kobo会损失一半的[c_holoblue]夸夸[/color]。" ]", "[ "每回复1HP或每1秒未受到伤害，Kobo就会获得[c_holoblue]夸夸[/color]。当[c_holoblue]夸夸[/color]攒满时，Kobo的ATK提升[c_green]50%[/color]持续10秒，且","[c_holoblue]夸夸[/color]重置为0。受到伤害时，Kobo会损失一半的[c_holoblue]夸夸[/color]。" ]"]
+PraiseName "夸夸"
+preIntroText ["本作是关于 Hololive Production 艺人的非营利、非官方同人游戏。\n\n游戏中登场的所有角色及其他知识产权均归 Cover 株式会社所有。\n\n游戏内的角色形象并非对各位 VTuber 的完全还原。\n\n请多多支持官方版权方，以及 Hololive 所有出色的艺人们。\n\n感谢您的游玩！", "\n\n本游戏可能包含快速移动的画面与闪烁的强光。\n\n游玩时请注意。"]
+prepTexts ["辅助道具：", "食物道具：", "棱镜道具：", "无辅助道具", "无食物", "无棱镜", "剩余次数：", "冷却时间：", "秒"]
+DeezDescription ["造成[c_yellow]剧痛（Internal）[/color]伤害。Risu的主武器有[c_green]10%[/color]几率对非Boss目标造成相当于其HP 25%的伤害。", "造成[c_yellow]剧痛（Internal）[/color]伤害。Risu的主武器有[c_green]15%[/color]几率对非Boss目标造成相当于其HP 25%的伤害。", "造成[c_yellow]剧痛（Internal）[/color]伤害。Risu的主武器有[c_green]20%[/color]几率对非Boss目标造成相当于其HP 25%的伤害。"]
+DeezName "Deez"
+defeatedYagooDescription "被YAGOO击败。"
+defeatedYagooName "被炒鱿鱼了"
+defeatGoldenYagooDescription "击败一只黄金YAGOO。"
+defeatGoldenYagooName "发薪日"
+defeatSilverYagooDescription "击败一只白银YAGOO。"
+defeatSilverYagooName "免费印章"
+defeatYagooDescription "击败一只YAGOO。"
+defeatYagooName "现在我才是CEO"
+prisms ["[ "基础棱镜","抵挡来自攻击的最多2点伤害。（无法完全免疫一次攻击的全部伤害。）\n棱镜HP：[c_green]300[/color]" ]", "[ "Myth棱镜","抵挡来自攻击的最多3点伤害。（无法完全免疫一次攻击的全部伤害。）\n棱镜HP：[c_green]400[/color]" ]", "[ "Promise棱镜","抵挡来自攻击的最多4点伤害。（无法完全免疫一次攻击的全部伤害。）\n棱镜HP：[c_green]500[/color]" ]", "[ "Advent棱镜","抵挡来自攻击的最多5点伤害。（无法完全免疫一次攻击的全部伤害。）\n棱镜HP：[c_green]600[/color]" ]", "[ "Justice棱镜","抵挡来自攻击的最多6点伤害。（无法完全免疫一次攻击的全部伤害。）\n棱镜HP：[c_green]700[/color]" ]", "[ "Hololite棱镜","抵挡来自攻击的最多7点伤害。（无法完全免疫一次攻击的全部伤害。）\n棱镜HP：[c_green]800[/color]" ]"]
+prize_artifactBoots ["传说之靴", "赌场老板从神秘之地发掘出的传说级秘密神器。全世界仅此一件。在主线游戏中SPD提升2%。绝对不是诈骗道具peko。（仅在关卡模式生效）"]
+prize_artifactDrink ["传说饮料", "赌场老板从神秘之地发掘出的传说级秘密神器。全世界仅此一件。在主线游戏中急速提升1%。绝对不是诈骗道具peko。（仅在关卡模式生效）"]
+prize_artifactWeapon ["传说武器", "赌场老板从神秘之地发掘出的传说级秘密神器。全世界仅此一件。在主线游戏中ATK提升2%。绝对不是诈骗道具peko。（仅在关卡模式生效）"]
+prize_beetle ["甲虫", "召唤一只宠物甲虫在Holo小屋区域内跟随你。你可能看不见它，但它确实就在那儿。"]
+prize_cat ["猫", "召唤一只宠物猫在Holo小屋区域内跟随你。超人气的宠物！"]
+prize_dog ["狗", "召唤一只宠物狗在Holo小屋区域内跟随你。认证的好狗狗。"]
+prize_fishBag ["鱼袋", "随机获得若干常见鱼类。"]
+prize_Gloves ["传说手套", "赌场老板从神秘之地发掘出的传说级秘密神器。全世界仅此一件。在主线游戏中拾取范围提升2%。绝对不是诈骗道具peko。（仅在关卡模式生效）"]
+prize_goldenRabbitFoot ["黄金兔脚", "粉丝信的掉落率提升20%。"]
+prize_Lens ["传说镜片", "赌场老板从神秘之地发掘出的传说级秘密神器。全世界仅此一件。在主线游戏中暴击率提升1%。绝对不是诈骗道具peko。（仅在关卡模式生效）"]
+deleteSaveWarning "[c_red]这将删除你的所有数据，所有进度和设置都会消失。\n（删除后游戏将自动关闭）\n[/color][c_yellow]长按按钮以确认。[/color]"
+prize_mineralBag ["矿石袋", "随机获得若干常见矿石。"]
+prize_monkey ["猴子", "召唤一只宠物猴在Holo小屋区域内跟随你。别让这只小猴子分散你的注意力。"]
+prize_penguin ["企鹅", "召唤一只宠物企鹅在Holo小屋区域内跟随你。又酷又可爱！"]
+prize_plantBag ["植物袋", "随机获得若干常见植物。"]
+prize_rabbit ["兔子", "召唤一只宠物兔在Holo小屋区域内跟随你。这只不会骗你的。"]
+DeliciousCookingDescription ["目标可能掉落[c_yellow]食材[/color]。每收集10份食材即可做一道菜，回复10%HP并获得1层[c_green]+10%[/color]暴击伤害加成，持续10秒（上限[c_green]30%[/color]）。", "目标可能掉落[c_yellow]食材[/color]。每收集10份食材即可做一道菜，回复10%HP并获得1层[c_green]+15%[/color]暴击伤害加成，持续10秒（上限[c_green]45%[/color]）。", "目标可能掉落[c_yellow]食材[/color]。每收集10份食材即可做一道菜，回复10%HP并获得1层[c_green]+20%[/color]暴击伤害加成，持续10秒（上限[c_green]60%[/color]）。"]
+prize_trailBubbles ["泡泡", "在主线游戏中移动时会产生泡泡轨迹特效。"]
+prize_trailHearts ["爱心", "在主线游戏中移动时会产生爱心轨迹特效。"]
+DeliciousCookingName "巧可小厨"
+prize_trailHololive ["Hololive", "在主线游戏中移动时会产生蓝色三角轨迹特效。"]
+prize_trailLeaves ["树叶", "在主线游戏中移动时会产生落叶轨迹特效。"]
+prize_trailSakura ["樱花", "在主线游戏中移动时会产生樱花花瓣轨迹特效。"]
+prize_trailSkulls ["骷髅", "在主线游戏中移动时会产生骷髅轨迹特效。"]
+prize_trailSparkles ["星光", "在主线游戏中移动时会产生闪亮星光轨迹特效。"]
+DelusionalDescription "在单局关卡中击败至少5000个目标。"
+prize_type ["宠物", "轨迹", "材料", "升级"]
+DelusionalName "妄想症"
+prize_usadaDrink ["兔田赌场特饮", "味道还算不错的饮料。但这东西没有任何实际效果。彻头彻尾的诈骗。买它纯属浪费你的Holo筹码。（认真的）。"]
+prize_woodBag ["木材袋", "随机获得若干常见木材。"]
+prize_workerBreaks ["工人休息权", "为工人购买休息权。工人的体力消耗速度减慢25%。"]
+prize_workerTools ["工人工具", "为工人购买使用工具的权利。所有工人的Holo币采集率提升25%。"]
+prizePreview "预览"
+DemonWhisperDescription ["暴击时，有[c_green]20%[/color]几率[c_pink]魅惑[/color]1个目标（上限[c_green]5[/color]个）倒戈协助你8秒。被魅惑的目标获得巧可的ATK与SPD。", "暴击时，有[c_green]27%[/color]几率[c_pink]魅惑[/color]1个目标（上限[c_green]10[/color]个）倒戈协助你8秒。被魅惑的目标获得巧可的ATK与SPD。", "暴击时，有[c_green]33%[/color]几率[c_pink]魅惑[/color]1个目标（上限[c_green]15[/color]个）倒戈协助你8秒。被魅惑的目标获得巧可的ATK与SPD。"]
+DemonWhisperName "恶魔低语"
+ProjectileModDescription "弹丸数量+1"
+DetectiveEyeDescription ["暴击率提升[c_green]10%[/color]。", "暴击率提升[c_green]20%[/color]。", "暴击率提升[c_green]30%[/color]，并有[c_green]2%[/color]几率一击击败目标。"]
+DetectiveEyeName "侦探之眼"
+ProjUpDescription ["为远程连射武器增加[c_green]1[/color]发额外弹丸。对近战武器无效。", "为远程连射武器增加[c_green]2[/color]发额外弹丸。对近战武器无效。", ""]
+ProjUpName "弹丸增加印章"
+PromiseTiaraDescription ["印章掉落率提升30%。历史上每掉落过1枚印章，永久获得[c_green]+0.5%[/color]暴击率与[c_green]+1%[/color]急速。", "印章掉落率提升30%。历史上每掉落过1枚印章，永久获得[c_green]+0.75%[/color]暴击率与[c_green]1.5%[/color]急速。", "印章掉落率提升30%。历史上每掉落过1枚印章，永久获得[c_green]+1%[/color]暴击率与[c_green]+2%[/color]急速。"]
+DevilFamiliarDescription ["[ "召唤恶魔使魔Bibi。Bibi会掉落弹药，使常暗永远的主武器与必杀技伤害提升至1.2倍。Bibi还会发射造成","[c_green]75%[/color]技能伤害的弹丸。" ]", "[ "召唤恶魔使魔Bibi。Bibi会掉落弹药，使常暗永远的主武器与必杀技伤害提升至1.2倍。Bibi还会发射造成","[c_green]125%[/color]技能伤害的弹丸。" ]", "[ "召唤恶魔使魔Bibi。Bibi会掉落弹药，使常暗永远的主武器与必杀技伤害提升至1.2倍。Bibi还会发射造成","[c_green]175%[/color]技能伤害的弹丸。" ]"]
+DevilFamiliarName "恶魔使魔"
+PromiseTiaraName "Promise头冠"
+DevilHatDescription ["使用必杀技后，获得持续[c_green]25[/color]秒的增益，使所有远程与连射武器的伤害提升至1.3倍。", "使用必杀技后，获得持续[c_green]35[/color]秒的增益，使所有远程与连射武器的伤害提升至1.3倍。", "使用必杀技后，获得持续[c_green]45[/color]秒的增益，使所有远程与连射武器的伤害提升至1.3倍。"]
+DevilHatName "恶魔礼帽"
+PsychoAxeDescription ["投掷一把从玩家身边螺旋向外飞出的斧头。", "斧头尺寸扩大[c_green]20%[/color]，伤害提升[c_green]20%[/color]。", "攻击间隔缩短[c_green]20%[/color]。", "伤害提升[c_green]33%[/color]，尺寸扩大[c_green]20%[/color]。", "取消命中上限，且持续时间延长[c_green]1[/color]秒。", "攻击范围扩大[c_green]50%[/color]。", "伤害提升[c_green]50%[/color]。"]
+PsychoAxeName "狂暴战斧"
+PurityAndInsanityDescription ["[ "在赤井心形态下，每2秒回复[c_green]3[/color]点HP。在心酱(Haachama)形态下，[c_yellow]红心[/color]可使周围目标中毒，每秒造成[c_green]30%[/color]伤害。目标","最多可叠加5层中毒。" ]", "[ "在赤井心形态下，每2秒回复[c_green]5[/color]点HP。在心酱(Haachama)形态下，[c_yellow]红心[/color]可使周围目标中毒，每秒造成[c_green]40%[/color]伤害。目标","最多可叠加5层中毒。" ]", "[ "在赤井心形态下，每2秒回复[c_green]7[/color]点HP。在心酱(Haachama)形态下，[c_yellow]红心[/color]可使周围目标中毒，每秒造成[c_green]50%[/color]伤害。目标","最多可叠加5层中毒。" ]"]
+PurityAndInsanityName "纯真与疯狂"
+PyromaniacDescription ["击败目标时，有7%几率触发造成[c_green]175%[/color]伤害的爆炸。", "击败目标时，有7%几率触发造成[c_green]225%[/color]伤害的爆炸。", "击败目标时，有7%几率触发造成[c_green]275%[/color]伤害的爆炸。"]
+PyromaniacName "纵火狂"
+DLCDescription ["每3秒获得[c_green]1[/color]枚Holo币。累计获得Holo币5次后，召唤另一个Risu（最多3个）持续15秒，造成你武器伤害的[c_green]30%[/color]。", "每3秒获得[c_green]2[/color]枚Holo币。累计获得Holo币5次后，召唤另一个Risu（最多3个）持续15秒，造成你武器伤害的[c_green]35%[/color]。", "每3秒获得[c_green]3[/color]枚Holo币。累计获得Holo币5次后，召唤另一个Risu（最多3个）持续15秒，造成你武器伤害的[c_green]40%[/color]。"]
+DLCName "DLC"
+dontNeedDescription "在已解锁必杀技的情况下，不使用必杀技通关关卡模式。"
+dontNeedName "我不需要它"
+RainbowStickerDescription ["让武器攻击看起来很炫酷。没有其他效果。", "升级这玩意儿不会发生任何事。你还指望它彩虹得更努力一点吗？", "求你别升了，它已经拥有所有颜色了，我们发明不出新颜色了。"]
+RainbowStickerName "RGB印章"
+RainCloudDescription ["召唤[c_green]1[/color]朵雨云徘徊在附近敌人上空，持续降雨并造成[c_green]150%[/color]的持续伤害。", "召唤[c_green]2[/color]朵雨云徘徊在附近敌人上空，持续降雨并造成[c_green]175%[/color]的持续伤害。", "召唤[c_green]3[/color]朵雨云徘徊在附近敌人上空，持续降雨并造成[c_green]200%[/color]的持续伤害。"]
+RainCloudName "祈雨巫女"
+DownUnderDescription ["攻击有[c_green]10%[/color]几率使目标上下颠倒2秒。颠倒期间目标无法移动。", "攻击有[c_green]15%[/color]几率使目标上下颠倒2秒。颠倒期间目标无法移动。", "攻击有[c_green]20%[/color]几率使目标上下颠倒2秒。颠倒期间目标无法移动。"]
+DownUnderName "澳洲翻转"
+DragonBeamDescription ["曾经的传说级巨龙之力。真正的元老（OG）。"]
+DragonBeamName "龙之吐息"
+DragonofHololiveDescription ["[ "击败目标可能掉落随机杂物。靠近时会自动拾取，可可在接近目标时将其扔出，造成[c_green]100%[/color]、[c_green]200%[/color]或","[c_green]300%[/color]技能伤害。" ]", "[ "击败目标可能掉落随机杂物。靠近时会自动拾取，可可在接近目标时将其扔出，造成[c_green]125%[/color]、[c_green]250%[/color]或","[c_green]375%[/color]技能伤害。" ]", "[ "击败目标可能掉落随机杂物。靠近时会自动拾取，可可在接近目标时将其扔出，造成[c_green]150%[/color]、[c_green]300%[/color]或","[c_green]450%[/color]技能伤害。" ]"]
+DragonofHololiveName "Hololive之龙"
+RapDogDescription ["甩出超燃的节拍，被命中的目标受到的伤害增加20%。"]
+RapDogName "说唱犬"
+RatNGDescription ["暴击率提升[c_green]10%[/color]。暴击时有小几率增加必杀技槽。", "暴击率提升[c_green]20%[/color]。暴击时有小几率增加必杀技槽。", "暴击率提升[c_green]30%[/color]。暴击时有小几率增加必杀技槽。"]
+RatNGName "混沌先兆"
+RavenFeatherDescription ["获得+1条生命。每分钟ATK提升6%。损失1条生命时，失去已获得的ATK加成，且结算时损失50%已获得的Holo币。", "", ""]
+RavenFeatherName "乌鸦之羽"
+recommended "推荐升级："
+recruitCollect "领取"
+recruitStats ["名字：", "主推：", "效率：", "体力：", "最高等级：", "EXP速率："]
+DuckASMRDescription ["每10秒释放一道造成[c_green]100%[/color]伤害的声波。目标越靠近中心，伤害越高（最高[c_green]400%[/color]）并越可能造成眩晕。", "每10秒释放一道造成[c_green]150%[/color]伤害的声波。目标越靠近中心，伤害越高（最高[c_green]600%[/color]）并越可能造成眩晕。", "每10秒释放一道造成[c_green]200%[/color]伤害的声波。目标越靠近中心，伤害越高（最高[c_green]800%[/color]）并越可能造成眩晕。"]
+DuckASMRName "鸭语ASMR"
+dungeonModeText "???"
+reineAttackDesc ["向前后方呈扇形射出羽毛。", "额外射出[c_green]1[/color]根羽毛。", "伤害提升[c_green]20%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "额外射出[c_green]1[/color]根羽毛。", "额外射出[c_green]1[/color]根羽毛且飞行距离更远。", "向四周呈扇形射出羽毛。"]
+reineAttackName "孔雀羽"
+reineName "Pavolia Reine"
+reineSpecialAttackDesc "蓄力5次重拳（Tonjok）。再次按下必杀技键可挥出一记巨大重拳。每记重拳造成300%伤害，并从目标身上击出Holo币。"
+reineSpecialAttackName "5倍Tonjok"
+EldritchHorrorDescription ["召唤未知的恐怖存在。可能从漩涡中被击败的目标处[c_yellow]吸血[/color]，最多回复5%HP。"]
+EldritchHorrorName "克苏鲁之怖"
+RelentlessOptimismDescription ["[ "急速[c_green]+5%[/color]。受到伤害时，有[c_green]20%[/color]几率获得1层[c_cyan]乐观[/color]（上限10层）。HP归零时，每层乐观使你","回复2%HP并获得0.5秒无敌时间。" ]", "[ "急速[c_green]+10%[/color]。受到伤害时，有[c_green]25%[/color]几率获得1层[c_cyan]乐观[/color]（上限10层）。HP归零时，每层乐观使你","回复2%HP并获得0.5秒无敌时间。" ]", "[ "急速[c_green]+15%[/color]。受到伤害时，有[c_green]30%[/color]几率获得1层[c_cyan]乐观[/color]（上限10层）。HP归零时，每层乐观使你","回复2%HP并获得0.5秒无敌时间。" ]"]
+RelentlessOptimismName "阳光乐观派"
+elfriendDialogue ["[ "不知建员工","你好！我是不知火建设公司的员工！这里是你打造梦想家园的一站式商店！" ]", "[ "不知建员工","我出售各种家具和装饰品，你可以把它们摆放在上方你的房子里。" ]", "[ "不知建员工","如果你想快速清空房屋进行彻底翻新，我也可以免费为你搞定！祝你愉快！" ]"]
+elfriendDialogue2 ["[ "不知建员工","哦，芙蕾雅社长你好！！你不在的这段时间，不知建商店也一直经营得很顺利哦！" ]", "[ "不知建员工","我们带来了超多可以摆放在房子里的家具和装饰品，想要什么尽管跟我说。" ]", "[ "不知建员工","如果你想快速清空房屋进行大翻新，我也可以随时为您效劳，社长！" ]"]
+ElfSongDescription ["技能或必杀技击败5个目标后，获得持续10秒的增益，使连射武器与火焰魔法的弹丸数量增加[c_green]1[/color]。", "技能或必杀技击败5个目标后，获得持续10秒的增益，使连射武器与火焰魔法的弹丸数量增加[c_green]2[/color]。", "技能或必杀技击败5个目标后，获得持续10秒的增益，使连射武器与火焰魔法的弹丸数量增加[c_green]3[/color]。"]
+ElfSongName "精灵之歌"
+EliteCookingDescription ["食用后可能会产生严重的未知副作用。"]
+EliteCookingName "精英料理"
+EliteDescription ["获得任何治疗时，巫女获得持续4秒的增益，ATK与SPD提升[c_green]20%[/color]。所有[c_pink]精英[/color]武器尺寸扩大10%。", "获得任何治疗时，巫女获得持续4秒的增益，ATK与SPD提升[c_green]35%[/color]。所有[c_pink]精英[/color]武器尺寸扩大10%。", "获得任何治疗时，巫女获得持续4秒的增益，ATK与SPD提升[c_green]50%[/color]。所有[c_pink]精英[/color]武器尺寸扩大10%。"]
+EliteLavaDescription ["在地面倾倒岩浆，持续灼烧目标。", "岩浆范围扩大[c_green]20%[/color]。", "投掷[c_green]2[/color]个岩浆桶。", "伤害提升[c_green]30%[/color]，且岩浆持续时间延长[c_green]1[/color]秒。", "伤害提升[c_green]30%[/color]。", "投掷[c_green]3[/color]个岩浆桶。", "投掷[c_green]4[/color]个岩浆桶，且岩浆尺寸扩大[c_green]20%[/color]。"]
+EliteLavaName "精英岩浆桶"
+renameText "更改用户名："
+EliteName "精英"
+emptySticker "将印章放入空槽位即可强化武器！"
+enchantDesc "武器获得随机附加效果。若已拥有附加效果，则会重新洗练。"
+enchantSuccess "附魔完成！"
+EncoreDescription ["每7秒释放一次歌声爆发，造成[c_green]100%[/color]伤害。过去7秒内每击败1个目标，歌声伤害+10%。", "每7秒释放一次歌声爆发，造成[c_green]200%[/color]伤害。过去7秒内每击败1个目标，歌声伤害+10%。", "每7秒释放一次歌声爆发，造成[c_green]300%[/color]伤害。过去7秒内每击败1个目标，歌声伤害+10%。"]
+EncoreName "安可！"
+ENCurseDescription ["向前方发射诅咒能量。命中时有几率将另一道诅咒传染给附近的另一个目标。", "诅咒连锁传染的几率从70%提升至[c_green]80%[/color]。", "伤害提升[c_green]30%[/color]。", "诅咒连锁传染的最大距离提升至[c_green]125px[/color]。", "发射[c_green]2[/color]道诅咒，且连锁传染几率提升至[c_green]90%[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "发射[c_green]3[/color]道诅咒。诅咒每次扩散时，伤害提升[c_green]10%[/color]。"]
+ENCurseName "EN的诅咒"
+EnemyThenDescription ["攻击有[c_green]10%[/color]几率标记目标（上限13个）。被标记的目标受到的伤害增加[c_green]25%[/color]，被击败时有[c_green]20%[/color]几率回复[c_green]2[/color]点HP。", "攻击有[c_green]15%[/color]几率标记目标（上限13个）。被标记的目标受到的伤害增加[c_green]33%[/color]，被击败时有[c_green]25%[/color]几率回复[c_green]3[/color]点HP。", "攻击有[c_green]20%[/color]几率标记目标（上限13个）。被标记的目标受到的伤害增加[c_green]50%[/color]，被击败时有[c_green]30%[/color]几率回复[c_green]4[/color]点HP。"]
+EnemyThenName "那你就是敌人咯"
+EnergyDrinkDescription ["急速提升[c_green]10%[/color]、SPD提升[c_green]40%[/color]，但最大HP同时降低[c_red]20%[/color]。", "急速提升[c_green]15%[/color]、SPD提升[c_green]50%[/color]，但最大HP同时降低[c_red]20%[/color]。", "急速提升[c_green]20%[/color]、SPD提升[c_green]60%[/color]，但最大HP同时降低[c_red]20%[/color]。", "急速提升[c_green]30%[/color]、SPD提升[c_green]60%[/color]。"]
+EnergyDrinkName "能量饮料"
+enhanceDescription "继续强化可使基础伤害提升[c_green]2[/color]。"
+enhanceFailed "失败……"
+enhanceSuccess "大成功！！！"
+ReverseStickerDescription ["持有该武器的人会上下颠倒。没有其他效果。", "持有该武器的人会上下颠倒再上下颠倒，导致这枚印章变得毫无意义。", "持有该武器的人会上下颠倒再颠倒再颠倒……你到底打算重复多少次？"]
+ReverseStickerName "颠倒印章"
+ErofiDescription ["每秒最多一次，Iofi受到攻击伤害后，50px范围内每有1个目标便立即回复[c_green]1%[/color]HP。", "每秒最多一次，Iofi受到攻击伤害后，50px范围内每有1个目标便立即回复[c_green]2%[/color]HP。", "每秒最多一次，Iofi受到攻击伤害后，50px范围内每有1个目标便立即回复[c_green]3%[/color]HP。"]
+ErofiName "Erofi"
+ErogeHeroDescription ["巫女攻略目标后，获得持续4秒的[c_pink]工口[/color]状态。持有[c_pink]工口[/color]时每2秒回复[c_green]2[/color]点HP，每次攻略都会重置计时。", "巫女攻略目标后，获得持续4秒的[c_pink]工口[/color]状态。持有[c_pink]工口[/color]时每2秒回复[c_green]3[/color]点HP，每次攻略都会重置计时。", "巫女攻略目标后，获得持续4秒的[c_pink]工口[/color]状态。持有[c_pink]工口[/color]时每2秒回复[c_green]4[/color]点HP，每次攻略都会重置计时。"]
+ErogeHeroName "黄油主角"
+RingOfFitnessDescription ["持续扔出一圈健身球。希望别被人撞见。"]
+RingOfFitnessName "健身圆环"
+risuAttackDesc ["向前方投掷数颗坚果。", "伤害提升[c_green]20%[/color]。", "坚果数量+[c_green]1[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "坚果数量+[c_green]1[/color]。", "伤害提升[c_green]30%[/color]，坚果飞行速度提升[c_green]50%[/color]。", "攻击尺寸扩大[c_green]30%[/color]。坚果击中屏幕边缘时会反弹一次。"]
+risuAttackName "坚果"
+risuName "Ayunda Risu"
+risuSpecialAttackDesc "用震撼的歌声眩晕目标3秒后，Risu召唤巨大坚果从天而降，对周围所有目标造成400%伤害。"
+risuSpecialAttackName "巨型坚果"
+robocoAttackDesc ["朝瞄准方向连续射击数次。", "额外发射[c_green]1[/color]发子弹。", "子弹穿透次数[c_green]+1[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "伤害提升[c_green]20%[/color]。", "额外发射[c_green]1[/color]发子弹。", "手枪变为穿透性冲击波。"]
+robocoAttackName "高规格手枪"
+robocoName "萝卜子"
+robocoSpecialAttackDesc "释放一次短暂的放电攻击，造成300%伤害。随后8秒内，萝卜子的ATK、SPD和拾取范围提高100%，暴击率与急速提高50%。"
+robocoSpecialAttackName "高规格模式"
+RoboDischargeDescription ["每次升级时，在萝卜子周围生成持续5秒的电击环，造成[c_green]100%[/color]伤害。萝卜子每升1级，放电伤害+1%。", "每次升级时，在萝卜子周围生成持续5秒的电击环，造成[c_green]125%[/color]伤害。萝卜子每升1级，放电伤害+1%。", "每次升级时，在萝卜子周围生成持续5秒的电击环，造成[c_green]150%[/color]伤害。萝卜子每升1级，放电伤害+1%。"]
+RoboDischargeName "萝卜放电"
+f_AchanDoll ["友人A玩偶", ""]
+f_baegemite ["Baegemite酱", ""]
+f_Bathstool ["浴室小凳", ""]
+RockHardStickerDescription ["静止不动时，该武器伤害提高[c_green]20%[/color]，所有武器的攻击间隔缩短[c_green]30%[/color]。", "静止不动时，该武器伤害提高[c_green]25%[/color]，所有武器的攻击间隔缩短[c_green]40%[/color]。", "静止不动时，该武器伤害提高[c_green]30%[/color]，所有武器的攻击间隔缩短[c_green]50%[/color]。"]
+f_Bathtub ["浴缸", ""]
+f_beanbag ["懒人沙发", ""]
+RockHardStickerName "岩石印章"
+f_berryplant ["浆果盆栽", ""]
+f_bodyPillow ["抱枕", ""]
+f_bookshelfA ["木质书架", ""]
+f_BoxA ["纸箱A", ""]
+f_BoxB ["纸箱B", ""]
+f_boxingDummy ["拳击人偶", ""]
+f_Clock ["基础挂钟", ""]
+f_coffin ["吸血鬼棺材", ""]
+f_completeTrophy ["全成就「草」奖杯", ""]
+f_couchA ["简约沙发", ""]
+f_CRTTV ["CRT电视", ""]
+f_demonSword ["妖刀", ""]
+f_displayCase ["展示柜", ""]
+f_dumbells ["哑铃", ""]
+f_easternDivider ["东方风屏风", ""]
+f_easternTable ["东方风矮桌", ""]
+f_exerciseBall ["健身球", ""]
+f_fireplace ["石质壁炉", ""]
+f_floorCushion ["坐垫", ""]
+f_foxBurger ["狐狸汉堡椅", ""]
+f_Fridge ["冰箱", ""]
+f_futon ["日式被褥", ""]
+f_GamerChairA ["电竞椅（红）", ""]
+f_GamerChairB ["电竞椅（蓝）", ""]
+f_GamerChairC ["电竞椅（黄）", ""]
+f_GamerChairD ["电竞椅（绿）", ""]
+f_GamerChairE ["电竞椅（粉）", ""]
+f_GamerChairF ["电竞椅（紫）", ""]
+f_GamerChairG ["电竞椅（橙）", ""]
+f_GamerChairH ["电竞椅（白）", ""]
+f_glassTable ["玻璃桌", ""]
+f_goldTrophy1 ["金虾奖杯", ""]
+f_goldTrophy10 ["金鱿鱼奖杯", ""]
+f_goldTrophy11 ["金鲨鱼奖杯", ""]
+f_goldTrophy12 ["金美西螈奖杯", ""]
+f_goldTrophy2 ["金鲑鱼奖杯", ""]
+f_goldTrophy3 ["金金枪鱼奖杯", ""]
+f_goldTrophy4 ["金锦鲤奖杯", ""]
+f_goldTrophy5 ["金龙虾奖杯", ""]
+f_goldTrophy6 ["金鳗鱼奖杯", ""]
+rouletteDialogue ["[ "赌场店员","你好，欢迎来到幸运轮盘！这里的玩法非常简单。" ]", "[ "赌场店员","把兔田赌场筹码投进你想要的颜色格子里。每个格子都有不同的赔率，只要轮盘停在你押中的颜色上，就能按倍率赢得筹码。" ]", "[ "赌场店员","比如你在粉色格子上投入10枚筹码，押中后就能赢回110枚筹码。" ]", "[ "赌场店员","每个格子想投多少都可以，尽管放手去玩吧！祝你大赢特赢！！！" ]"]
+f_goldTrophy7 ["金河豚奖杯", ""]
+rouletteHit ["拍打机器，有机会获得奖金池里的部分筹码。如果失败，部分筹码将永久丢失……", "你获得了一些筹码！", "部分筹码永久丢失了……", "奖金池"]
+f_goldTrophy8 ["金蝠鲼奖杯", ""]
+f_goldTrophy9 ["金海龟奖杯", ""]
+f_hangingVines ["垂挂藤蔓", ""]
+f_hardcoreTrophy ["硬核奖杯", ""]
+f_KFPbucket ["KFP全家桶", ""]
+f_kitchencounterA ["厨房台面", ""]
+f_kitchencounterB ["大理石台面", ""]
+f_kroniClock ["Kronii时钟", ""]
+f_lamp ["落地灯", ""]
+RulerOfSpaceDescription ["攻击范围与所有攻击伤害提高[c_green]10%[/color]。范围加成效果同样会提高所有攻击伤害。", "攻击范围与所有攻击伤害提高[c_green]20%[/color]。范围加成效果同样会提高所有攻击伤害。", "攻击范围与所有攻击伤害提高[c_green]30%[/color]。范围加成效果同样会提高所有攻击伤害。"]
+f_lantern ["小灯笼", ""]
+RulerOfSpaceName "「空间」代言人"
+f_laundrybasket ["洗衣篮", ""]
+f_Marble_Bed ["大理石床", ""]
+f_Marble_bookshelf ["大理石书架", ""]
+f_Marble_Chair ["大理石椅", ""]
+f_Marble_Desk ["大理石书桌", ""]
+f_marble_DiningTable ["大理石餐桌", ""]
+f_Marble_LaptopDesk ["大理石笔记本桌", ""]
+f_Marble_Partition ["大理石隔断", ""]
+f_Marble_Stump ["大理石圆墩", ""]
+SafeISwearDescription "使用插入式早安可可通过任意关卡。"
+f_Marble_Table ["大理石桌", ""]
+SafeISwearName "我发誓很安全"
+f_MarbleColumn ["大理石柱", ""]
+f_Microwave ["微波炉", ""]
+f_mountedSword ["挂壁装饰剑", ""]
+f_neko ["NEKO玩偶", ""]
+f_nightstandA ["木质床头柜", ""]
+SakeDescription ["每秒获得1%暴击率加成，最高[c_green]10%[/color]。受到目标伤害时失去一半加成。食用食物时，10秒内暴击率+5%。", "每秒获得1%暴击率加成，最高[c_green]15%[/color]。受到目标伤害时失去一半加成。食用食物时，10秒内暴击率+5%。", "每秒获得1%暴击率加成，最高[c_green]20%[/color]。受到目标伤害时失去一半加成。食用食物时，10秒内暴击率+5%。", "暴击率提高[c_green]30%[/color]，但瞄准方向会略微不稳定。"]
+f_nightstandB ["木质床头柜（带灯）", ""]
+SakeName "清酒"
+f_OfficeChair ["办公椅", ""]
+f_paintingA ["挂画A", ""]
+f_paintingB ["挂画B", ""]
+f_paintingC ["挂画C", ""]
+saleTotal "出售总额："
+f_paintingD ["挂画D", ""]
+f_plantpotA ["盆栽A", ""]
+f_plantpotB ["盆栽B", ""]
+sanaAttackDesc ["生成一颗环绕自身旋转的行星，可击中多个目标。", "伤害提高[c_green]20%[/color]。", "攻击范围提高[c_green]20%[/color]，攻击距离提高[c_green]20%[/color]。", "伤害提高[c_green]33%[/color]。", "攻击范围提高[c_green]30%[/color]，攻击距离提高[c_green]30%[/color]。", "攻击间隔缩短[c_green]10%[/color]。", "生成[c_green]第二颗[/color]行星，并能击退目标。"]
+f_plantpotC ["盆栽C", ""]
+sanaAttackName "行星轨道"
+f_redBed ["红色床", ""]
+f_retroConsole ["复古游戏机", ""]
+f_sharkplush ["鲨鱼玩偶", ""]
+sanaName "Tsukumo Sana"
+f_shrineBox ["木制神龛", ""]
+f_sink ["浴室洗手台", ""]
+f_sinkcounterA ["大理石洗手台", ""]
+sanaSpecialAttackDesc "巨大化10秒。期间Sana对所有攻击免疫，并对所有目标造成200%伤害。结束后吸收屏幕上所有EXP。"
+f_stoolA1 ["圆凳A", ""]
+f_stove ["厨房炉灶", ""]
+sanaSpecialAttackName "变大啦"
+f_taikodrum ["大太鼓", ""]
+f_Toilet ["马桶", ""]
+f_TreasureChestA ["宝箱", ""]
+f_TVStand ["电视", ""]
+SaplingDescription ["[ "击败的目标有[c_green]5%[/color]概率掉落树苗。拾取树苗可回复3%生命值，并在15秒内使Fauna的ATK和SPD提高[c_green]30%[/color]。","10秒后，未被拾取的树苗会自动飞向Fauna。" ]", "[ "击败的目标有[c_green]7%[/color]概率掉落树苗。拾取树苗可回复3%生命值，并在15秒内使Fauna的ATK和SPD提高[c_green]50%[/color]。","10秒后，未被拾取的树苗会自动飞向Fauna。" ]", "[ "击败的目标有[c_green]10%[/color]概率掉落树苗。拾取树苗可回复3%生命值，并在15秒内使Fauna的ATK和SPD提高[c_green]70%[/color]。","10秒后，未被拾取的树苗会自动飞向Fauna。" ]"]
+f_vanity ["梳妆台", ""]
+SaplingName "树苗"
+f_VRSet ["VR设备", ""]
+f_wallMirror ["挂镜", ""]
+f_WashingMachine ["洗衣机", ""]
+f_window ["木框窗", ""]
+f_Wooden_DiningChair ["木质餐椅", ""]
+SausageDescription ["附近有目标时，朝最近的目标挥动一根小香肠。", "伤害提高[c_green]20%[/color]。", "命中时附加小幅[c_yellow]击退[/color]。", "攻击间隔缩短[c_green]20%[/color]。", "攻击范围和伤害提高[c_green]30%[/color]。", "攻击间隔缩短[c_green]20%[/color]。", "香肠挥击变为[c_green]二连击[/color]。"]
+f_Wooden_DiningTable ["木质餐桌", ""]
+f_Wooden_Table ["木桌", ""]
+SausageName "香肠"
+f_Wooden_TallCabinet ["木质高柜", ""]
+f_WoodenBarrel ["木桶", ""]
+f_woodenBed ["木床（蓝）", ""]
+f_woodenBedB ["木床（红）", ""]
+f_woodenBedC ["木床（绿）", ""]
+f_woodenBedD ["木床（黄）", ""]
+f_WoodenColumn ["木柱", ""]
+f_WoodenCrate ["木货箱", ""]
+f_woodenDesk ["木质书桌", ""]
+f_WoodenDivider ["木质隔断", ""]
+f_WoodenDoor ["木门", ""]
+f_woodendresserA ["木质五斗柜", ""]
+f_WoodenHalfWall ["木质半墙", ""]
+f_woodenPC ["木制电脑", ""]
+f_WoodenWall ["木墙", ""]
+FaceMaskDescription ["造成的所有伤害乘以1.3倍，急速提高10%。受到的伤害增加[c_red]30%[/color]。"]
+FaceMaskName "口罩"
+fan_35p "35P"
+fan_achan "友人A"
+fan_aquacrew "阿库娅船员"
+fan_area15 "AREA 15"
+fan_baeHalloween "Bae（万圣节）"
+fan_bazo "Bazo"
+fan_bloomgloom "Bloom & Gloom"
+fan_brat "Brat"
+fan_chocolat "Chocolat"
+fan_chocomate "Chocomate"
+fan_cilus "Cilus"
+fan_cursedbubba "受诅咒的Bubba"
+fan_deadbeat "Deadbeat"
+fan_deadbeatQ "Deadbeat（Q）"
+fan_design "*HoloCure原创设计"
+fan_elfriend "精灵友"
+fan_fubuchun "Fubu-chun"
+fan_fubuzilla "Fubura"
+fan_goriela "GoriEla"
+fan_guyrys "GuyRys"
+fan_haaton "心豚"
+fan_halloweenMyth "万圣节Myth"
+fan_heimin "黑民"
+fan_holostaff "工作人员"
+fan_hooman "Hooman"
+fan_hoshiyomi "星咏"
+fan_ichimin "宝钟一味"
+fan_ioforia "IOFORIA"
+fan_irystocrat "Irystocrat（旧版）"
+fan_kaiginiki "海外老哥"
+fan_kapumin "卡普民"
+fan_kenzoku "常暗眷属"
+fan_KFP "KFP"
+fan_kintoki "金时"
+fan_kobokerz "Kobokerz"
+fan_koronesuki "沁音厨"
+fan_kronie "Kronie"
+fan_luknight "卢骑士"
+fan_matsurisu "祭丝"
+fan_melfriend "Melfriend"
+fan_merakyat "Merakyat"
+fan_mikodanye "Mikodanye"
+fan_miofa "Miofa"
+fan_miteiru "Miteiru"
+fan_moonabito "Moonabito"
+fan_moonafic "Moonafic"
+fan_nakirigumi "百鬼组"
+fan_nanoraaa "Nanoraaa"
+fan_nodoka "春先和香"
+fan_nousagi "野兔"
+fan_obakechan "小幽灵"
+fan_onigiriya "饭团众"
+fan_oruyanke "Oruyanke"
+SCTDescription "同时持有5000枚金币。"
+fan_otaku "阿宅"
+SCTName "Super Chat时间到"
+fan_pekodam "佩克拉高达"
+fan_pemaloe "Pemaloe"
+fan_pioneer "开拓者"
+fan_poyoyo "Poyoyo"
+fan_riscot "Riscot"
+fan_risuner "Risuner"
+fan_robosa "萝卜丝"
+SecretAgentDescription ["[ "获得一个可闪避下次受击的增益（冷却20秒）。闪避时，Zeta会隐身4秒。所有造成的伤害在隐身期间提高[c_green]30%[/color]","（任何隐身状态均可触发）。" ]", "[ "获得一个可闪避下次受击的增益（冷却20秒）。闪避时，Zeta会隐身4秒。所有造成的伤害在隐身期间提高[c_green]50%[/color]","（任何隐身状态均可触发）。" ]", "[ "获得一个可闪避下次受击的增益（冷却20秒）。闪避时，Zeta会隐身4秒。所有造成的伤害在隐身期间提高[c_green]70%[/color]","（任何隐身状态均可触发）。" ]"]
+SecretAgentName "秘密特工"
+fan_rosetai "罗塞队"
+fan_sanalite "Sanalite"
+fan_sapling "Sapling"
+fan_shiokko "盐子"
+fan_shiroganeknight "白银骑士团"
+fan_shrimp "Chumbud"
+fan_shrimpQ "Chumbud（Q）"
+fan_shubangelion "昂福音战士"
+fan_smolame "Smol Ame"
+fan_soratomo "空友"
+fan_spiderchama "蜘蛛心酱"
+fan_ssrb "SSRB"
+fan_subatomo "昂友"
+SeisoRepDescription ["[ "每12秒获得[c_yellow]清楚[/color]状态。抵消下次受击并进入持续5秒的[c_yellow]不清楚[/color]状态。处于不清楚状态时，附近目标受到[c_green]200%[/color]伤害并眩晕","0.5秒。" ]", "[ "每12秒获得[c_yellow]清楚[/color]状态。抵消下次受击并进入持续5秒的[c_yellow]不清楚[/color]状态。处于不清楚状态时，附近目标受到[c_green]250%[/color]伤害并眩晕","0.5秒。" ]", "[ "每12秒获得[c_yellow]清楚[/color]状态。抵消下次受击并进入持续5秒的[c_yellow]不清楚[/color]状态。处于不清楚状态时，附近目标受到[c_green]300%[/color]伤害并眩晕","0.5秒。" ]"]
+fan_sukonbu "玉米部"
+fan_takodachi "Takodachi"
+SeisoRepName "清楚担当"
+fan_tatsunoko "龙之子"
+fan_teamate "Tea-mate"
+fan_udin "Udin"
+fan_upao "Upao"
+fan_watamate "绵羊友"
+fan_yatagarasu "八咫乌"
+fan_zecretary "Zecretary"
+fan_zomrade "Zomrade"
+fandomBonuses ["无", "开局随机获得1个技能\n[c_green]HP +5\nATK +5%\nSPD +5%[/color]", "开局随机获得3个技能\n[c_green]HP +10\nATK +10%\nSPD +10%[/color]", "开局所有技能满级\n[c_green]HP +20\nATK +25%\nSPD +25%\nCRIT +5%[/color]"]
+fandomNames ["新粉", "粉丝", "单推", "真爱粉"]
+fandomTexts ["粉丝度：", "加成：", "经验获取：\n[c_yellow]-通关关卡或在无尽模式坚持30分钟：[/color]\n    [c_yellow]普通：7 EXP   [/color][c_white]首次通关 14 EXP[/color]\n    [c_yellow]困难：10 EXP   [/color][c_white]首次通关 20 EXP[/color]\n[c_yellow]-G阶提升：2 EXP   [/color][c_white]（最多20次）[/color]\n"]
+farmConfirm ["确定", "取消"]
+farmingConfirm ["将要种植以下内容：", "与"]
+farmOptions ["播种", "铲除作物", "退出", "浇水", "收获"]
+farmSoils ["[ "标准土壤","用于耕种的普通土壤。","标准" ]", "[ "速生土壤","使作物生长速度提高40%的土壤。","速生" ]", "[ "增产土壤","提高作物产量的土壤。","增产" ]"]
+farmStatus ["进度：", "剩余时间："]
+faunaAttackDesc ["生成3片如刀刃般锋利的树叶，呈螺旋状向外飞出。", "伤害提高[c_green]20%[/color]，命中上限增加[c_green]5[/color]。", "攻击间隔缩短[c_green]15%[/color]。", "额外发射[c_green]2[/color]片树叶。", "攻击范围提高30%[/color]，命中上限增加[c_green]5[/color]。", "伤害提高[c_green]30%[/color]，移除命中上限。", "额外发射[c_green]2[/color]片树叶，并会瞄准目标飞去。"]
+faunaAttackName "自然之盾"
+SensitiveVoiceDescription ["暴击率提高[c_green]5%[/color]。暴击时有[c_green]10%[/color]概率对120px内的目标施加持续4秒的「魅惑」，被魅惑的目标可被吞食以回复[c_green]3%[/color]HP。", "暴击率提高[c_green]10%[/color]。暴击时有[c_green]15%[/color]概率对120px内的目标施加持续4秒的「魅惑」，被魅惑的目标可被吞食以回复[c_green]4%[/color]HP。", "暴击率提高[c_green]15%[/color]。暴击时有[c_green]20%[/color]概率对120px内的目标施加持续4秒的「魅惑」，被魅惑的目标可被吞食以回复[c_green]5%[/color]HP。"]
+SensitiveVoiceName "敏感嗓音"
+faunaName "Ceres Fauna"
+faunaSpecialAttackDesc "召唤一棵巨树并展开治疗区域。在区域内，Fauna获得持续10秒的无敌效果。"
+faunaSpecialAttackName "母神自然"
+FeastDescription ["击败目标时，有[c_green]6%[/color]概率掉落可回复1、3、5或20 HP的其他食物。", "击败目标时，有[c_green]8%[/color]概率掉落可回复1、3、5或20 HP的其他食物。", "击败目标时，有[c_green]10%[/color]概率掉落可回复1、3、5或20 HP的其他食物。"]
+FeastName "盛宴"
+FiftyKGDescription ["每7秒，天音彼方抓取附近目标，造成[c_green]50%[/color]伤害并使其原地眩晕2秒。", "每7秒，天音彼方抓取附近目标，造成[c_green]75%[/color]伤害并使其原地眩晕2秒。", "每7秒，天音彼方抓取附近目标，造成[c_green]100%[/color]伤害并使其原地眩晕2秒。"]
+FiftyKGName "50kg握力"
+fighterActions ["进攻！", "撤退！", "必杀技！", "拾取道具！"]
+fightpitType ["近战", "远程", "魔法"]
+ShacklesssDescription ["使任何作用于玩家的道具负面效果降低[c_green]33%[/color]。", "使任何作用于玩家的道具负面效果降低[c_green]66%[/color]。", "完全抵消任何作用于玩家的道具负面效果。"]
+ShacklesssName "臭小鬼手铐"
+FireMagicDescription ["每10秒释放6颗火球，造成[c_green]150%[/color]技能伤害。有30%概率造成灼烧，持续造成伤害。", "每10秒释放6颗火球，造成[c_green]200%[/color]技能伤害。有30%概率造成灼烧，持续造成伤害。", "每10秒释放6颗火球，造成[c_green]250%[/color]技能伤害。有30%概率造成灼烧，持续造成伤害。"]
+FireMagicName "火焰魔法"
+firstBossDescription "击败第1关的Boss。"
+firstBossName "呜哩咿咿咿咿"
+fishCaught "累计钓获："
+SharkBiteDescription ["攻击有[c_green]10%[/color]概率施加1层[c_blue]咬痕[/color]（最多5层），每层使目标受到的伤害提高[c_green]6%[/color]，且被击败时有20%概率为你回复1%HP。", "攻击有[c_green]15%[/color]概率施加1层[c_blue]咬痕[/color]（最多5层），每层使目标受到的伤害提高[c_green]9%[/color]，且被击败时有20%概率为你回复1%HP。", "攻击有[c_green]20%[/color]概率施加1层[c_blue]咬痕[/color]（最多5层），每层使目标受到的伤害提高[c_green]12%[/color]，且被击败时有20%概率为你回复1%HP。"]
+SharkBiteName "鲨鱼啃咬"
+fishChain "奖励鱼："
+fishingChangeWarning "警告：更换鱼竿会重置连钓！"
+fishingFailed "鱼逃跑了。"
+fishingRods ["[ "新手鱼竿","一根用旧了、快散架的老鱼竿。" ]", "[ "老爸的鱼竿","曾属于某位大叔老爸的鱼竿。能钓到更多种类的鱼。" ]", "[ "铁匠打造鱼竿","由铁匠打造的坚固金属鱼竿，可以连续用上好多好多好多小时。能钓到更多种类的鱼。" ]", "[ "亚特兰蒂斯鱼竿","来自失落之城亚特兰蒂斯的魔法附魔鱼竿。据说那座城市到现在还没建完。" ]", "[ "火鸡鱼竿","据说是某只沉迷钓鱼的魔法火鸡所拥有的强力鱼竿。能钓到最强力的一类鱼。" ]", "[ "黄金鱼竿","最顶级的鱼竿，更容易钓到最稀有的特殊变异鱼类。" ]"]
+fishingSuccess "钓到了！"
+fishOptions ["购买", "出售", "兑换", "对话", "退出"]
+shionAttackDesc ["向前发射一道快速的魔法电击。", "发射[c_green]2[/color]道魔法弹。", "命中上限增加[c_green]3[/color]。", "伤害与速度提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]20%[/color]。", "发射[c_green]3[/color]道魔法弹。", "命中目标时，有[c_green]30%[/color]概率向目标发射[c_green]额外[/color]的追踪魔法飞弹。"]
+shionAttackName "紫咲电击"
+fishRod ["购买这根鱼竿吗？", "购买", "返回"]
+shionName "紫咲诗音"
+fishSell "出售"
+shionSpecialAttackDesc "高高跃向空中，无敌3秒。随后重重落下，对周围所有目标造成1500%伤害。"
+shionSpecialAttackName "臭小鬼飞踢"
+fl_blueCarpet ["蓝色地毯地板", ""]
+fl_concrete ["混凝土地板", ""]
+fl_marble ["大理石地板", ""]
+fl_pinkCarpet ["粉色地毯地板", ""]
+ShirakenDescription ["目标有概率掉落建筑方块。集齐20个建筑方块后，部署一面最多可抵挡[c_green]2[/color]次攻击的墙壁。墙壁存在期间，急速提高[c_green]5%[/color]。", "目标有概率掉落建筑方块。集齐20个建筑方块后，部署一面最多可抵挡[c_green]4[/color]次攻击的墙壁。墙壁存在期间，急速提高[c_green]10%[/color]。", "目标有概率掉落建筑方块。集齐20个建筑方块后，部署一面最多可抵挡[c_green]6[/color]次攻击的墙壁。墙壁存在期间，急速提高[c_green]15%[/color]。"]
+shirakenElfriendOptions ["购买", "重置", "帮助", "退出"]
+fl_redCarpet ["红色地毯地板", ""]
+fl_stoneFloor ["石质地板", ""]
+shirakenElfriendReset "你即将清空小屋内的所有家具。\n[c_red]确定继续吗？[/color]"
+fl_tatami ["榻榻米地板", ""]
+shirakenElfriendShop "不知火建设商店"
+ShirakenName "不知火建设"
+fl_tiled ["瓷砖地板", ""]
+fl_wooden ["木地板A", ""]
+fl_wooden2 ["木地板B", ""]
+flareAttackDesc ["发射数发水花弹，命中后留下持续造成伤害的水洼。", "水花弹数量增加[c_green]1[/color]。", "伤害提高[c_green]20%[/color]。", "攻击间隔缩短[c_green]20%[/color]。", "水花弹数量增加[c_green]1[/color]。", "水洼大小提高[c_green]30%[/color]。", "水花弹数量增加[c_green]3[/color]，并大幅缩短攻击间隔。"]
+flareAttackName "水花枪"
+flareName "不知火芙蕾雅"
+flareSpecialAttackDesc "召唤数把芙蕾雅爆破炮，朝目标发射宽幅光束，造成300%伤害。"
+flareSpecialAttackName "芙蕾雅爆破炮"
+shopButtons ["角色抽卡", "购买升级", "武器库", "退出"]
+shopCategories ["能力", "属性", "其他"]
+shopDisableWarning "无法禁用。至少需要保留10件武器和10件道具。"
+shopItemButtons ["购买", "退款", "服装"]
+FlatBoardDescription ["感受菜板们的愤怒吧……！？"]
+FlatBoardName "扁平砧板"
+shopItemTexts ["[ "最大HP提升","每级使最大HP提高4%。" ]", "[ "ATK提升","每级使所有伤害提高6%。" ]", "[ "SPD提升","每级使移动速度提高6%。" ]", "[ "暴击率提升","每级使暴击率提高2%。" ]", "[ "拾取范围","每级使基础拾取范围提高10%。" ]", "[ "急速提升","每级使攻击速度提高4%。" ]", "[ "生命恢复","每5秒缓慢回复1点HP。每级额外+1点HP。" ]", "[ "防御力提升","提升防御力，每级使受到的伤害降低3%。" ]", "[ "必杀技","为所有角色解锁必杀技。按副按键（SHIFT）使用。" ]", "[ "必杀技冷却缩减","每级使必杀技冷却时间缩短3%。" ]", "[ "成长","局内每升1级，使角色主武器与必杀技伤害提高1%。" ]", "[ "技能强化","每级使技能攻击伤害提高4%。" ]", "[ "EXP获取提升","每级使获取的EXP提高4%。" ]", "[ "食物掉落提升","每级使食物掉落率提高4%。" ]", "[ "金币获取提升","每级使关卡内获取的Holo币提高20%。" ]", "[ "重随","升级时获得重随选项的次数。" ]", "[ "排除","升级时获得排除选项的次数，可在本局中屏蔽不想要的道具。" ]", "[ "保留","升级时获得保留选项的次数，确保该选项在下次升级时必然再次出现。" ]", "[ "自定义","允许在武器库中禁用武器和道具，禁用后不会在局内出现。" ]", "[ "支援道具","解锁支援道具，可在开局前选择要携带的支援能力。" ]", "[ "材料发现","粉丝在主线关卡中有概率掉落Holo小屋材料。" ]", "[ "强化成功率提升","每级使铁砧强化成功率提高3%。" ]", "[ "营销推广","每级使粉丝生成数量+1。这会提高游戏难度。" ]", "[ "印章","解锁印章系统。击败目标有概率掉落可强化主武器的印章。" ]", "[ "附魔","解锁武器附魔。通用武器可以获得附魔词条。" ]", "[ "粉丝度","解锁粉丝度系统，角色可根据达成的成就获得加成。详情请查看成就菜单！" ]", "[ "粉丝信","解锁粉丝信。所有类型的粉丝均可掉落粉丝信，提供永久属性加成。" ]", "[ "武器上限","限制单局内最多可持有的武器数量。" ]", "[ "道具上限","限制单局内最多可持有的道具数量。" ]", "[ "禁用联动","无法合成联动武器。" ]", "[ "禁用超级道具","超级道具将不会掉落。" ]", "[ "关闭G阶加成","关闭所有角色因G阶获得的加成。" ]", "[ "硬核模式","终极挑战！HP固定为1。在无尽模式中存活越久，获得的额外分数越多。" ]", "[ "全部退款","退还商店中的所有购买项目。" ]"]
+FleshWoundDescription "在一局游戏中撑过10分钟后失败。"
+FleshWoundName "皮外伤而已"
+ShortHeightDescription ["获得[c_green]15%[/color]闪避概率。闪避后，移速提高[c_green]30%[/color]并无敌0.50秒。", "获得[c_green]25%[/color]闪避概率。闪避后，移速提高[c_green]40%[/color]并无敌0.50秒。", "获得[c_green]35%[/color]闪避概率。闪避后，移速提高[c_green]50%[/color]并无敌0.50秒。"]
+ShortHeightName "娇小身材"
+FocusShadesDescription ["所有远程或多发投射物武器的暴击率[c_green]+10%[/color]，触发暴击时目标会在5秒内承受该武器500%的伤害。", "所有远程或多发投射物武器的暴击率[c_green]+20%[/color]，触发暴击时目标会在5秒内承受该武器500%的伤害。", "所有远程或多发投射物武器的暴击率[c_green]+30%[/color]，触发暴击时目标会在5秒内承受该武器500%的伤害。"]
+FocusShadesName "专注墨镜"
+signDialogue ["[ "路牌","北 - Holo小屋\n南 - Ckia铁匠铺\n西 - 兔田赌场\n东 - 前方有可爱的女孩子" ]"]
+FoxKingDescription ["SPD提高[c_green]10%[/color]。移动时，白上吹雪每拥有10%额外SPD，ATK便提高10%，最高提高[c_green]100%[/color]。", "SPD提高[c_green]15%[/color]。移动时，白上吹雪每拥有10%额外SPD，ATK便提高10%，最高提高[c_green]125%[/color]。", "SPD提高[c_green]20%[/color]。移动时，白上吹雪每拥有10%额外SPD，ATK便提高10%，最高提高[c_green]150%[/color]。"]
+FoxKingName "狐王"
+FPSMasteryDescription ["ATK提高[c_green]20%[/color]。所有多发与远程武器每命中一个目标，额外获得2%暴击率和5%暴击伤害。", "ATK提高[c_green]40%[/color]。所有多发与远程武器每命中一个目标，额外获得2%暴击率和5%暴击伤害。", "ATK提高[c_green]60%[/color]。所有多发与远程武器每命中一个目标，额外获得2%暴击率和5%暴击伤害。"]
+SimpOfAllTimeDescription ["[ "目标有概率掉落[c_holoblue]Hololive周边[/color]。拾取[c_holoblue]Hololive周边[/color]时，Ollie会受到5点伤害，但会在2秒后回复该伤害，并在8秒内获得[c_green]30%[/color]","急速和SPD加成。" ]", "[ "目标有概率掉落[c_holoblue]Hololive周边[/color]。拾取[c_holoblue]Hololive周边[/color]时，Ollie会受到5点伤害，但会在2秒后回复该伤害，并在8秒内获得[c_green]40%[/color]","急速和SPD加成。" ]", "[ "目标有概率掉落[c_holoblue]Hololive周边[/color]。拾取[c_holoblue]Hololive周边[/color]时，Ollie会受到5点伤害，但会在2秒后回复该伤害，并在8秒内获得[c_green]50%[/color]","急速和SPD加成。" ]"]
+SimpOfAllTimeName "终极单推"
+FPSMasteryName "Ame之道"
+SizeModDescription "大小 +15%"
+SizeUpDescription ["攻击大小提高[c_green]15%[/color]。", "攻击大小提高[c_green]20%[/color]。", "攻击大小提高[c_green]25%[/color]。"]
+SizeUpName "增大印章"
+FriendDescription ["召唤朋友，以[c_green]50%[/color]威力使用飞鸟之羽。", "召唤朋友，以[c_green]65%[/color]威力使用飞鸟之羽以及另外[c_green]1[/color]件随机武器。", "召唤朋友，以[c_green]80%[/color]威力使用飞鸟之羽以及另外[c_green]2[/color]件随机武器。"]
+skillLevel "你现在可以制作更高阶的工具了！"
+FriendName "朋友"
+FriendzoneDescription ["[ "获得一个使SPD提高[c_green]20%[/color]的增益。下次受到攻击时消耗该增益以闪避攻击，并在3秒内获得100%SPD与100%闪避。","该增益将在12秒后恢复。" ]", "[ "获得一个使SPD提高[c_green]25%[/color]的增益。下次受到攻击时消耗该增益以闪避攻击，并在3秒内获得100%SPD与100%闪避。","该增益将在12秒后恢复。" ]", "[ "获得一个使SPD提高[c_green]30%[/color]的增益。下次受到攻击时消耗该增益以闪避攻击，并在3秒内获得100%SPD与100%闪避。","该增益将在12秒后恢复。" ]"]
+FriendzoneName "朋友区"
+slotsDialogue ["[ "老虎机说明","你阅读了老虎机的玩法说明。" ]", "[ "老虎机说明","每次游玩消耗10枚筹码。启动转轮后，连续按下3次停止按钮，直到所有转轮停下。" ]", "[ "老虎机说明","如果任意横行或对角线图案相同，就能根据图案获得相应筹码。" ]", "[ "老虎机说明","如果运气够好，机器还会进入狂热模式（FEVER）！" ]", "[ "老虎机说明","当小游戏出现时，只需尽快连按按钮就能赢得额外奖励。祝玩得开心！" ]"]
+slotsFail "哎呀真可惜"
+SlowDownStickerDescription ["攻击有[c_green]20%[/color]概率使目标减速[c_green]15%[/color]，并在5秒内造成[c_green]30%[/color]武器伤害。", "攻击有[c_green]25%[/color]概率使目标减速[c_green]20%[/color]，并在5秒内造成[c_green]40%[/color]武器伤害。", "攻击有[c_green]30%[/color]概率使目标减速[c_green]25%[/color]，并在5秒内造成[c_green]50%[/color]武器伤害。"]
+SlowDownStickerName "减速印章"
+fubukiAttackDesc ["在前方近距离挥扫狐尾。", "伤害提高[c_green]20%[/color]。", "攻击范围提高[c_green]20%[/color]。", "同时向[c_green]前方[/color]和[c_green]后方[/color]挥尾攻击。", "攻击间隔缩短[c_green]15%[/color]。", "攻击范围提高[c_green]20%[/color]。", "狐尾命中目标时，有[c_green]20%[/color]概率召唤一把[c_yellow]吹雪之剑[/color]，造成[c_green]100%[/color]伤害。"]
+fubukiAttackName "狐尾"
+SlumberDescription ["[ "静止超过1秒时，所有目标的SPD降低75%。此后每2秒，Anya回复[c_green]9%[/color]HP并获得1层[c_orange]安眠[/color]（最多10层），","每层使受到的伤害降低5%，但同时使造成的所有伤害降低[c_red]7%[/color]。醒来后，Anya在2秒内无法再次入睡。" ]", "[ "静止超过1秒时，所有目标的SPD降低75%。此后每2秒，Anya回复[c_green]12%[/color]HP并获得1层[c_orange]安眠[/color]（最多10层），","每层使受到的伤害降低5%，但同时使造成的所有伤害降低[c_red]7%[/color]。醒来后，Anya在2秒内无法再次入睡。" ]", "[ "静止超过1秒时，所有目标的SPD降低75%。此后每2秒，Anya回复[c_green]15%[/color]HP并获得1层[c_orange]安眠[/color]（最多10层），","每层使受到的伤害降低5%，但同时使造成的所有伤害降低[c_red]7%[/color]。醒来后，Anya在2秒内无法再次入睡。" ]"]
+SlumberName "沉睡"
+fubukiName "白上吹雪"
+fubukiSpecialAttackDesc "召唤大量太刀在四周飞舞5秒。期间白上吹雪闪避所有攻击。"
+fubukiSpecialAttackName "吹雪风暴"
+SnowQueenDescription ["冻结周围的一切，造成持续伤害。同时使暴击率提高20%。"]
+FuburaComingDescription "击败Fubura。"
+SnowQueenName "冰雪女王"
+FuburaComingName "Fubura来啦♪"
+SnowSakeDescription ["投掷酒瓶，碎裂后化作雪花。有30%概率造成[c_blue]冰冻[/color]。"]
+fullCollabDescription "在1局游戏中获得4件联动武器。"
+SnowSakeName "雪夜月"
+fullCollabName "满配联动"
+SololiveDescription ["最大HP提高[c_green]10[/color]。若75px内没有目标，ATK提高[c_green]40%[/color]；否则SPD提高[c_green]40%[/color]。", "最大HP提高[c_green]15[/color]。若75px内没有目标，ATK提高[c_green]50%[/color]；否则SPD提高[c_green]50%[/color]。", "最大HP提高[c_green]20[/color]。若75px内没有目标，ATK提高[c_green]60%[/color]；否则SPD提高[c_green]60%[/color]。"]
+SololiveName "个人演唱会"
+FullMealDescription ["所有治疗效果翻倍。"]
+FullMealName "全套大餐"
+SoloStickerDescription ["每有一个空武器栏，伤害提高[c_green]5%[/color]。", "每有一个空武器栏，伤害提高[c_green]10%[/color]。", "每有一个空武器栏，伤害提高[c_green]15%[/color]。"]
+SoloStickerName "独行印章"
+fullWorkers "已达到工人数量上限。"
+soraAttackDesc ["向前发射一颗旋转的星星。", "伤害提高[c_green]20%[/color]。", "星星存在时间延长[c_green]1[/color]秒。", "发射[c_green]2[/color]颗星星。", "大小提高[c_green]30%[/color]。", "发射[c_green]3[/color]颗星星。", "星星结束时会发生爆炸。"]
+soraAttackName "闪耀之星"
+soraName "时乃空"
+soraSpecialAttackDesc "展开天使之翼。10秒内ATK与受到的治疗效果提高50%。时乃空有50%概率将天使之翼造成伤害的10%转化为自身HP回复。"
+soraSpecialAttackName "偶像之梦"
+furnitureTypes ["卧室", "客厅", "厨房", "盥洗室", "装饰品", "结构", "墙面", "室内"]
+gachaButton "出道！"
+gachaDescription "随机获得一名角色！抽到重复角色时，该角色的HP、ATK和SPD各提高1%（最高20%），并获得1滴眼泪。"
+GamblerDescription ["[ "每15秒转动一次老虎机。若成功，则会洒出Holo币。拾取Holo币时回复[c_green]1[/color]HP并获得可叠加增益，持续10秒，每层使ATK","提高[c_green]2%[/color]、暴击率提高[c_green]1%[/color]（最多10层）。掉落金币数量受技能伤害影响。" ]", "[ "每15秒转动一次老虎机。若成功，则会洒出Holo币。拾取Holo币时回复[c_green]1[/color]HP并获得可叠加增益，持续10秒，每层使ATK","提高[c_green]3%[/color]、暴击率提高[c_green]1.50%[/color]（最多10层）。掉落金币数量受技能伤害影响。" ]", "[ "每15秒转动一次老虎机。若成功，则会洒出Holo币。拾取Holo币时回复[c_green]1[/color]HP并获得可叠加增益，持续10秒，每层使ATK","提高[c_green]4%[/color]、暴击率提高[c_green]2%[/color]（最多10层）。掉落金币数量受技能伤害影响。" ]"]
+SPDDescription "移动速度提高[c_green]12%[/color]。"
+GamblerName "赌徒"
+SPDName "SPD提升"
+gameAbilities "角色"
+gameBet "下注："
+specialattack "必杀技"
+gameCollabs "联动"
+gameEnterName "玩家昵称"
+gameFinalizeOption ["开始！", "重新开始"]
+gameNameOption ["显示", "不显示"]
+gameQuit "退出"
+gameResume "继续"
+SpeedRunnerDescription "在竞速模式中通关任意关卡。"
+SpeedRunnerName "速通玩家"
+gameSettings "设置"
+gameShowNames "是否在排行榜中显示其他玩家昵称？"
+gameShowNamesWarning "（排行榜中的其他玩家昵称可能包含脏话或其他冒犯性语言。）"
+gameStamps "印章"
+SpiderCookingDescription ["在周围生成一片瘴气区域，对区域内的目标持续造成伤害。", "范围提高[c_green]15%[/color]。", "伤害提高[c_green]30%[/color]。", "范围提高[c_green]25%[/color]。", "命中频率提高[c_green]20%[/color]。", "伤害提高[c_green]30%[/color]。", "命中时附加小幅[c_yellow]击退[/color]。"]
+SpiderCookingName "蜘蛛料理"
+gameUseName "你是否同意在向排行榜提交分数时使用你的用户名？\n若选择不同意，你提交的所有分数都将以「匿名」保存并显示。\n\n你之后可以随时更改此设置。"
+gameUseOption ["同意", "不同意"]
+GarlicDescription ["生成一个[c_yellow]魔法大蒜[/color]，对附近目标造成[c_green]100%[/color]伤害。若诗音位于[c_green]60px[/color]内，则缓慢回复必杀技槽。", "生成一个[c_yellow]魔法大蒜[/color]，对附近目标造成[c_green]125%[/color]伤害。若诗音位于[c_green]110px[/color]内，则缓慢回复必杀技槽。", "生成一个[c_yellow]魔法大蒜[/color]，对附近目标造成[c_green]150%[/color]伤害。若诗音位于[c_green]160px[/color]内，则缓慢回复必杀技槽。"]
+GarlicName "魔法大蒜"
+gatherFailText "什么也没采集到……"
+gatherStrikes "挥击次数："
+gatherToolStats ["力量：", "挥击次数：", "采集：+", "精准："]
+gatherType ["伐木等级 ", "采矿等级 "]
+generalClearDescription "完成你的第一局游戏。"
+generalClearName "首胜！"
+stageDescription "已解锁新关卡！"
+stageNames ["大草原", "Holo办公室", "大草原（夜）", "万圣城堡", "Holo办公室（傍晚）", "正门", "Gelora Bung Yagoo", "万圣城堡（MYTH）", "1层", "幻想岛", "Gelora Bung Yagoo（夜）", "兔田赌场"]
+stageSelectTexts ["[ "关卡模式","击败最终Boss\n即可通关关卡！" ]", "[ "无尽模式","尽可能长时间存活\n冲上排行榜\n的顶端吧！" ]", "[ "竞速模式","尽快完成\n特殊目标！" ]", "[ "地下城模式","???" ]"]
+StarHalberdDescription ["一柄造成高额暴击伤害的巨大长柄斧，还能召唤流星坠落。"]
+StarHalberdName "新月戟"
+getRecruits ["发布招募广告以吸引工人。", "花费 [cost] Holo币刷新招募？", "雇佣这位工人吗？"]
+GiriWaruDescription ["所有附近目标会获得减益，当其受到治疗时，会改为承受等同于该治疗量[c_green]85%[/color]的伤害。急速提高[c_green]5%[/color]。", "所有附近目标会获得减益，当其受到治疗时，会改为承受等同于该治疗量[c_green]90%[/color]的伤害。急速提高[c_green]7%[/color]。", "所有附近目标会获得减益，当其受到治疗时，会改为承受等同于该治疗量[c_green]95%[/color]的伤害。急速提高[c_green]10%[/color]。"]
+GiriWaruName "勉强不算错"
+StellarDescription ["暴击时有25%概率在4秒内使ATK提高[c_green]4%[/color]，最高提高[c_green]20%[/color]。若触发，75px内的所有目标都会受到该次暴击伤害。", "暴击时有25%概率在4秒内使ATK提高[c_green]6%[/color]，最高提高[c_green]30%[/color]。若触发，75px内的所有目标都会受到该次暴击伤害。", "暴击时有25%概率在4秒内使ATK提高[c_green]8%[/color]，最高提高[c_green]40%[/color]。若触发，75px内的所有目标都会受到该次暴击伤害。"]
+StellarName "星辰"
+GlowstickDescription ["向附近目标投掷一根应援棒，随后它会旋转飞回玩家手中。", "伤害提高[c_green]20%[/color]。", "命中上限增加[c_green]10[/color]，并额外投掷[c_green]1[/color]根应援棒。", "应援棒大小提高[c_green]25%[/color]。", "额外投掷[c_green]1[/color]根应援棒。", "伤害提高[c_green]33%[/color]。", "额外投掷[c_green]1[/color]根应援棒。"]
+GlowstickName "应援棒"
+stickerActionDesc ["将此印章镶嵌到武器上。", "移除此印章，或将其与已发现栏位中的印章交换。", "消耗已发现的印章，提升所选印章的等级。"]
+stickerActions ["镶嵌", "交换", "出售", "移除", "强化"]
+stickerFinish "完成"
+stockTooltip "这是一个占位文本"
+StreamOfTearsDescription ["没有什么能阻止这奔涌的泪水。"]
+StreamOfTearsName "泪如泉涌"
+StrongestIdolDescription ["处于赤井心形态时，受到的所有伤害降低[c_green]20%[/color]。处于心酱形态时，ATK提高[c_green]40%[/color]。[c_purple]蜘蛛[/color]相关武器伤害提高15%。", "处于赤井心形态时，受到的所有伤害降低[c_green]25%[/color]。处于心酱形态时，ATK提高[c_green]50%[/color]。[c_purple]蜘蛛[/color]相关武器伤害提高15%。", "处于赤井心形态时，受到的所有伤害降低[c_green]30%[/color]。处于心酱形态时，ATK提高[c_green]60%[/color]。[c_purple]蜘蛛[/color]相关武器伤害提高15%。"]
+StrongestIdolName "世界最强偶像"
+StudyGlassesDescription ["EXP获取量提高[c_green]10%[/color]。每次升级时，武器伤害提高0.3%。", "EXP获取量提高[c_green]15%[/color]。每次升级时，武器伤害提高0.3%。", "EXP获取量提高[c_green]20%[/color]。每次升级时，武器伤害提高0.3%。", "EXP获取量提高[c_green]25%[/color]。每次升级时，武器伤害提高0.3%。", "EXP获取量提高[c_green]30%[/color]。每次升级时，武器伤害提高0.3%。", "EXP获取量提高[c_green]40%[/color]，且获得彩虹EXP掉落的概率[c_green]翻倍[/color]。每次升级时，武器伤害提高0.3%。"]
+StudyGlassesName "学习眼镜"
+"CRT" "暴击"
+"LVL" "等级"
+"MAX" "满级"
+"NEW!" "新!"
+"YES" "是"
+"NO" "否"
+"OK" "确定"
+"CANCEL" "取消"
+"BACK" "返回"
+"RESUME" "继续游戏"
+"RETRY" "重新开始"
+"PAUSE" "暂停"
+"PAUSED" "已暂停"
+"TIME" "时间"
+"SCORE" "分数"
+"COINS" "金币"
+"STAGE" "关卡"
+"GAME OVER" "游戏结束"
+"STAGE CLEAR" "关卡通过"
+"CLEAR!" "通关！"
+"CHOOSE YOUR IDOL" "选择你的偶像"
+"CHOOSE MODE" "选择模式"
+"CHOOSE STAGE" "选择关卡"
+"PREPARATION" "准备阶段"
+"LEVEL UP!" "升级！"
+"Pickup" "拾取范围"
+"Haste" "急速"
+"HoloCoin:" "Holo币："
+"HoloCoin: " "Holo币："
+"GO!!" "出发！"
+"LV:" "等级："
+"LV: " "等级："
+">> Weapon" ">> 武器"
+">> Skill" ">> 技能"
+">> Item" ">> 道具"
+">> Stat" ">> 属性"
+">> Special" ">> 必杀"
+">> Sticker" ">> 印章"
+"Weapon" "武器"
+"Skill" "技能"

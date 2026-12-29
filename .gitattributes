@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.lang text eol=lf
+*.ps1 text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.cpp text eol=lf
+*.patch text eol=lf
+*.dll binary
+*.ttf binary
+*.zip binary
+SavedLanguage text eol=lf

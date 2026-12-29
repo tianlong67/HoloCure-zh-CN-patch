@@ -1,0 +1,104 @@
+diff --git "a/work\\mod_source\\ScriptFunctions.cpp" "b/outputs\\HoloCure-zh-CN-patch\\source\\ScriptFunctions.cpp"
+index fd9aff3..9e705f8 100644
+--- "a/work\\mod_source\\ScriptFunctions.cpp"
++++ "b/outputs\\HoloCure-zh-CN-patch\\source\\ScriptFunctions.cpp"
+@@ -143,31 +143,68 @@ std::string getTextSwapMapping(RValue** Args)
+ 
+ void drawWrappingText(double& curTextXOffset, double& curTextYOffset, std::string& drawStr, double sizeOfLineWrap, double textStartXPos, double textStartYPos)
+ {
+-	// TODO: Fix text not taking into account the alignment
++	// The original implementation binary-searched a byte count. Chinese characters
++	// occupy three UTF-8 bytes, so that approach could split a character and draw
++	// overlapping / corrupted glyphs. Walk complete UTF-8 code points instead.
++	auto utf8CharLength = [](unsigned char lead) -> size_t
++	{
++		if ((lead & 0x80) == 0x00) return 1;
++		if ((lead & 0xE0) == 0xC0) return 2;
++		if ((lead & 0xF0) == 0xE0) return 3;
++		if ((lead & 0xF8) == 0xF0) return 4;
++		return 1; // tolerate malformed input without stalling
++	};
++
+ 	double drawnTextSize = g_ModuleInterface->CallBuiltin("string_width", { drawStr.c_str() }).ToDouble();
+ 	while (curTextXOffset + drawnTextSize >= sizeOfLineWrap)
+ 	{
+-		int low = 1;
+-		int high = static_cast<int>(drawStr.size() - 1);
+-		int numCharDrawn = 1;
+-		while (low <= high)
++		size_t fittingBytes = 0;
++		double fittingWidth = 0;
++		size_t firstCharBytes = 0;
++		double firstCharWidth = 0;
++
++		for (size_t pos = 0; pos < drawStr.size();)
+ 		{
+-			int mid = (high + low) / 2;
+-			numCharDrawn = mid;
+-			double curDrawnTextSize = g_ModuleInterface->CallBuiltin("string_width", { drawStr.substr(0, numCharDrawn).c_str() }).ToDouble();
+-			if (curTextXOffset + curDrawnTextSize > sizeOfLineWrap)
++			size_t charBytes = utf8CharLength(static_cast<unsigned char>(drawStr[pos]));
++			if (pos + charBytes > drawStr.size())
+ 			{
+-				high = mid - 1;
++				charBytes = 1;
+ 			}
+-			else
++			pos += charBytes;
++			double prefixWidth = g_ModuleInterface->CallBuiltin("string_width", { drawStr.substr(0, pos).c_str() }).ToDouble();
++			if (firstCharBytes == 0)
+ 			{
+-				low = mid + 1;
++				firstCharBytes = pos;
++				firstCharWidth = prefixWidth;
+ 			}
++			if (curTextXOffset + prefixWidth > sizeOfLineWrap)
++			{
++				break;
++			}
++			fittingBytes = pos;
++			fittingWidth = prefixWidth;
+ 		}
+-		g_ModuleInterface->CallBuiltin("draw_text", { textStartXPos + curTextXOffset, textStartYPos + curTextYOffset, drawStr.substr(0, numCharDrawn).c_str() });
+-		drawStr = drawStr.substr(numCharDrawn);
++
++		if (fittingBytes == 0 && curTextXOffset > 0)
++		{
++			// The next complete character did not fit after an earlier coloured
++			// segment. Start a new line before drawing it.
++			curTextXOffset = 0;
++			curTextYOffset += 14;
++			continue;
++		}
++		if (fittingBytes == 0)
++		{
++			// A single character is wider than the whole box. Draw it anyway to
++			// guarantee forward progress.
++			fittingBytes = firstCharBytes != 0 ? firstCharBytes : 1;
++			fittingWidth = firstCharWidth;
++		}
++
++		g_ModuleInterface->CallBuiltin("draw_text", { textStartXPos + curTextXOffset, textStartYPos + curTextYOffset, drawStr.substr(0, fittingBytes).c_str() });
++		drawStr.erase(0, fittingBytes);
+ 		curTextXOffset = 0;
+-		curTextYOffset += 10;
++		curTextYOffset += 14;
+ 		drawnTextSize = g_ModuleInterface->CallBuiltin("string_width", { drawStr.c_str() }).ToDouble();
+ 	}
+ 	if (drawnTextSize != 0)
+@@ -192,7 +229,7 @@ void drawText(std::string& text, double sizeOfLineWrap, double textStartXPos, do
+ 		if (text[pos] == '\n')
+ 		{
+ 			curTextXOffset = 0;
+-			curTextYOffset += 10;
++			curTextYOffset += 14;
+ 		}
+ 		else if (text[pos + 2] == '_')
+ 		{
+@@ -300,4 +337,4 @@ RValue& SaveSettingsAfter(CInstance* Self, CInstance* Other, RValue& ReturnValue
+ 		g_ModuleInterface->CallBuiltin("variable_global_set", { "CurrentLanguage", languageNamesList[curLanguagePackFont].c_str() });
+ 	}
+ 	return ReturnValue;
+-}
+\ No newline at end of file
++}
