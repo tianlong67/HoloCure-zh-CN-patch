@@ -21,7 +21,7 @@ foreach ($required in @("YYToolkit.dll", "CallbackManagerMod.dll")) {
         throw "Missing prerequisite mod: $aurieDir\$required"
     }
 }
-foreach ($required in @("SimplifiedChinese.lang", "fusion-pixel-12px-zh-cn-sub.ttf", "SavedLanguage")) {
+foreach ($required in @("eng.lang", "fusion-pixel-12px-zh-cn-sub.ttf", "SavedLanguage")) {
     if (-not (Test-Path -LiteralPath (Join-Path $languageSource $required) -PathType Leaf)) {
         throw "Package file is missing: $languageSource\$required"
     }
@@ -29,7 +29,13 @@ foreach ($required in @("SimplifiedChinese.lang", "fusion-pixel-12px-zh-cn-sub.t
 
 $languageDest = Join-Path $GameDir "LanguagePacks"
 New-Item -ItemType Directory -Path $languageDest -Force | Out-Null
-foreach ($name in @("SimplifiedChinese.lang", "fusion-pixel-12px-zh-cn-sub.ttf", "SavedLanguage")) {
+# v1.0.0 used a separate SimplifiedChinese slot. Remove it when upgrading so
+# the game does not keep a stale second copy of the language pack.
+$legacyLanguage = Join-Path $languageDest "SimplifiedChinese.lang"
+if (Test-Path -LiteralPath $legacyLanguage -PathType Leaf) {
+    Remove-Item -LiteralPath $legacyLanguage -Force
+}
+foreach ($name in @("eng.lang", "fusion-pixel-12px-zh-cn-sub.ttf", "SavedLanguage")) {
     Copy-Item -LiteralPath (Join-Path $languageSource $name) -Destination (Join-Path $languageDest $name) -Force
 }
 
@@ -47,4 +53,4 @@ Copy-Item -LiteralPath $dllSource -Destination $dllDest -Force
 
 Write-Host "HoloCure Simplified Chinese patch installed."
 Write-Host "Game directory: $GameDir"
-Write-Host "Language: SimplifiedChinese"
+Write-Host "Language pack: eng.lang (occupied native eng slot to preserve dynamic notifications)"

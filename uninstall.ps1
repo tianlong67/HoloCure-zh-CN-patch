@@ -14,7 +14,7 @@ if (Get-Process -Name HoloCure -ErrorAction SilentlyContinue) {
 }
 
 $languageDir = Join-Path $GameDir "LanguagePacks"
-foreach ($name in @("SimplifiedChinese.lang", "fusion-pixel-12px-zh-cn-sub.ttf", "SavedLanguage")) {
+foreach ($name in @("eng.lang", "SimplifiedChinese.lang", "fusion-pixel-12px-zh-cn-sub.ttf", "SavedLanguage")) {
     $target = Join-Path $languageDir $name
     if (Test-Path -LiteralPath $target -PathType Leaf) {
         Remove-Item -LiteralPath $target -Force

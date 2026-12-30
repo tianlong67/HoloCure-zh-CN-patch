@@ -138,7 +138,7 @@ std::string getTextSwapMapping(RValue** Args)
 			text = findMapping->second;
 		}
 	}
-	return text;
+	return TranslateDynamicTextFragments(std::move(text));
 }
 
 void drawWrappingText(double& curTextXOffset, double& curTextYOffset, std::string& drawStr, double sizeOfLineWrap, double textStartXPos, double textStartYPos)
@@ -266,7 +266,7 @@ RValue& DrawTextScribbleBefore(CInstance* Self, CInstance* Other, RValue& Return
 			return ReturnValue;
 		}
 		
-		drawText(text, 1e10, Args[0]->m_Real, Args[1]->m_Real);
+		drawText(text, 1e10, Args[0]->m_Real, Args[1]->m_Real - LANGUAGE_TEXT_Y_OFFSET);
 		callbackManagerInterfacePtr->CancelOriginalFunction();
 	}
 	return ReturnValue;
@@ -290,7 +290,7 @@ RValue& DrawTextScribbleExtBefore(CInstance* Self, CInstance* Other, RValue& Ret
 			g_ModuleInterface->CallBuiltin("draw_set_alpha", { *Args[6] });
 		}
 
-		drawText(text, sizeOfLineWrap, Args[0]->m_Real, Args[1]->m_Real);
+		drawText(text, sizeOfLineWrap, Args[0]->m_Real, Args[1]->m_Real - LANGUAGE_TEXT_Y_OFFSET);
 		callbackManagerInterfacePtr->CancelOriginalFunction();
 	}
 	return ReturnValue;
