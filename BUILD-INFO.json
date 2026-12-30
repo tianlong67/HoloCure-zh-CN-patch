@@ -1,6 +1,6 @@
 {
   "name": "HoloCure Simplified Chinese Patch",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "locale": "zh-CN",
   "game": {
     "name": "HoloCure - Save the Fans!",
@@ -9,15 +9,15 @@
   "languagePack": {
     "entries": 1725,
     "leafStringsIncludingEmptySlots": 3605,
-    "directMappings": 40,
+    "directMappings": 56,
     "langFile": "LanguagePacks/eng.lang",
     "slot": "eng",
     "langEncoding": "UTF-8 without BOM",
     "lineEndings": "LF",
     "fontFile": "LanguagePacks/fusion-pixel-12px-zh-cn-sub.ttf",
-    "subsetGlyphs": 1779,
-    "subsetCodepoints": 1755,
-    "requiredDisplayedCodepoints": 1755
+    "subsetGlyphs": 1781,
+    "subsetCodepoints": 1757,
+    "requiredDisplayedCodepoints": 1757
   },
   "mod": {
     "name": "HoloCureLanguagePackMod",
@@ -28,7 +28,9 @@
       "UTF-8 code-point-safe wrapping instead of byte-boundary slicing",
       "line advance increased from 10 to 14 for the 12px Chinese pixel font",
       "custom-language text baseline raised by 4 pixels to clear underlines and separators",
-      "dynamic Holo House notification fragments translated after native eng-slot fallback"
+      "dynamic Holo House notification fragments translated after native eng-slot fallback",
+      "gacha rank-up, unlock, outfit-get, and congratulations celebration text translated",
+      "hardcoded shop category and action labels translated"
     ]
   },
   "compatibility": {
@@ -37,7 +39,7 @@
     "legacyFileRemovedOnUpgrade": "SimplifiedChinese.lang"
   },
   "validation": {
-    "cppParserSimulationLines": 1765,
+    "cppParserSimulationLines": 1781,
     "cppParserSimulationErrors": 0,
     "runtimeScreensObserved": [
       "title",
@@ -48,14 +50,15 @@
       "preparation",
       "gameplay HUD",
       "level up choices",
-      "Holo House dynamic notifications"
+      "Holo House dynamic notifications",
+      "shop menu and character gacha celebration"
     ],
     "holoHouseUndefinedAfterFix": 0,
     "runtimeGameMakerErrors": 0
   },
   "sha256": {
-    "LanguagePacks/eng.lang": "26594F7AEA68A97D01E51546F2BC051E5A92E240C5C94894501D9A087714EDFF",
-    "LanguagePacks/fusion-pixel-12px-zh-cn-sub.ttf": "16E293EBAFFC6D93C7402ED941D002478187A2B4F606225B1D2B040C785ACE8A",
-    "mods/aurie/HoloCureLanguagePackMod.dll": "A233BA431F4ABBF0484F01660590DB78BB8BA909ED8BB10C428C3CB22E2CA397"
+    "LanguagePacks/eng.lang": "825AEC3B27C66D05B3075E8A975083D8C8E7988C934A9D8A39B610C464F79DE8",
+    "LanguagePacks/fusion-pixel-12px-zh-cn-sub.ttf": "F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4",
+    "mods/aurie/HoloCureLanguagePackMod.dll": "55FDD0B26BBB4C17CAC656A3D9E7334800AB3DFCDA22F4DBB24D12EEAD5769F3"
   }
 }

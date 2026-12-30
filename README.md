@@ -1,10 +1,20 @@
-# HoloCure 简体中文汉化补丁 v1.0.1
+# HoloCure 简体中文汉化补丁 v1.0.2
 
 适用于 **HoloCure - Save the Fans! v0.7.1746645739**，基于
 `Aurie v2.0.2`、`YYToolkit v5.0.0c`、`CallbackManagerMod v1.1.2` 与
 `HoloCureLanguagePackMod v1.1.1`。
 
 补丁不会修改原版 `data.win`，也不依赖替换 `HoloCure.exe.orig`。当前电脑上的游戏目录已经安装完成，可直接启动游戏。
+
+## v1.0.2 新增
+
+- **抽卡庆祝界面中文化**：补齐 `obj_Shop_Draw_75` 中运行时绘制、此前未进入普通文本表的硬编码文案：
+  - `CONGRATULATIONS!!!` → `恭喜！！！`
+  - `NAME RANK UP!!!` → `NAME 升阶！！！`
+  - `NAME UNLOCKED!!!` → `NAME 已解锁！！！`
+  - `OUTFIT GET!!!` → `获得服装！！！`
+- **商店界面硬编码标签中文化**：补齐 `SHOP`、`CHARACTERS`、`Weapons`、`Items`、`Collabs`、`S.Collabs`、`ALERT!`、`SOLD!`、`COST:`、`Found:`、`Redeem x`、`G. RANK:` 等可见标签。
+- 实机重复抽取验证：庆祝界面显示“恭喜！！！”与“AMELIA WATSON 升阶！！！”；角色舞台名按约定保留原文。
 
 ## v1.0.1 修复
 
@@ -22,7 +32,7 @@
 
 - 全量简体中文语言包：**1,725 个条目**全部覆盖，包含菜单、角色、武器、道具、技能、成就、对话、Holo 小屋、赌场等文本。
 - 术语与成员名统一；数值和机制以英文原版为准，同时参考日文语气与梗。
-- 使用开源像素字体 `Fusion Pixel 12px Proportional zh_hans`，按实际用字子集化：`1,779` 字形、约 `315 KB`。
+- 使用开源像素字体 `Fusion Pixel 12px Proportional zh_hans`，按实际用字子集化：`1,781` 字形、约 `315 KB`。
 - 补充翻译游戏内硬编码的静态 UI 标签，例如“选择你的偶像”“选择模式”“选择关卡”“准备阶段”“升级！”“拾取范围”“急速”“>> 武器”“>> 技能”等。
 - 修复原 Mod 按 UTF-8 字节切字导致的乱码与叠字，并将自定义字体行距从 `10` 调整为 `14`。
 - 兼容原 Mod 对二维数组末尾空字符串的截断行为：`woodAxes` 与 `mineralPicks` 的空说明槽位在语言文件中编码为不可见空格，避免角色选择时触发 `InitMaterials` 崩溃。
@@ -84,14 +94,15 @@ C:\Program Files (x86)\Steam\steamapps\common\HoloCure
 ## 验证记录
 
 - 语言包构建：`1,725` 个键、`3,605` 个字符串叶节点（含空字符串结构槽位）；类型、嵌套维度、颜色标签顺序、换行数量、非法字符检查全部通过。
-- 逐行模拟 Mod 的 C++ 解析器：最终 `1,765` 行映射/直换全部往返一致，`0` 错误。
-- 字体子集：实际显示所需 `1,755` 个码点全部覆盖，无缺字。
+- 逐行模拟 Mod 的 C++ 解析器：最终 `1,781` 行映射/直换全部往返一致，`0` 错误。
+- 字体子集：实际显示所需 `1,757` 个码点全部覆盖，无缺字。
 - 实机验证：标题、开场、角色与服装选择、模式/关卡选择、准备画面、战斗 HUD、升级三选一均正常；带横线属性栏的汉字和数字已离线上移。
 - Holo 小屋实机验证：进入后动态通知显示为“Tsukumo Sana来了！”“凑阿库娅 来了！”，不再出现 `undefined`。
+- 商店抽卡实机验证：商店分类显示中文，重复抽取后的庆祝层显示“恭喜！！！”“AMELIA WATSON 升阶！！！”。
 - 最终构建 SHA-256：
-  - `eng.lang`：`26594F7AEA68A97D01E51546F2BC051E5A92E240C5C94894501D9A087714EDFF`
-  - `fusion-pixel-12px-zh-cn-sub.ttf`：`16E293EBAFFC6D93C7402ED941D002478187A2B4F606225B1D2B040C785ACE8A`
-  - `HoloCureLanguagePackMod.dll`：`A233BA431F4ABBF0484F01660590DB78BB8BA909ED8BB10C428C3CB22E2CA397`
+  - `eng.lang`：`825AEC3B27C66D05B3075E8A975083D8C8E7988C934A9D8A39B610C464F79DE8`
+  - `fusion-pixel-12px-zh-cn-sub.ttf`：`F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4`
+  - `HoloCureLanguagePackMod.dll`：`55FDD0B26BBB4C17CAC656A3D9E7334800AB3DFCDA22F4DBB24D12EEAD5769F3`
 
 ## 已知边界
 
