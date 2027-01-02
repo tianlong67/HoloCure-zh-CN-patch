@@ -263,7 +263,7 @@ RValue& DrawTextScribbleBefore(CInstance* Self, CInstance* Other, RValue& Return
 			return ReturnValue;
 		}
 		
-		double yOffset = ShouldRaiseBaseline(originalText, Self) ? LANGUAGE_TEXT_Y_OFFSET : 0.0;
+		double yOffset = ShouldRaiseBaseline(originalText) ? LANGUAGE_TEXT_Y_OFFSET : 0.0;
 		drawText(text, 1e10, Args[0]->m_Real, Args[1]->m_Real - yOffset);
 		callbackManagerInterfacePtr->CancelOriginalFunction();
 	}
@@ -289,7 +289,7 @@ RValue& DrawTextScribbleExtBefore(CInstance* Self, CInstance* Other, RValue& Ret
 			g_ModuleInterface->CallBuiltin("draw_set_alpha", { *Args[6] });
 		}
 
-		double yOffset = ShouldRaiseBaseline(originalText, Self) ? LANGUAGE_TEXT_Y_OFFSET : 0.0;
+		double yOffset = ShouldRaiseBaseline(originalText) ? LANGUAGE_TEXT_Y_OFFSET : 0.0;
 		drawText(text, sizeOfLineWrap, Args[0]->m_Real, Args[1]->m_Real - yOffset);
 		callbackManagerInterfacePtr->CancelOriginalFunction();
 	}

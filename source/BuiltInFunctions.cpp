@@ -38,7 +38,7 @@ void DrawTextBefore(RValue& Result, CInstance* Self, CInstance* Other, int numAr
 		RValue newArgs[3];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		origDrawTextFunc(Result, Self, Other, 3, newArgs);
 		callbackManagerInterfacePtr->CancelOriginalFunction();
@@ -60,7 +60,7 @@ void DrawTextColorBefore(RValue& Result, CInstance* Self, CInstance* Other, int 
 		RValue newArgs[8];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		newArgs[3] = Args[3];
 		newArgs[4] = Args[4];
@@ -87,7 +87,7 @@ void DrawTextExtColorBefore(RValue& Result, CInstance* Self, CInstance* Other, i
 		RValue newArgs[10];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		newArgs[3] = Args[3];
 		newArgs[4] = Args[4];
@@ -113,7 +113,7 @@ void DrawTextExtBefore(RValue& Result, CInstance* Self, CInstance* Other, int nu
 		RValue newArgs[5];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		newArgs[3] = Args[3];
 		newArgs[4] = Args[4];
@@ -134,7 +134,7 @@ void DrawTextTransformedBefore(RValue& Result, CInstance* Self, CInstance* Other
 		RValue newArgs[6];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		newArgs[3] = Args[3];
 		newArgs[4] = Args[4];
@@ -156,7 +156,7 @@ void DrawTextExtTransformedBefore(RValue& Result, CInstance* Self, CInstance* Ot
 		RValue newArgs[8];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		for (int i = 3; i < 8; ++i) newArgs[i] = Args[i];
 		origDrawTextExtTransformedFunc(Result, Self, Other, 8, newArgs);
@@ -176,7 +176,7 @@ void DrawTextTransformedColorBefore(RValue& Result, CInstance* Self, CInstance* 
 		RValue newArgs[11];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		for (int i = 3; i < 11; ++i) newArgs[i] = Args[i];
 		origDrawTextTransformedColorFunc(Result, Self, Other, 11, newArgs);
@@ -196,7 +196,7 @@ void DrawTextExtTransformedColorBefore(RValue& Result, CInstance* Self, CInstanc
 		RValue newArgs[13];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		for (int i = 3; i < 13; ++i) newArgs[i] = Args[i];
 		origDrawTextExtTransformedColorFunc(Result, Self, Other, 13, newArgs);
@@ -216,7 +216,7 @@ void DrawTextColourBefore(RValue& Result, CInstance* Self, CInstance* Other, int
 		RValue newArgs[8];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		for (int i = 3; i < 8; ++i) newArgs[i] = Args[i];
 		origDrawTextColourFunc(Result, Self, Other, 8, newArgs);
@@ -236,7 +236,7 @@ void DrawTextExtColourBefore(RValue& Result, CInstance* Self, CInstance* Other, 
 		RValue newArgs[10];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		for (int i = 3; i < 10; ++i) newArgs[i] = Args[i];
 		origDrawTextExtColourFunc(Result, Self, Other, 10, newArgs);
@@ -256,7 +256,7 @@ void DrawTextTransformedColourBefore(RValue& Result, CInstance* Self, CInstance*
 		RValue newArgs[11];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		for (int i = 3; i < 11; ++i) newArgs[i] = Args[i];
 		origDrawTextTransformedColourFunc(Result, Self, Other, 11, newArgs);
@@ -276,7 +276,7 @@ void DrawTextExtTransformedColourBefore(RValue& Result, CInstance* Self, CInstan
 		RValue newArgs[13];
 		newArgs[0] = Args[0];
 		newArgs[1] = Args[1];
-		if (ShouldRaiseBaseline(originalText, Self)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
 		newArgs[2] = newText.c_str();
 		for (int i = 3; i < 13; ++i) newArgs[i] = Args[i];
 		origDrawTextExtTransformedColourFunc(Result, Self, Other, 13, newArgs);

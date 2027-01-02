@@ -1,6 +1,7 @@
 #pragma once
 #include <YYToolkit/YYTK_Shared.hpp>
 #include <CallbackManager/CallbackManagerInterface.h>
+#include <algorithm>
 #include <fstream>
 #include <iostream>
 
@@ -29,7 +30,6 @@ extern TRoutine origDrawTextTransformedColourFunc;
 extern TRoutine origDrawTextExtTransformedColourFunc;
 
 extern int objTextControllerIndex;
-extern int objPlaceBetIndex;
 extern int jpFont;
 
 // GameMaker's draw_text* builtins accept numbers as well as strings. Numeric
@@ -50,18 +50,20 @@ inline std::string DrawArgumentToText(const RValue& value)
 	}
 }
 
-bool IsPlaceBetInstance(CInstance* Self);
-
 // Fusion Pixel has a taller/lower glyph body than the game's built-in fonts.
 // Raise custom-language text so underlines and UI separator rules sit below it.
 constexpr double LANGUAGE_TEXT_Y_OFFSET = 4.0;
 
-inline bool ShouldRaiseBaseline(const std::string& originalText, CInstance* Self)
+inline bool ShouldRaiseBaseline(const std::string& originalText)
 {
-	// Every label, wager digit and limit in the casino bet panel is positioned
-	// inside a fixed control. Keep its native baseline; in particular, numeric
-	// digits such as "1", "10" and "1000" must line up with the other digits.
-	if (IsPlaceBetInstance(Self)) return false;
+	// The casino bet panel draws every wager digit and both limits as plain
+	// decimal numbers ("1", "10", "1000", etc.). They sit beside already-native
+	// digits and labels in fixed controls, so raising only some of them makes
+	// the row visibly uneven. Formatted HUD values such as "123 / 123", "+60%"
+	// and "00:19" still contain symbols and keep their anti-overlap raise.
+	if (!originalText.empty() &&
+		std::all_of(originalText.begin(), originalText.end(), [](unsigned char c) { return c >= '0' && c <= '9'; }))
+		return false;
 
 	// These strings are vertically centred inside fixed rectangles. Raising them
 	// makes them visibly drift toward the top border, so keep their native origin.
