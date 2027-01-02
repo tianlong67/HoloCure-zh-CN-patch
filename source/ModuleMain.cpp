@@ -30,11 +30,19 @@ TRoutine origDrawTextTransformedColourFunc;
 TRoutine origDrawTextExtTransformedColourFunc;
 
 int objTextControllerIndex = -1;
+int objPlaceBetIndex = -1;
 int jpFont = -1;
 
 std::ofstream outFile;
 
 AurieStatus moduleInitStatus = AURIE_MODULE_INITIALIZATION_FAILED;
+
+bool IsPlaceBetInstance(CInstance* Self)
+{
+	if (Self == nullptr || objPlaceBetIndex < 0) return false;
+	RValue placeBet = g_ModuleInterface->CallBuiltin("instance_find", { static_cast<double>(objPlaceBetIndex), 0.0 });
+	return placeBet.m_Kind != VALUE_UNDEFINED && placeBet.ToInstance() == Self;
+}
 
 void initHooks()
 {
@@ -151,6 +159,7 @@ void initHooks()
 	}
 
 	objTextControllerIndex = static_cast<int>(g_ModuleInterface->CallBuiltin("asset_get_index", { "obj_TextController" }).ToInt32());
+	objPlaceBetIndex = static_cast<int>(g_ModuleInterface->CallBuiltin("asset_get_index", { "obj_PlaceBet" }).ToInt32());
 	jpFont = static_cast<int>(g_ModuleInterface->CallBuiltin("asset_get_index", { "jpFont" }).ToInt32());
 	int initRoom = static_cast<int>(g_ModuleInterface->CallBuiltin("asset_get_index", { "rm_InitRoom" }).ToInt32());
 

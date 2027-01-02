@@ -29,6 +29,7 @@ extern TRoutine origDrawTextTransformedColourFunc;
 extern TRoutine origDrawTextExtTransformedColourFunc;
 
 extern int objTextControllerIndex;
+extern int objPlaceBetIndex;
 extern int jpFont;
 
 // GameMaker's draw_text* builtins accept numbers as well as strings. Numeric
@@ -49,12 +50,19 @@ inline std::string DrawArgumentToText(const RValue& value)
 	}
 }
 
+bool IsPlaceBetInstance(CInstance* Self);
+
 // Fusion Pixel has a taller/lower glyph body than the game's built-in fonts.
 // Raise custom-language text so underlines and UI separator rules sit below it.
 constexpr double LANGUAGE_TEXT_Y_OFFSET = 4.0;
 
-inline bool ShouldRaiseBaseline(const std::string& originalText)
+inline bool ShouldRaiseBaseline(const std::string& originalText, CInstance* Self)
 {
+	// Every label, wager digit and limit in the casino bet panel is positioned
+	// inside a fixed control. Keep its native baseline; in particular, numeric
+	// digits such as "1", "10" and "1000" must line up with the other digits.
+	if (IsPlaceBetInstance(Self)) return false;
+
 	// These strings are vertically centred inside fixed rectangles. Raising them
 	// makes them visibly drift toward the top border, so keep their native origin.
 	// Match substrings because some widgets pass padding or colour markup around

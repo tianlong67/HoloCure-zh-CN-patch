@@ -1,6 +1,6 @@
 {
   "name": "HoloCure Simplified Chinese Patch",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "locale": "zh-CN",
   "game": {
     "name": "HoloCure - Save the Fans!",
@@ -35,7 +35,8 @@
       "UTF-8 substring matching for already-translated TextContainer values",
       "extended coverage for transformed and ext text draw builtins",
       "British colour-spelling draw builtin aliases hooked for casino bet amounts and quick-add buttons",
-      "numeric draw_text* arguments preserved as text instead of being replaced with an empty string"
+      "numeric draw_text* arguments preserved as text instead of being replaced with an empty string",
+      "all obj_PlaceBet casino panel text kept on its native baseline, including digits and min/max values"
     ]
   },
   "compatibility": {
@@ -64,6 +65,6 @@
   "sha256": {
     "LanguagePacks/eng.lang": "54EE2392FA8BFE07861C08E430D23167FFD06B62E6127C5BECD0DDE8B128F84B",
     "LanguagePacks/fusion-pixel-12px-zh-cn-sub.ttf": "F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4",
-    "mods/aurie/HoloCureLanguagePackMod.dll": "AEA2B8D3DAE22BC52072F86E20A94E26C1B52128D2B5DBF383F234698B34920A"
+    "mods/aurie/HoloCureLanguagePackMod.dll": "2DC6DB4DC13323869C23361079B49AFC4A4B4534D6FF75F73E46F98C72BF13DD"
   }
 }

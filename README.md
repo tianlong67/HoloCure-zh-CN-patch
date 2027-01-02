@@ -1,4 +1,4 @@
-# HoloCure 简体中文汉化补丁 v1.0.5
+# HoloCure 简体中文汉化补丁 v1.0.6
 
 适用于 **HoloCure - Save the Fans! v0.7.1746645739**，基于
 `Aurie v2.0.2`、`YYToolkit v5.0.0c`、`CallbackManagerMod v1.1.2` 与
@@ -6,10 +6,15 @@
 
 补丁不会修改原版 `data.win`，也不依赖替换 `HoloCure.exe.orig`。当前电脑上的游戏目录已经安装完成，可直接启动游戏。
 
+## v1.0.6 修复
+
+- **修正赌场下注数字高低不齐**：v1.0.5 恢复数值后，只有 `0` 命中了基线豁免；`1`、`10`、`1000` 等仍被当作普通中文文本上移了 4 像素（实测截图中上移 8 个物理像素）。现在识别 `obj_PlaceBet` 下注面板实例，面板内的标签、下注数字、最低值和最高值全部保持游戏原生基线。
+- 战斗 HUD、属性栏等面板之外的文字仍保留 v1.0.1 的 4 像素上移，不会重新出现横线压字。
+
 ## v1.0.5 修复
 
 - **修复赌场下注数值不显示**：真正的根因是 Mod 接管 `draw_text*` 后，`getTextSwapMapping()` 把非字符串参数直接替换成了空字符串。游戏把下注额、最低额、最高额作为数字传入，因此原先绘制的内容被清空了。
-- 现在数字参数会按游戏原值转成文字，不再被丢弃；`0` 与 `+10 / +100 / +1000` 等仍保留原生垂直原点。该修改覆盖全部 12 个 `draw_text*` 绘制钩子，同时保留文字翻译和动态片段替换。
+- 现在数字参数会按游戏原值转成文字，不再被丢弃。该修改覆盖全部 12 个 `draw_text*` 绘制钩子，同时保留文字翻译和动态片段替换。
 
 ## v1.0.4 追加
 
@@ -124,7 +129,7 @@ C:\Program Files (x86)\Steam\steamapps\common\HoloCure
 - 最终构建 SHA-256：
   - `eng.lang`：`54EE2392FA8BFE07861C08E430D23167FFD06B62E6127C5BECD0DDE8B128F84B`
   - `fusion-pixel-12px-zh-cn-sub.ttf`：`F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4`
-  - `HoloCureLanguagePackMod.dll`：`AEA2B8D3DAE22BC52072F86E20A94E26C1B52128D2B5DBF383F234698B34920A`
+  - `HoloCureLanguagePackMod.dll`：`2DC6DB4DC13323869C23361079B49AFC4A4B4534D6FF75F73E46F98C72BF13DD`
 
 ## 已知边界
 
