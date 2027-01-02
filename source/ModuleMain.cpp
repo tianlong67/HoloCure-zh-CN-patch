@@ -24,6 +24,10 @@ TRoutine origDrawTextTransformedFunc;
 TRoutine origDrawTextExtTransformedFunc;
 TRoutine origDrawTextTransformedColorFunc;
 TRoutine origDrawTextExtTransformedColorFunc;
+TRoutine origDrawTextColourFunc;
+TRoutine origDrawTextExtColourFunc;
+TRoutine origDrawTextTransformedColourFunc;
+TRoutine origDrawTextExtTransformedColourFunc;
 
 int objTextControllerIndex = -1;
 int jpFont = -1;
@@ -128,6 +132,22 @@ void initHooks()
 	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_ext_transformed_color", DrawTextExtTransformedColorBefore, nullptr, &origDrawTextExtTransformedColorFunc)))
 	{
 		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_ext_transformed_color");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_colour", DrawTextColourBefore, nullptr, &origDrawTextColourFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_colour");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_ext_colour", DrawTextExtColourBefore, nullptr, &origDrawTextExtColourFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_ext_colour");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_transformed_colour", DrawTextTransformedColourBefore, nullptr, &origDrawTextTransformedColourFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_transformed_colour");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_ext_transformed_colour", DrawTextExtTransformedColourBefore, nullptr, &origDrawTextExtTransformedColourFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_ext_transformed_colour");
 	}
 
 	objTextControllerIndex = static_cast<int>(g_ModuleInterface->CallBuiltin("asset_get_index", { "obj_TextController" }).ToInt32());

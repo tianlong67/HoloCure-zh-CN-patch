@@ -23,6 +23,10 @@ extern TRoutine origDrawTextTransformedFunc;
 extern TRoutine origDrawTextExtTransformedFunc;
 extern TRoutine origDrawTextTransformedColorFunc;
 extern TRoutine origDrawTextExtTransformedColorFunc;
+extern TRoutine origDrawTextColourFunc;
+extern TRoutine origDrawTextExtColourFunc;
+extern TRoutine origDrawTextTransformedColourFunc;
+extern TRoutine origDrawTextExtTransformedColourFunc;
 
 extern int objTextControllerIndex;
 extern int jpFont;
@@ -58,6 +62,9 @@ inline bool ShouldRaiseBaseline(const std::string& originalText)
 	{
 		if (originalText.find(marker) != std::string::npos) return false;
 	}
+	// Casino bet digits and +/- quick buttons are also centred in fixed boxes.
+	if (originalText == "0" || originalText == "+10" || originalText == "+100" || originalText == "+1000")
+		return false;
 	return LANGUAGE_TEXT_Y_OFFSET != 0.0;
 }
 

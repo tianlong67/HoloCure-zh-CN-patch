@@ -1,10 +1,20 @@
-# HoloCure 简体中文汉化补丁 v1.0.3
+# HoloCure 简体中文汉化补丁 v1.0.4
 
 适用于 **HoloCure - Save the Fans! v0.7.1746645739**，基于
 `Aurie v2.0.2`、`YYToolkit v5.0.0c`、`CallbackManagerMod v1.1.2` 与
 `HoloCureLanguagePackMod v1.1.1`。
 
 补丁不会修改原版 `data.win`，也不依赖替换 `HoloCure.exe.orig`。当前电脑上的游戏目录已经安装完成，可直接启动游戏。
+
+## v1.0.4 修复
+
+- **修复赌场下注数值不显示**：下注面板的金额数字使用了英式 `colour` 拼写的绘制别名入口，之前未被 Mod 接管；现已补齐：
+  - `draw_text_colour`
+  - `draw_text_ext_colour`
+  - `draw_text_transformed_colour`
+  - `draw_text_ext_transformed_colour`
+- 下注框中的数字 `0` 与 `+10 / +100 / +1000` 快捷按钮保持原生垂直原点，不再套用下划线上移。
+- 诊断日志已确认下注标签走 `draw_text_ext_color|0` 与 `scribble|0`，本次补充的是未显示数值所在的剩余绘制入口。
 
 ## v1.0.3 修复
 
@@ -110,7 +120,7 @@ C:\Program Files (x86)\Steam\steamapps\common\HoloCure
 - 最终构建 SHA-256：
   - `eng.lang`：`54EE2392FA8BFE07861C08E430D23167FFD06B62E6127C5BECD0DDE8B128F84B`
   - `fusion-pixel-12px-zh-cn-sub.ttf`：`F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4`
-  - `HoloCureLanguagePackMod.dll`：`BA3D5F5A8FA7495B9202B603E1BD03108B01415ACB128F40EFA3DEBB3FA7C0EE`
+  - `HoloCureLanguagePackMod.dll`：`FFFEC02A4DF250196F7B846D0FCED5C912CEB0F606709D1F67D333A4510D5B4A`
 
 ## 已知边界
 

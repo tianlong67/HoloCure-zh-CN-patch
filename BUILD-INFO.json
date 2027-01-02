@@ -1,6 +1,6 @@
 {
   "name": "HoloCure Simplified Chinese Patch",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "locale": "zh-CN",
   "game": {
     "name": "HoloCure - Save the Fans!",
@@ -33,7 +33,8 @@
       "hardcoded shop category and action labels translated",
       "per-control baseline exemptions for Holo House pause and casino bet widgets",
       "UTF-8 substring matching for already-translated TextContainer values",
-      "extended coverage for transformed and ext text draw builtins"
+      "extended coverage for transformed and ext text draw builtins",
+      "British colour-spelling draw builtin aliases hooked for casino bet amounts and quick-add buttons"
     ]
   },
   "compatibility": {
@@ -62,6 +63,6 @@
   "sha256": {
     "LanguagePacks/eng.lang": "54EE2392FA8BFE07861C08E430D23167FFD06B62E6127C5BECD0DDE8B128F84B",
     "LanguagePacks/fusion-pixel-12px-zh-cn-sub.ttf": "F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4",
-    "mods/aurie/HoloCureLanguagePackMod.dll": "BA3D5F5A8FA7495B9202B603E1BD03108B01415ACB128F40EFA3DEBB3FA7C0EE"
+    "mods/aurie/HoloCureLanguagePackMod.dll": "FFFEC02A4DF250196F7B846D0FCED5C912CEB0F606709D1F67D333A4510D5B4A"
   }
 }

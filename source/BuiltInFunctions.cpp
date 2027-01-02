@@ -205,3 +205,83 @@ void DrawTextExtTransformedColorBefore(RValue& Result, CInstance* Self, CInstanc
 		callbackManagerInterfacePtr->CancelOriginalFunction();
 	}
 }
+
+void DrawTextColourBefore(RValue& Result, CInstance* Self, CInstance* Other, int numArgs, RValue* Args)
+{
+	if (curLanguagePackFont != -1)
+	{
+		RValue curFont = languageFontList[curLanguagePackFont];
+		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string newText = getTextSwapMapping(Args);
+		if (curFont.m_Kind == VALUE_UNDEFINED) return;
+		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
+		RValue newArgs[8];
+		newArgs[0] = Args[0];
+		newArgs[1] = Args[1];
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		newArgs[2] = newText.c_str();
+		for (int i = 3; i < 8; ++i) newArgs[i] = Args[i];
+		origDrawTextColourFunc(Result, Self, Other, 8, newArgs);
+		callbackManagerInterfacePtr->CancelOriginalFunction();
+	}
+}
+
+void DrawTextExtColourBefore(RValue& Result, CInstance* Self, CInstance* Other, int numArgs, RValue* Args)
+{
+	if (curLanguagePackFont != -1)
+	{
+		RValue curFont = languageFontList[curLanguagePackFont];
+		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string newText = getTextSwapMapping(Args);
+		if (curFont.m_Kind == VALUE_UNDEFINED) return;
+		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
+		RValue newArgs[10];
+		newArgs[0] = Args[0];
+		newArgs[1] = Args[1];
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		newArgs[2] = newText.c_str();
+		for (int i = 3; i < 10; ++i) newArgs[i] = Args[i];
+		origDrawTextExtColourFunc(Result, Self, Other, 10, newArgs);
+		callbackManagerInterfacePtr->CancelOriginalFunction();
+	}
+}
+
+void DrawTextTransformedColourBefore(RValue& Result, CInstance* Self, CInstance* Other, int numArgs, RValue* Args)
+{
+	if (curLanguagePackFont != -1)
+	{
+		RValue curFont = languageFontList[curLanguagePackFont];
+		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string newText = getTextSwapMapping(Args);
+		if (curFont.m_Kind == VALUE_UNDEFINED) return;
+		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
+		RValue newArgs[11];
+		newArgs[0] = Args[0];
+		newArgs[1] = Args[1];
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		newArgs[2] = newText.c_str();
+		for (int i = 3; i < 11; ++i) newArgs[i] = Args[i];
+		origDrawTextTransformedColourFunc(Result, Self, Other, 11, newArgs);
+		callbackManagerInterfacePtr->CancelOriginalFunction();
+	}
+}
+
+void DrawTextExtTransformedColourBefore(RValue& Result, CInstance* Self, CInstance* Other, int numArgs, RValue* Args)
+{
+	if (curLanguagePackFont != -1)
+	{
+		RValue curFont = languageFontList[curLanguagePackFont];
+		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string newText = getTextSwapMapping(Args);
+		if (curFont.m_Kind == VALUE_UNDEFINED) return;
+		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
+		RValue newArgs[13];
+		newArgs[0] = Args[0];
+		newArgs[1] = Args[1];
+		if (ShouldRaiseBaseline(originalText)) newArgs[1].m_Real -= LANGUAGE_TEXT_Y_OFFSET;
+		newArgs[2] = newText.c_str();
+		for (int i = 3; i < 13; ++i) newArgs[i] = Args[i];
+		origDrawTextExtTransformedColourFunc(Result, Self, Other, 13, newArgs);
+		callbackManagerInterfacePtr->CancelOriginalFunction();
+	}
+}
