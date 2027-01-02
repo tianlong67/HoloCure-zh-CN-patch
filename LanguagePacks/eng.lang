@@ -837,7 +837,7 @@ BellyDancingDescription ["[ "移动时每秒获得1层[c_yellow]肚皮舞[/color
 BellyDancingName "肚皮舞"
 managerlevelText "现在可以招募更高阶的工人了！"
 ManagersDescription "击败关卡2（困难）的Boss。"
-betWindow ["下注 -", "最低下注：", "最高下注：", "重置", "确认下注"]
+betWindow ["下注：", "最低：", "最高：", "重置", "确认下注"]
 ManagersName "感谢经纪人们"
 MariLamyDescription ["连绵不绝的冰浪使目标减速。"]
 MariLamyName "冰封之海"

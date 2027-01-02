@@ -260,13 +260,15 @@ RValue& DrawTextScribbleBefore(CInstance* Self, CInstance* Other, RValue& Return
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
+		std::string originalText = Args[2]->m_Kind == VALUE_STRING ? Args[2]->ToString() : "";
 		std::string text = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED)
 		{
 			return ReturnValue;
 		}
 		
-		drawText(text, 1e10, Args[0]->m_Real, Args[1]->m_Real - LANGUAGE_TEXT_Y_OFFSET);
+		double yOffset = ShouldRaiseBaseline(originalText) ? LANGUAGE_TEXT_Y_OFFSET : 0.0;
+		drawText(text, 1e10, Args[0]->m_Real, Args[1]->m_Real - yOffset);
 		callbackManagerInterfacePtr->CancelOriginalFunction();
 	}
 	return ReturnValue;
@@ -277,6 +279,7 @@ RValue& DrawTextScribbleExtBefore(CInstance* Self, CInstance* Other, RValue& Ret
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
+		std::string originalText = Args[2]->m_Kind == VALUE_STRING ? Args[2]->ToString() : "";
 		std::string text = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED)
 		{
@@ -290,7 +293,8 @@ RValue& DrawTextScribbleExtBefore(CInstance* Self, CInstance* Other, RValue& Ret
 			g_ModuleInterface->CallBuiltin("draw_set_alpha", { *Args[6] });
 		}
 
-		drawText(text, sizeOfLineWrap, Args[0]->m_Real, Args[1]->m_Real - LANGUAGE_TEXT_Y_OFFSET);
+		double yOffset = ShouldRaiseBaseline(originalText) ? LANGUAGE_TEXT_Y_OFFSET : 0.0;
+		drawText(text, sizeOfLineWrap, Args[0]->m_Real, Args[1]->m_Real - yOffset);
 		callbackManagerInterfacePtr->CancelOriginalFunction();
 	}
 	return ReturnValue;

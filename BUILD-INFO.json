@@ -1,6 +1,6 @@
 {
   "name": "HoloCure Simplified Chinese Patch",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "locale": "zh-CN",
   "game": {
     "name": "HoloCure - Save the Fans!",
@@ -30,7 +30,10 @@
       "custom-language text baseline raised by 4 pixels to clear underlines and separators",
       "dynamic Holo House notification fragments translated after native eng-slot fallback",
       "gacha rank-up, unlock, outfit-get, and congratulations celebration text translated",
-      "hardcoded shop category and action labels translated"
+      "hardcoded shop category and action labels translated",
+      "per-control baseline exemptions for Holo House pause and casino bet widgets",
+      "UTF-8 substring matching for already-translated TextContainer values",
+      "extended coverage for transformed and ext text draw builtins"
     ]
   },
   "compatibility": {
@@ -57,8 +60,8 @@
     "runtimeGameMakerErrors": 0
   },
   "sha256": {
-    "LanguagePacks/eng.lang": "825AEC3B27C66D05B3075E8A975083D8C8E7988C934A9D8A39B610C464F79DE8",
+    "LanguagePacks/eng.lang": "54EE2392FA8BFE07861C08E430D23167FFD06B62E6127C5BECD0DDE8B128F84B",
     "LanguagePacks/fusion-pixel-12px-zh-cn-sub.ttf": "F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4",
-    "mods/aurie/HoloCureLanguagePackMod.dll": "55FDD0B26BBB4C17CAC656A3D9E7334800AB3DFCDA22F4DBB24D12EEAD5769F3"
+    "mods/aurie/HoloCureLanguagePackMod.dll": "BA3D5F5A8FA7495B9202B603E1BD03108B01415ACB128F40EFA3DEBB3FA7C0EE"
   }
 }

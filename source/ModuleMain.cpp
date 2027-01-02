@@ -19,6 +19,11 @@ PFUNC_YYGMLScript origFoodRecipesScript = nullptr;
 TRoutine origDrawTextFunc;
 TRoutine origDrawTextColorFunc;
 TRoutine origDrawTextExtColorFunc;
+TRoutine origDrawTextExtFunc;
+TRoutine origDrawTextTransformedFunc;
+TRoutine origDrawTextExtTransformedFunc;
+TRoutine origDrawTextTransformedColorFunc;
+TRoutine origDrawTextExtTransformedColorFunc;
 
 int objTextControllerIndex = -1;
 int jpFont = -1;
@@ -103,6 +108,26 @@ void initHooks()
 	{
 		callbackManagerInterfacePtr->LogToFile(MODNAME, "Failed to register callback for %s", "draw_text_ext_color");
 		return;
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_ext", DrawTextExtBefore, nullptr, &origDrawTextExtFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_ext");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_transformed", DrawTextTransformedBefore, nullptr, &origDrawTextTransformedFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_transformed");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_ext_transformed", DrawTextExtTransformedBefore, nullptr, &origDrawTextExtTransformedFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_ext_transformed");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_transformed_color", DrawTextTransformedColorBefore, nullptr, &origDrawTextTransformedColorFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_transformed_color");
+	}
+	if (!AurieSuccess(callbackManagerInterfacePtr->RegisterBuiltinFunctionCallback(MODNAME, "draw_text_ext_transformed_color", DrawTextExtTransformedColorBefore, nullptr, &origDrawTextExtTransformedColorFunc)))
+	{
+		callbackManagerInterfacePtr->LogToFile(MODNAME, "Optional callback unavailable: %s", "draw_text_ext_transformed_color");
 	}
 
 	objTextControllerIndex = static_cast<int>(g_ModuleInterface->CallBuiltin("asset_get_index", { "obj_TextController" }).ToInt32());

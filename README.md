@@ -1,10 +1,18 @@
-# HoloCure 简体中文汉化补丁 v1.0.2
+# HoloCure 简体中文汉化补丁 v1.0.3
 
 适用于 **HoloCure - Save the Fans! v0.7.1746645739**，基于
 `Aurie v2.0.2`、`YYToolkit v5.0.0c`、`CallbackManagerMod v1.1.2` 与
 `HoloCureLanguagePackMod v1.1.1`。
 
 补丁不会修改原版 `data.win`，也不依赖替换 `HoloCure.exe.orig`。当前电脑上的游戏目录已经安装完成，可直接启动游戏。
+
+## v1.0.3 修复
+
+- **修正 Holo 小屋暂停菜单偏上**：“背包／建造模式／设置／返回标题”不再套用 4 像素基线上移，恢复控件原始垂直位置。
+- **修正赌场下注面板**：“下注：／最低：／最高：／重置／确认下注”同样恢复原位；其中“最低下注／最高下注”精简为“最低／最高”，给数值留出空间并降低两行标题的拥挤感。
+- **匹配逻辑修复**：绘制钩子收到的是已经翻译的中文，现已使用中文 UTF-8 标记做子串匹配，不再依赖英文原名或“整串完全相等”；即使文本两侧带空格或颜色标签也能命中。
+- **补齐绘制入口**：增加 `draw_text_ext`、`draw_text_transformed`、`draw_text_ext_transformed`、`draw_text_transformed_color`、`draw_text_ext_transformed_color` 的兼容处理，避免字体与偏移只覆盖旧入口。
+- 诊断日志确认：Holo 小屋暂停菜单与赌场下注相关文本实际应用的纵向偏移为 `0`，而“暴击”等下划线区域仍保留上移。
 
 ## v1.0.2 新增
 
@@ -100,9 +108,9 @@ C:\Program Files (x86)\Steam\steamapps\common\HoloCure
 - Holo 小屋实机验证：进入后动态通知显示为“Tsukumo Sana来了！”“凑阿库娅 来了！”，不再出现 `undefined`。
 - 商店抽卡实机验证：商店分类显示中文，重复抽取后的庆祝层显示“恭喜！！！”“AMELIA WATSON 升阶！！！”。
 - 最终构建 SHA-256：
-  - `eng.lang`：`825AEC3B27C66D05B3075E8A975083D8C8E7988C934A9D8A39B610C464F79DE8`
+  - `eng.lang`：`54EE2392FA8BFE07861C08E430D23167FFD06B62E6127C5BECD0DDE8B128F84B`
   - `fusion-pixel-12px-zh-cn-sub.ttf`：`F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4`
-  - `HoloCureLanguagePackMod.dll`：`55FDD0B26BBB4C17CAC656A3D9E7334800AB3DFCDA22F4DBB24D12EEAD5769F3`
+  - `HoloCureLanguagePackMod.dll`：`BA3D5F5A8FA7495B9202B603E1BD03108B01415ACB128F40EFA3DEBB3FA7C0EE`
 
 ## 已知边界
 

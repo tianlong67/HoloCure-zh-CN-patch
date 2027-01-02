@@ -1,6 +1,7 @@
 #pragma once
 #include <YYToolkit/YYTK_Shared.hpp>
 #include <CallbackManager/CallbackManagerInterface.h>
+#include <fstream>
 #include <iostream>
 
 #define VERSION_NUM "v1.1.1"
@@ -17,6 +18,11 @@ extern PFUNC_YYGMLScript origFoodRecipesScript;
 extern TRoutine origDrawTextFunc;
 extern TRoutine origDrawTextColorFunc;
 extern TRoutine origDrawTextExtColorFunc;
+extern TRoutine origDrawTextExtFunc;
+extern TRoutine origDrawTextTransformedFunc;
+extern TRoutine origDrawTextExtTransformedFunc;
+extern TRoutine origDrawTextTransformedColorFunc;
+extern TRoutine origDrawTextExtTransformedColorFunc;
 
 extern int objTextControllerIndex;
 extern int jpFont;
@@ -24,6 +30,36 @@ extern int jpFont;
 // Fusion Pixel has a taller/lower glyph body than the game's built-in fonts.
 // Raise custom-language text so underlines and UI separator rules sit below it.
 constexpr double LANGUAGE_TEXT_Y_OFFSET = 4.0;
+
+inline bool ShouldRaiseBaseline(const std::string& originalText)
+{
+	// These strings are vertically centred inside fixed rectangles. Raising them
+	// makes them visibly drift toward the top border, so keep their native origin.
+	// Match substrings because some widgets pass padding or colour markup around
+	// the visible TextContainer value.
+	static const char* kCenteredUiMarkers[] = {
+		"Inventory", "Build Mode", "Settings", "Quit to Title",
+		"Bet -", "Minimum Bet:", "Maximum Bet:", "Reset", "Confirm Bet",
+		// TextContainer values arrive at the draw hooks already translated.
+		"\xE8\x83\x8C\xE5\x8C\x85",
+		"\xE5\xBB\xBA\xE9\x80\xA0\xE6\xA8\xA1\xE5\xBC\x8F",
+		"\xE8\xAE\xBE\xE7\xBD\xAE",
+		"\xE8\xBF\x94\xE5\x9B\x9E\xE6\xA0\x87\xE9\xA2\x98",
+		"\xE4\xB8\x8B\xE6\xB3\xA8\xEF\xBC\x9A",
+		"\xE6\x9C\x80\xE4\xBD\x8E\xEF\xBC\x9A",
+		"\xE6\x9C\x80\xE9\xAB\x98\xEF\xBC\x9A",
+		"\xE9\x87\x8D\xE7\xBD\xAE",
+		"\xE7\xA1\xAE\xE8\xAE\xA4\xE4\xB8\x8B\xE6\xB3\xA8",
+		"\xE4\xB8\x8B\xE6\xB3\xA8\x20\x2D",
+		"\xE6\x9C\x80\xE4\xBD\x8E\xE4\xB8\x8B\xE6\xB3\xA8\xEF\xBC\x9A",
+		"\xE6\x9C\x80\xE9\xAB\x98\xE4\xB8\x8B\xE6\xB3\xA8\xEF\xBC\x9A"
+	};
+	for (const char* marker : kCenteredUiMarkers)
+	{
+		if (originalText.find(marker) != std::string::npos) return false;
+	}
+	return LANGUAGE_TEXT_Y_OFFSET != 0.0;
+}
 
 inline void ReplaceAllSubstrings(std::string& text, const std::string& from, const std::string& to)
 {
