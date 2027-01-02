@@ -31,6 +31,24 @@ extern TRoutine origDrawTextExtTransformedColourFunc;
 extern int objTextControllerIndex;
 extern int jpFont;
 
+// GameMaker's draw_text* builtins accept numbers as well as strings. Numeric
+// RValues must be converted with ToString(), never discarded: the casino bet
+// panel passes its amount, minimum and maximum as numbers.
+inline std::string DrawArgumentToText(const RValue& value)
+{
+	switch (value.m_Kind)
+	{
+	case VALUE_STRING:
+	case VALUE_REAL:
+	case VALUE_INT32:
+	case VALUE_INT64:
+	case VALUE_BOOL:
+		return value.ToString();
+	default:
+		return "";
+	}
+}
+
 // Fusion Pixel has a taller/lower glyph body than the game's built-in fonts.
 // Raise custom-language text so underlines and UI separator rules sit below it.
 constexpr double LANGUAGE_TEXT_Y_OFFSET = 4.0;

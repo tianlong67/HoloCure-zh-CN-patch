@@ -9,11 +9,9 @@ extern std::vector<std::unordered_map<std::string, std::string>> languageTextSwa
 
 std::string getTextSwapMapping(RValue* Args)
 {
-	if (Args[2].m_Kind != VALUE_STRING) // Seems like the argument could be a non string? Probably converts it under the hood to a string
-	{
-		return "";
-	}
-	std::string text = Args[2].ToString();
+	// draw_text* accepts numeric arguments and converts them to text. Keep
+	// that behaviour instead of replacing numeric bet amounts with "".
+	std::string text = DrawArgumentToText(Args[2]);
 	if (curLanguagePackFont != -1)
 	{
 		auto findMapping = languageTextSwapMap[curLanguagePackFont].find(text);
@@ -30,7 +28,7 @@ void DrawTextBefore(RValue& Result, CInstance* Self, CInstance* Other, int numAr
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED)
 		{
@@ -52,7 +50,7 @@ void DrawTextColorBefore(RValue& Result, CInstance* Self, CInstance* Other, int 
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED)
 		{
@@ -79,7 +77,7 @@ void DrawTextExtColorBefore(RValue& Result, CInstance* Self, CInstance* Other, i
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED)
 		{
@@ -108,7 +106,7 @@ void DrawTextExtBefore(RValue& Result, CInstance* Self, CInstance* Other, int nu
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -129,7 +127,7 @@ void DrawTextTransformedBefore(RValue& Result, CInstance* Self, CInstance* Other
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -151,7 +149,7 @@ void DrawTextExtTransformedBefore(RValue& Result, CInstance* Self, CInstance* Ot
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -171,7 +169,7 @@ void DrawTextTransformedColorBefore(RValue& Result, CInstance* Self, CInstance* 
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -191,7 +189,7 @@ void DrawTextExtTransformedColorBefore(RValue& Result, CInstance* Self, CInstanc
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -211,7 +209,7 @@ void DrawTextColourBefore(RValue& Result, CInstance* Self, CInstance* Other, int
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -231,7 +229,7 @@ void DrawTextExtColourBefore(RValue& Result, CInstance* Self, CInstance* Other, 
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -251,7 +249,7 @@ void DrawTextTransformedColourBefore(RValue& Result, CInstance* Self, CInstance*
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });
@@ -271,7 +269,7 @@ void DrawTextExtTransformedColourBefore(RValue& Result, CInstance* Self, CInstan
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2].m_Kind == VALUE_STRING ? Args[2].ToString() : "";
+		std::string originalText = DrawArgumentToText(Args[2]);
 		std::string newText = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED) return;
 		g_ModuleInterface->CallBuiltin("draw_set_font", { curFont });

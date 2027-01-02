@@ -1,4 +1,4 @@
-# HoloCure 简体中文汉化补丁 v1.0.4
+# HoloCure 简体中文汉化补丁 v1.0.5
 
 适用于 **HoloCure - Save the Fans! v0.7.1746645739**，基于
 `Aurie v2.0.2`、`YYToolkit v5.0.0c`、`CallbackManagerMod v1.1.2` 与
@@ -6,15 +6,19 @@
 
 补丁不会修改原版 `data.win`，也不依赖替换 `HoloCure.exe.orig`。当前电脑上的游戏目录已经安装完成，可直接启动游戏。
 
-## v1.0.4 修复
+## v1.0.5 修复
 
-- **修复赌场下注数值不显示**：下注面板的金额数字使用了英式 `colour` 拼写的绘制别名入口，之前未被 Mod 接管；现已补齐：
+- **修复赌场下注数值不显示**：真正的根因是 Mod 接管 `draw_text*` 后，`getTextSwapMapping()` 把非字符串参数直接替换成了空字符串。游戏把下注额、最低额、最高额作为数字传入，因此原先绘制的内容被清空了。
+- 现在数字参数会按游戏原值转成文字，不再被丢弃；`0` 与 `+10 / +100 / +1000` 等仍保留原生垂直原点。该修改覆盖全部 12 个 `draw_text*` 绘制钩子，同时保留文字翻译和动态片段替换。
+
+## v1.0.4 追加
+
+- 补齐英式 `colour` 拼写的绘制别名入口（此版本尚未定位数字参数被清空的根因，数值问题由 v1.0.5 修复）：
   - `draw_text_colour`
   - `draw_text_ext_colour`
   - `draw_text_transformed_colour`
   - `draw_text_ext_transformed_colour`
-- 下注框中的数字 `0` 与 `+10 / +100 / +1000` 快捷按钮保持原生垂直原点，不再套用下划线上移。
-- 诊断日志已确认下注标签走 `draw_text_ext_color|0` 与 `scribble|0`，本次补充的是未显示数值所在的剩余绘制入口。
+- 诊断日志已确认下注标签走 `draw_text_ext_color|0` 与 `scribble|0`。
 
 ## v1.0.3 修复
 
@@ -120,7 +124,7 @@ C:\Program Files (x86)\Steam\steamapps\common\HoloCure
 - 最终构建 SHA-256：
   - `eng.lang`：`54EE2392FA8BFE07861C08E430D23167FFD06B62E6127C5BECD0DDE8B128F84B`
   - `fusion-pixel-12px-zh-cn-sub.ttf`：`F688E2057F39019F53D8D668987019DEBCC3F54CCC2AF326166CA636005368D4`
-  - `HoloCureLanguagePackMod.dll`：`FFFEC02A4DF250196F7B846D0FCED5C912CEB0F606709D1F67D333A4510D5B4A`
+  - `HoloCureLanguagePackMod.dll`：`AEA2B8D3DAE22BC52072F86E20A94E26C1B52128D2B5DBF383F234698B34920A`
 
 ## 已知边界
 

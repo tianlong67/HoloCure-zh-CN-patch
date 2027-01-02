@@ -125,11 +125,7 @@ RValue& ConfirmedOptionsCreateFuncBefore(CInstance* Self, CInstance* Other, RVal
 
 std::string getTextSwapMapping(RValue** Args)
 {
-	if (Args[2]->m_Kind != VALUE_STRING) // Seems like the argument could be a non string? Probably converts it under the hood to a string
-	{
-		return Args[2]->ToString();
-	}
-	std::string text = Args[2]->ToString();
+	std::string text = DrawArgumentToText(*Args[2]);
 	if (curLanguagePackFont != -1)
 	{
 		auto findMapping = languageTextSwapMap[curLanguagePackFont].find(text);
@@ -260,7 +256,7 @@ RValue& DrawTextScribbleBefore(CInstance* Self, CInstance* Other, RValue& Return
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2]->m_Kind == VALUE_STRING ? Args[2]->ToString() : "";
+		std::string originalText = DrawArgumentToText(*Args[2]);
 		std::string text = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED)
 		{
@@ -279,7 +275,7 @@ RValue& DrawTextScribbleExtBefore(CInstance* Self, CInstance* Other, RValue& Ret
 	if (curLanguagePackFont != -1)
 	{
 		RValue curFont = languageFontList[curLanguagePackFont];
-		std::string originalText = Args[2]->m_Kind == VALUE_STRING ? Args[2]->ToString() : "";
+		std::string originalText = DrawArgumentToText(*Args[2]);
 		std::string text = getTextSwapMapping(Args);
 		if (curFont.m_Kind == VALUE_UNDEFINED)
 		{
